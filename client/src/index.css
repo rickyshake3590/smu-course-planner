@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-sans text-gray-800 bg-gray-50;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1;
+  }
+  .btn-primary {
+    @apply btn bg-smu-blue text-white hover:bg-smu-blue2 focus:ring-smu-blue;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-smu-blue border border-smu-blue hover:bg-blue-50 focus:ring-smu-blue;
+  }
+  .btn-gold {
+    @apply btn bg-smu-gold text-white hover:bg-yellow-600 focus:ring-smu-gold;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200;
+  }
+  .form-select {
+    @apply block w-full rounded border border-gray-300 bg-white px-2 py-1 text-sm focus:border-smu-blue2 focus:outline-none focus:ring-1 focus:ring-smu-blue2;
+  }
+  .form-input {
+    @apply block w-full rounded border border-gray-300 px-3 py-2 text-sm placeholder-gray-400 focus:border-smu-blue2 focus:outline-none focus:ring-1 focus:ring-smu-blue2;
+  }
+  .badge {
+    @apply inline-flex items-center px-1.5 py-0.5 rounded text-xs font-medium;
+  }
+  .badge-blue {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  .badge-gold {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  .badge-green {
+    @apply badge bg-green-100 text-green-800;
+  }
+  .badge-purple {
+    @apply badge bg-purple-100 text-purple-800;
+  }
+  .badge-gray {
+    @apply badge bg-gray-100 text-gray-700;
+  }
+  .progress-bar-track {
+    @apply w-full bg-gray-200 rounded-full h-2;
+  }
+  .progress-bar-fill {
+    @apply h-2 rounded-full transition-all duration-300;
+  }
+}
