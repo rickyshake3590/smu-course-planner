@@ -166,7 +166,10 @@ export function cuOf(course) {
  */
 export function customCu(cm) {
   const course = CATALOGUE_BY_ID[cm.id] || CATALOGUE_BY_ID[String(cm.code || '').replace(/\s+/g, '').toUpperCase()];
-  return course ? cuOf(course) : cm.cu;
+  if (course) return cuOf(course);
+  // Exemptions always count 1 CU when not in the catalogue, whatever was saved before.
+  if (cm.basket === 'exemption') return DEFAULT_CU;
+  return cm.cu;
 }
 
 /** Option shape used by SlotCard: { id, code, name, cu } */
