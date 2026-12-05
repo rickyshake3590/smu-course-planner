@@ -1,8 +1,9 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import axios from 'axios';
 import {
-  SEMS, BASKETS, BASKET_BY_ID, FIXED_MODULES, SLOTS, TRACK_SETTING_KEY, trackSlots, gradeGPA,
+  SEMS, BASKETS, BASKET_BY_ID, FIXED_MODULES, SLOTS, TRACK_SETTING_KEY, trackSlots, gradeGPA, cuOf,
 } from '../data/curriculum';
+import { CATALOGUE_BY_ID } from '../data/catalogue';
 
 const API = '/api/plan';
 const enc = encodeURIComponent;
@@ -161,8 +162,12 @@ export function usePlanner() {
 
     for (const cm of customModules) {
       const st = planState[cm.id] || {};
+      // Catalogue courses take their CU from the catalogue, so entries saved before a CU rule
+      // change (e.g. work-study electives = 2 CU) are corrected without re-adding them.
+      const catalogueCourse = CATALOGUE_BY_ID[cm.id] || CATALOGUE_BY_ID[String(cm.code || '').replace(/\s+/g, '').toUpperCase()];
       out.push({
-        type: 'custom', id: cm.id, code: cm.code, name: cm.name, cu: cm.cu,
+        type: 'custom', id: cm.id, code: cm.code, name: cm.name,
+        cu: catalogueCourse ? cuOf(catalogueCourse) : cm.cu,
         basket: cm.basket || 'free-elective', track: cm.track, note: cm.note,
         semester: st.semester || null, completed: !!st.completed, grade: st.grade || '',
       });
