@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { CATALOGUE, CATALOGUE_BY_ID } from '../data/catalogue';
-import { BASKET_BY_ID } from '../data/curriculum';
+import { BASKET_BY_ID, cuOf } from '../data/curriculum';
 
 const MAX_RESULTS = 60;
 
@@ -125,7 +125,7 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
               {results.map((c) => (
                 <button
                   key={c.id}
-                  onClick={() => { setSelected(c); setError(''); }}
+                  onClick={() => { setSelected(c); setCu(cuOf(c)); setError(''); }}
                   className={`w-full text-left px-3 py-2 text-xs hover:bg-gray-50 ${
                     selected?.id === c.id ? 'bg-smu-blue/10' : ''
                   }`}

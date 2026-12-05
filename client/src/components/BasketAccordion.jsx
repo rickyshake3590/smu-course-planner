@@ -1,5 +1,8 @@
 import React, { useState } from 'react';
-import { FIXED_MODULES, TRACK_OPTIONS, TRACK_BY_ID, GRADES, SEMS } from '../data/curriculum';
+import {
+  FIXED_MODULES, TRACK_OPTIONS, TRACK_BY_ID, GRADES, SEMS, TEXT_SLOTS, textSlotId, cuOf,
+} from '../data/curriculum';
+import { CATALOGUE_BY_ID } from '../data/catalogue';
 import { usePlannerContext } from '../App';
 import ModuleCard from './ModuleCard';
 import SlotCard from './SlotCard';
@@ -7,6 +10,54 @@ import AddModuleModal from './AddModuleModal';
 
 // Sort by course code, numbers compared as numbers (IS 112 before IS 1000, COR-IS 1704 after COR 2100).
 const byCode = (a, b) => a.code.localeCompare(b.code, undefined, { numeric: true, sensitivity: 'base' });
+
+// ---- Text slot: type a course code or title, then confirm. Counts toward the basket's CU. ----
+function TextSlotForm({ slot, placedIds, onSave }) {
+  const [value, setValue] = useState('');
+  const [error, setError] = useState('');
+
+  function handleConfirm() {
+    const raw = value.trim();
+    if (!raw) { setError('Enter a course code or title.'); return; }
+
+    // If the text matches a catalogue code, use that course's title and CU (work-study electives are 2 CU).
+    const norm  = raw.replace(/\s+/g, '').toUpperCase();
+    const match = CATALOGUE_BY_ID[norm];
+    if (placedIds.has(norm)) { setError(`${match?.code ?? raw} is already in your plan.`); return; }
+
+    onSave({
+      id: textSlotId(slot),
+      code: match ? match.code : raw,
+      name: match ? match.title : raw,
+      cu: match ? cuOf(match) : 1,
+      basket: slot.basket,
+      track: null,
+      note: slot.name,
+      created_at: new Date().toISOString(),
+    });
+  }
+
+  return (
+    <div className="card p-3 flex flex-col gap-2">
+      <div className="flex items-center gap-1.5">
+        <span className="font-semibold text-sm text-smu-blue">{slot.name}</span>
+        <span className="badge-gray">1 CU</span>
+      </div>
+      <p className="text-[10px] text-gray-400 italic">{slot.note}</p>
+      <div className="flex gap-2">
+        <input
+          className="form-input flex-1"
+          placeholder={slot.placeholder}
+          value={value}
+          onChange={(e) => { setValue(e.target.value); setError(''); }}
+          onKeyDown={(e) => { if (e.key === 'Enter') handleConfirm(); }}
+        />
+        <button className="btn-primary text-xs" onClick={handleConfirm}>Confirm</button>
+      </div>
+      {error && <p className="text-xs text-red-600 bg-red-50 rounded px-2 py-1">{error}</p>}
+    </div>
+  );
+}
 
 // ---- Open pick card (catalogue course added to a basket) ----
 function CustomModuleCard({ module, onDelete }) {
@@ -98,7 +149,12 @@ export default function BasketAccordion({ basket }) {
   const fixed   = FIXED_MODULES.filter((m) => m.basket === basket.id).sort(byCode);
   const groups  = [...new Set(fixed.map((m) => m.group))];
   const slots   = activeSlots.filter((s) => s.basket === basket.id);
-  const customs = customModules.filter((cm) => cm.basket === basket.id).sort(byCode);
+  const textSlots = TEXT_SLOTS.filter((t) => t.basket === basket.id);
+  const textIds   = new Set(textSlots.map(textSlotId));
+  // Text-slot entries are shown in their own slot, so they are left out of the open-pick list.
+  const customs   = customModules
+    .filter((cm) => cm.basket === basket.id && !textIds.has(cm.id))
+    .sort(byCode);
   const isTrackBasket = basket.id === 'track-elective';
   const trackNote     = TRACK_BY_ID[currentTrack]?.note;
 
@@ -170,6 +226,20 @@ export default function BasketAccordion({ basket }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
                 {slots.map((slot) => <SlotCard key={slot.id} slot={slot} />)}
               </div>
+            </div>
+          )}
+
+          {/* Text slots (Internship, Community Service) */}
+          {textSlots.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 mb-4">
+              {textSlots.map((slot) => {
+                const entry = customModules.find((cm) => cm.id === textSlotId(slot));
+                return entry ? (
+                  <CustomModuleCard key={slot.id} module={entry} onDelete={deleteCustomModule} />
+                ) : (
+                  <TextSlotForm key={slot.id} slot={slot} placedIds={placedIds} onSave={addCustomModule} />
+                );
+              })}
             </div>
           )}
 

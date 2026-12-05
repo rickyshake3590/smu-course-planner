@@ -153,7 +153,7 @@ export function usePlanner() {
       if (!opt) continue;
       const st = slotState[selectedOptId] || {};
       out.push({
-        type: 'slot', id: opt.id, slotId: slot.id, code: opt.code, name: opt.name, cu: slot.cu,
+        type: 'slot', id: opt.id, slotId: slot.id, code: opt.code, name: opt.name, cu: opt.cu ?? slot.cu,
         basket: slot.basket, track: null, note: null, semester: st.semester || null,
         completed: !!st.completed, grade: st.grade || '',
       });
@@ -171,8 +171,18 @@ export function usePlanner() {
     return out;
   }, [planState, slotSelections, slotState, customModules, activeSlots]);
 
-  /** Course ids already placed anywhere. A course can appear only once in the plan. */
-  const placedIds = useMemo(() => new Set(placements.map((p) => p.id)), [placements]);
+  /**
+   * Courses already placed anywhere, as ids and as normalised codes (e.g. "COR-IS1704").
+   * A course can appear only once in the plan, so pickers hide anything in this set.
+   */
+  const placedIds = useMemo(() => {
+    const ids = new Set();
+    for (const p of placements) {
+      ids.add(p.id);
+      ids.add(p.code.replace(/\s+/g, ''));
+    }
+    return ids;
+  }, [placements]);
 
   // --- Derived computations ---
 

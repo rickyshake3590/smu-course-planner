@@ -37,7 +37,7 @@ export default function SlotCard({ slot }) {
             {slot.compulsory && (
               <span className="badge bg-red-100 text-red-700">Required</span>
             )}
-            <span className="badge-gray">{slot.cu} CU</span>
+            <span className="badge-gray">{selectedOpt?.cu ?? slot.cu} CU</span>
           </div>
           {slot.note && <p className="text-[10px] text-gray-400 italic mt-0.5">{slot.note}</p>}
         </div>

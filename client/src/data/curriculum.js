@@ -100,11 +100,11 @@ export const BASKETS = [
     id: 'smu-core',
     label: 'SMU Core: Capabilities',
     requiredCU: 6,
-    openPicker: 'all',
+    openPicker: null,
     color: 'bg-indigo-700',
     colorLight: 'bg-indigo-100',
     textColor: 'text-indigo-800',
-    description: 'Four fixed courses, one Managing course, and one Internship (add the internship course code manually).',
+    description: 'Four fixed courses, one Managing course, and one Internship (type the course code and confirm).',
   },
   {
     id: 'communities',
@@ -114,7 +114,7 @@ export const BASKETS = [
     color: 'bg-green-600',
     colorLight: 'bg-green-100',
     textColor: 'text-green-800',
-    description: 'COR 2100 is fixed. Add one course each for Technology, Science & Society; Cultures of the Modern World; and Community Service.',
+    description: 'COR 2100 is fixed. Add courses for Technology, Science & Society and Cultures of the Modern World. Type the Community Service course and confirm.',
   },
   {
     id: 'civilisations',
@@ -150,10 +150,15 @@ function courseOf(id) {
   return c;
 }
 
-/** Option shape used by SlotCard: { id, code, name } */
+/** CU for a catalogue course. Work-Study Electives are 2 CU; everything else is 1 CU. */
+export function cuOf(course) {
+  return /Work-Study Elective/i.test(course.title) ? 2 : DEFAULT_CU;
+}
+
+/** Option shape used by SlotCard: { id, code, name, cu } */
 export function optionOf(id) {
   const c = courseOf(id);
-  return { id: c.id, code: c.code, name: c.title };
+  return { id: c.id, code: c.code, name: c.title, cu: cuOf(c) };
 }
 
 // --------------- FIXED MODULES (always in the plan) ---------------
@@ -222,10 +227,37 @@ export const SLOTS = [
     group: 'Capabilities',
     cu: DEFAULT_CU,
     compulsory: true,
-    note: 'Any course with the Capabilities-Managing attribute. COR 1305 is excluded because it is already a fixed Capabilities course.',
-    options: ['COR1301', 'COR1306', 'COR1307', 'COR1314'].map(optionOf),
+    note: 'Doc list plus management courses found by title. The Managing attribute is not in the catalogue export, so confirm on OASIS. COR 1305 is excluded because it is already a fixed Capabilities course.',
+    options: [
+      'COR1301', 'COR1306', 'COR1307', 'COR1314',
+      'COR-COMM1304', 'COR-OBHR1308', 'COR-OBHR1309', 'COR-OBHR1310', 'COR1703',
+    ].map(optionOf),
   },
 ];
+
+// --------------- TEXT SLOTS (type a course code or title, then confirm) ---------------
+// The entry is stored as a custom module with id "TEXT-<slot id>". If the typed code matches the
+// catalogue, the catalogue CU is used (so work-study electives count as 2).
+export const TEXT_SLOTS = [
+  {
+    id: 'CAP-INT',
+    name: 'Internship',
+    basket: 'smu-core',
+    group: 'Capabilities',
+    placeholder: 'e.g. SE 401 or FNCE 317',
+    note: 'Enter the internship course code, then confirm.',
+  },
+  {
+    id: 'COM-CS',
+    name: 'Community Service',
+    basket: 'communities',
+    group: 'Communities',
+    placeholder: 'e.g. course code or title',
+    note: 'Enter the community service course code or title, then confirm.',
+  },
+];
+
+export const textSlotId = (slot) => `TEXT-${slot.id}`;
 
 // --------------- TRACKS ---------------
 // compulsory: courses from which compulsoryCount must be chosen.
