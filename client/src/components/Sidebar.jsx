@@ -23,7 +23,7 @@ function ProgressBar({ done, planned, required }) {
 }
 
 function BasketRow({ basket }) {
-  const { basketStats, applyBasketPlan } = usePlannerContext();
+  const { basketStats } = usePlannerContext();
   const stats = basketStats(basket.id);
 
   return (
@@ -45,7 +45,7 @@ function BasketRow({ basket }) {
 }
 
 export default function Sidebar() {
-  const { applyBasketPlan, totalStats } = usePlannerContext();
+  const { totalStats } = usePlannerContext();
   const totals = totalStats();
 
   return (
@@ -57,32 +57,6 @@ export default function Sidebar() {
         {BASKETS.map((basket) => (
           <BasketRow key={basket.id} basket={basket} />
         ))}
-      </div>
-
-      {/* Pre-fill plan buttons */}
-      <div className="px-3 py-3 border-b border-gray-100">
-        <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">
-          IS Core Pre-fill
-        </p>
-        <div className="flex gap-2">
-          <button
-            className="btn-primary text-xs flex-1"
-            onClick={() => applyBasketPlan('A')}
-            title="Apply standard IS Core semester plan"
-          >
-            Plan A
-          </button>
-          <button
-            className="btn-secondary text-xs flex-1"
-            onClick={() => applyBasketPlan('B')}
-            title="Apply accelerated IS Core semester plan"
-          >
-            Plan B
-          </button>
-        </div>
-        <p className="text-[10px] text-gray-400 mt-1">
-          Assigns IS Core to semesters only; does not overwrite grades.
-        </p>
       </div>
 
       {/* Total summary */}

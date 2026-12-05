@@ -1,11 +1,14 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import axios from 'axios';
-import { GRADES, SEMS, IS_MODS, SLOTS, BASKETS, PLANS, gradeGPA } from '../data/curriculum';
+import {
+  SEMS, BASKETS, BASKET_BY_ID, FIXED_MODULES, SLOTS, TRACK_SETTING_KEY, trackSlots, gradeGPA,
+} from '../data/curriculum';
 
 const API = '/api/plan';
+const enc = encodeURIComponent;
 
 function computeGPA(entries) {
-  // entries: [{ cu, grade }]
+  // entries: [{ cu, grade }]. Grades with no GPA points (P / NP) are skipped.
   let totalPoints = 0;
   let totalCU = 0;
   for (const e of entries) {
@@ -20,7 +23,7 @@ function computeGPA(entries) {
 
 export function usePlanner() {
   const [planState, setPlanState]           = useState({});   // { moduleId: { semester, completed, grade } }
-  const [slotSelections, setSlotSelections] = useState({});   // { slotId: optionId }
+  const [slotSelections, setSlotSelections] = useState({});   // { slotId: optionId }, plus TRACK_SETTING_KEY
   const [slotState, setSlotState]           = useState({});   // { optionId: { semester, completed, grade } }
   const [customModules, setCustomModules]   = useState([]);   // [{ id, code, name, cu, basket, track, note }]
   const [loading, setLoading]               = useState(true);
@@ -43,20 +46,39 @@ export function usePlanner() {
 
   useEffect(() => { fetchAll(); }, [fetchAll]);
 
+  // --- Track ---
+
+  const currentTrack = slotSelections[TRACK_SETTING_KEY] || '';
+
+  /** Every choice slot that applies now: static slots plus the selected track's slots. */
+  const activeSlots = useMemo(() => [...SLOTS, ...trackSlots(currentTrack)], [currentTrack]);
+
   // --- Mutators ---
 
   const updateModule = useCallback(async (id, patch) => {
-    await axios.put(`${API}/module/${id}`, patch);
+    await axios.put(`${API}/module/${enc(id)}`, patch);
     await fetchAll();
   }, [fetchAll]);
 
   const selectSlot = useCallback(async (slotId, optId) => {
-    await axios.put(`${API}/slot/${slotId}`, { option_id: optId });
+    await axios.put(`${API}/slot/${enc(slotId)}`, { option_id: optId });
     await fetchAll();
   }, [fetchAll]);
 
+  const setTrack = useCallback(async (trackId) => {
+    // Changing track clears the track-elective slots, since their options differ by track.
+    for (let n = 1; n <= 4; n++) {
+      const slotId = `TRK-${n}`;
+      if (slotSelections[slotId]) {
+        await axios.put(`${API}/slot/${slotId}`, { option_id: null });
+      }
+    }
+    await axios.put(`${API}/slot/${enc(TRACK_SETTING_KEY)}`, { option_id: trackId || null });
+    await fetchAll();
+  }, [slotSelections, fetchAll]);
+
   const updateSlotOption = useCallback(async (optId, patch) => {
-    await axios.put(`${API}/slot-option/${optId}`, patch);
+    await axios.put(`${API}/slot-option/${enc(optId)}`, patch);
     await fetchAll();
   }, [fetchAll]);
 
@@ -66,16 +88,7 @@ export function usePlanner() {
   }, [fetchAll]);
 
   const deleteCustomModule = useCallback(async (id) => {
-    await axios.delete(`${API}/custom/${id}`);
-    await fetchAll();
-  }, [fetchAll]);
-
-  const applyBasketPlan = useCallback(async (key) => {
-    const plan = PLANS[key];
-    if (!plan) return;
-    for (const [modId, semId] of Object.entries(plan.assignments)) {
-      await axios.put(`${API}/module/${modId}`, { semester: semId });
-    }
+    await axios.delete(`${API}/custom/${enc(id)}`);
     await fetchAll();
   }, [fetchAll]);
 
@@ -102,17 +115,14 @@ export function usePlanner() {
       const data = JSON.parse(jsonString);
       // Reset first, then apply imported state
       await axios.post(`${API}/reset`);
-      const moduleEntries = Object.entries(data.planState || {});
-      for (const [id, patch] of moduleEntries) {
-        await axios.put(`${API}/module/${id}`, patch);
+      for (const [id, patch] of Object.entries(data.planState || {})) {
+        await axios.put(`${API}/module/${enc(id)}`, patch);
       }
-      const slotEntries = Object.entries(data.slotSelections || {});
-      for (const [slotId, optId] of slotEntries) {
-        await axios.put(`${API}/slot/${slotId}`, { option_id: optId });
+      for (const [slotId, optId] of Object.entries(data.slotSelections || {})) {
+        await axios.put(`${API}/slot/${enc(slotId)}`, { option_id: optId });
       }
-      const slotStateEntries = Object.entries(data.slotState || {});
-      for (const [optId, patch] of slotStateEntries) {
-        await axios.put(`${API}/slot-option/${optId}`, patch);
+      for (const [optId, patch] of Object.entries(data.slotState || {})) {
+        await axios.put(`${API}/slot-option/${enc(optId)}`, patch);
       }
       for (const cm of (data.customModules || [])) {
         await axios.post(`${API}/custom`, cm);
@@ -123,80 +133,53 @@ export function usePlanner() {
     }
   }, [fetchAll]);
 
-  // --- Derived Computations ---
+  // --- Placements: every course that currently sits in the plan, from any source ---
 
-  /** Returns all modules (IS + slot options + custom) assigned to a given semester */
-  const semModules = useCallback((semId) => {
-    const results = [];
+  const placements = useMemo(() => {
+    const out = [];
 
-    // IS modules
-    for (const mod of IS_MODS) {
-      const st = planState[mod.id];
-      if (st && st.semester === semId) {
-        results.push({
-          type: 'module',
-          id: mod.id,
-          code: mod.code,
-          name: mod.name,
-          cu: mod.cu,
-          basket: mod.basket,
-          track: mod.track,
-          semester: st.semester,
-          completed: !!st.completed,
-          grade: st.grade || '',
-        });
-      }
+    for (const m of FIXED_MODULES) {
+      const st = planState[m.id] || {};
+      out.push({
+        type: 'module', id: m.id, code: m.code, name: m.name, cu: m.cu, basket: m.basket,
+        track: null, note: m.note, semester: st.semester || null, completed: !!st.completed, grade: st.grade || '',
+      });
     }
 
-    // Slot options (SMU Core / Communities / Civilisations)
-    for (const slot of SLOTS) {
+    for (const slot of activeSlots) {
       const selectedOptId = slotSelections[slot.id];
       if (!selectedOptId) continue;
-      const optState = slotState[selectedOptId];
-      if (optState && optState.semester === semId) {
-        const opt = slot.options.find((o) => o.id === selectedOptId);
-        if (opt) {
-          results.push({
-            type: 'slot',
-            id: opt.id,
-            code: opt.code,
-            name: opt.name,
-            cu: slot.cu,
-            basket: slot.basket,
-            track: null,
-            semester: optState.semester,
-            completed: !!optState.completed,
-            grade: optState.grade || '',
-          });
-        }
-      }
+      const opt = slot.options.find((o) => o.id === selectedOptId);
+      if (!opt) continue;
+      const st = slotState[selectedOptId] || {};
+      out.push({
+        type: 'slot', id: opt.id, slotId: slot.id, code: opt.code, name: opt.name, cu: slot.cu,
+        basket: slot.basket, track: null, note: null, semester: st.semester || null,
+        completed: !!st.completed, grade: st.grade || '',
+      });
     }
 
-    // Custom modules
     for (const cm of customModules) {
-      const st = planState[cm.id];
-      if (st && st.semester === semId) {
-        results.push({
-          type: 'custom',
-          id: cm.id,
-          code: cm.code,
-          name: cm.name,
-          cu: cm.cu,
-          basket: cm.basket || 'free-elective',
-          track: cm.track,
-          semester: st.semester,
-          completed: !!st.completed,
-          grade: st.grade || '',
-        });
-      }
+      const st = planState[cm.id] || {};
+      out.push({
+        type: 'custom', id: cm.id, code: cm.code, name: cm.name, cu: cm.cu,
+        basket: cm.basket || 'free-elective', track: cm.track, note: cm.note,
+        semester: st.semester || null, completed: !!st.completed, grade: st.grade || '',
+      });
     }
 
-    return results;
-  }, [planState, slotSelections, slotState, customModules]);
+    return out;
+  }, [planState, slotSelections, slotState, customModules, activeSlots]);
+
+  /** Course ids already placed anywhere. A course can appear only once in the plan. */
+  const placedIds = useMemo(() => new Set(placements.map((p) => p.id)), [placements]);
+
+  // --- Derived computations ---
+
+  const semModules = useCallback((semId) => placements.filter((p) => p.semester === semId), [placements]);
 
   const semGPA = useCallback((semId) => {
-    const mods = semModules(semId);
-    return computeGPA(mods.map((m) => ({ cu: m.cu, grade: m.grade })));
+    return computeGPA(semModules(semId).map((m) => ({ cu: m.cu, grade: m.grade })));
   }, [semModules]);
 
   /** Cumulative GPA up to and including a given semId */
@@ -204,75 +187,27 @@ export function usePlanner() {
     const semIds = SEMS.map((s) => s.id);
     const cutoff = semIds.indexOf(upToSemId);
     if (cutoff === -1) return null;
-    const relevantSems = semIds.slice(0, cutoff + 1);
-    const all = relevantSems.flatMap((sid) => semModules(sid));
-    return computeGPA(all.map((m) => ({ cu: m.cu, grade: m.grade })));
-  }, [semModules]);
+    const relevant = new Set(semIds.slice(0, cutoff + 1));
+    return computeGPA(placements.filter((p) => relevant.has(p.semester)).map((m) => ({ cu: m.cu, grade: m.grade })));
+  }, [placements]);
 
   const overallGPA = useCallback(() => {
-    // All graded entries
-    const allEntries = [];
+    return computeGPA(placements.filter((p) => p.grade).map((p) => ({ cu: p.cu, grade: p.grade })));
+  }, [placements]);
 
-    for (const mod of IS_MODS) {
-      const st = planState[mod.id];
-      if (st && st.grade) allEntries.push({ cu: mod.cu, grade: st.grade });
-    }
-    for (const slot of SLOTS) {
-      const selectedOptId = slotSelections[slot.id];
-      if (!selectedOptId) continue;
-      const optState = slotState[selectedOptId];
-      if (optState && optState.grade) allEntries.push({ cu: slot.cu, grade: optState.grade });
-    }
-    for (const cm of customModules) {
-      const st = planState[cm.id];
-      if (st && st.grade) allEntries.push({ cu: cm.cu, grade: st.grade });
-    }
-    return computeGPA(allEntries);
-  }, [planState, slotSelections, slotState, customModules]);
-
-  /** Stats for a single basket */
+  /** Done = completed. Planned = has a semester but not completed. */
   const basketStats = useCallback((basketId) => {
-    const basket = BASKETS.find((b) => b.id === basketId);
+    const basket = BASKET_BY_ID[basketId];
     if (!basket) return { done: 0, planned: 0, required: 0 };
-
     let done = 0;
     let planned = 0;
-
-    if (basketId === 'is-core' || basketId === 'is-elective') {
-      const mods = IS_MODS.filter((m) => m.basket === basketId);
-      for (const mod of mods) {
-        const st = planState[mod.id];
-        if (st) {
-          if (st.completed) done += mod.cu;
-          else if (st.semester) planned += mod.cu;
-        }
-      }
-    } else if (basketId === 'free-elective') {
-      for (const cm of customModules) {
-        if (cm.basket === 'free-elective') {
-          const st = planState[cm.id];
-          if (st) {
-            if (st.completed) done += cm.cu;
-            else if (st.semester) planned += cm.cu;
-          }
-        }
-      }
-    } else {
-      // Slot-based baskets
-      const relevantSlots = SLOTS.filter((s) => s.basket === basketId);
-      for (const slot of relevantSlots) {
-        const selectedOptId = slotSelections[slot.id];
-        if (!selectedOptId) continue;
-        const optState = slotState[selectedOptId];
-        if (optState) {
-          if (optState.completed) done += slot.cu;
-          else if (optState.semester) planned += slot.cu;
-        }
-      }
+    for (const p of placements) {
+      if (p.basket !== basketId) continue;
+      if (p.completed) done += p.cu;
+      else if (p.semester) planned += p.cu;
     }
-
     return { done, planned, required: basket.requiredCU };
-  }, [planState, slotSelections, slotState, customModules]);
+  }, [placements]);
 
   const totalStats = useCallback(() => {
     return BASKETS.reduce(
@@ -293,15 +228,18 @@ export function usePlanner() {
     slotSelections,
     slotState,
     customModules,
+    currentTrack,
+    activeSlots,
+    placedIds,
     loading,
     error,
     // Mutators
     updateModule,
     selectSlot,
+    setTrack,
     updateSlotOption,
     addCustomModule,
     deleteCustomModule,
-    applyBasketPlan,
     resetAll,
     exportPlan,
     importPlan,

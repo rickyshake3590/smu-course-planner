@@ -1,28 +1,10 @@
 import React from 'react';
-import { REGULAR_SEMS, SEMS, GRADES, BASKETS } from '../data/curriculum';
+import { REGULAR_SEMS, SEMS, BASKETS, BASKET_BY_ID } from '../data/curriculum';
 import { usePlannerContext } from '../App';
-
-const BASKET_DOT = {
-  'is-core':       'bg-blue-600',
-  'is-elective':   'bg-purple-600',
-  'smu-core':      'bg-indigo-700',
-  'communities':   'bg-green-600',
-  'civilisations': 'bg-yellow-600',
-  'free-elective': 'bg-gray-500',
-};
-
-const BASKET_BADGE = {
-  'is-core':       'badge-blue',
-  'is-elective':   'badge-purple',
-  'smu-core':      'bg-indigo-100 text-indigo-800 badge',
-  'communities':   'badge-green',
-  'civilisations': 'badge-gold',
-  'free-elective': 'badge-gray',
-};
 
 function GradeChip({ grade }) {
   if (!grade) return null;
-  const isGood  = ['A+', 'A', 'A-', 'B+', 'B'].includes(grade);
+  const isGood  = ['A+', 'A', 'A-', 'B+', 'B', 'P'].includes(grade);
   const isOk    = ['B-', 'C+', 'C'].includes(grade);
   const base    = 'inline-flex items-center px-1 py-0.5 rounded text-[10px] font-bold';
   const cls     = isGood ? `${base} bg-green-100 text-green-800`
@@ -32,9 +14,8 @@ function GradeChip({ grade }) {
 }
 
 function ModuleRow({ entry, onToggle }) {
-  const dotCls    = BASKET_DOT[entry.basket] || 'bg-gray-400';
-  const badgeCls  = BASKET_BADGE[entry.basket] || 'badge-gray';
-  const basket    = BASKETS.find((b) => b.id === entry.basket);
+  const basket    = BASKET_BY_ID[entry.basket];
+  const dotCls    = basket?.color || 'bg-gray-400';
 
   return (
     <div className={`flex items-center gap-1.5 py-1 border-b border-gray-50 last:border-0 ${entry.completed ? 'opacity-70' : ''}`}>
@@ -139,7 +120,7 @@ export default function PlannerGrid() {
       <div className="flex flex-wrap gap-2 mb-4">
         {BASKETS.map((b) => (
           <div key={b.id} className="flex items-center gap-1">
-            <span className={`w-2.5 h-2.5 rounded-full ${BASKET_DOT[b.id] || 'bg-gray-400'}`} />
+            <span className={`w-2.5 h-2.5 rounded-full ${b.color}`} />
             <span className="text-xs text-gray-500">{b.label}</span>
           </div>
         ))}

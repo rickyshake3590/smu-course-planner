@@ -1,0 +1,1146 @@
+Code,Subject,Catalog,Title,Grading,Requisites_YN,IS_Related_Attr,Track_Tags,Offering_Unit
+ACCT 010,ACCT,010,Overseas Project Experience (Sustainability Accounting),PNP - Pass/Fail,No,,TRCK - Accounting Major: Sustainability Accounting Track,SOA
+ACCT 414,ACCT,414,Accounting Analytics Capstone,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track,SOA
+ACCT 001,ACCT,001,Accounting Study Mission (Asian Studies),PNP - Pass/Fail,No,,,SOA
+ACCT 009,ACCT,009,Overseas Project Experience (Accounting in Asia),PNP - Pass/Fail,No,,,SOA
+ACCT 101,ACCT,101,Financial Accounting,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Law: Corporate Transaction Track,SOA
+ACCT 102,ACCT,102,Management Accounting,GRD - Graded,Yes,,,SOA
+ACCT 105,ACCT,105,Financial Accounting for Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,SOA
+ACCT 111,ACCT,111,Financial Accounting,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Law: Corporate Transaction Track,SOA
+ACCT 112,ACCT,112,Management Accounting,GRD - Graded,Yes,,,SOA
+ACCT 201,ACCT,201,Corporate Reporting and Financial Analysis,GRD - Graded,Yes,,,SOA
+ACCT 221,ACCT,221,Accounting Information Systems,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Accounting Track,SOA
+ACCT 223,ACCT,223,Taxation,GRD - Graded,Yes,,,SOA
+ACCT 224,ACCT,224,Financial Reporting and Analysis,GRD - Graded,Yes,,,SOA
+ACCT 331,ACCT,331,Audit and Assurance,GRD - Graded,Yes,,,SOA
+ACCT 332,ACCT,332,Accounting Thought and Governance,GRD - Graded,Yes,,,SOA
+ACCT 334,ACCT,334,Intermediate Financial Accounting,GRD - Graded,Yes,,,SOA
+ACCT 335,ACCT,335,Advanced Financial Accounting,GRD - Graded,Yes,,,SOA
+ACCT 336,ACCT,336,Valuation,GRD - Graded,Yes,,,SOA
+ACCT 337,ACCT,337,Statistical Programming,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Accounting Track,SOA
+ACCT 401,ACCT,401,Strategic Management Accounting,GRD - Graded,Yes,,TRCK - Accounting Major: Financial Management Track,SOA
+ACCT 403,ACCT,403,Advanced Taxation,GRD - Graded,Yes,,TRCK - Accounting Major: Financial Management Track; TRCK - Accounting Major: Taxation Track,SOA
+ACCT 407,ACCT,407,Corporate Financial Management,GRD - Graded,Yes,,TRCK - Accounting Major: Financial Management Track,SOA
+ACCT 409,ACCT,409,Auditing for the Public Sector,GRD - Graded,Yes,,TRCK - Accounting Major: Risk Mgmt and Assurance Track,SOA
+ACCT 410,ACCT,410,Internal Audit,GRD - Graded,Yes,,TRCK - Accounting Major: Risk Mgmt and Assurance Track,SOA
+ACCT 416,ACCT,416,Advanced Audit & Assurance,GRD - Graded,Yes,Yes,,SOA
+ACCT 417,ACCT,417,Insolvency and Restructuring,GRD - Graded,Yes,,TRCK - Accounting Major: Risk Mgmt and Assurance Track,SOA
+ACCT 418,ACCT,418,Data Modelling and Visualisation,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track,SOA
+ACCT 420,ACCT,420,AI-driven Forensic Analytics,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track,SOA
+ACCT 421,ACCT,421,Analytics for Value Investing,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track; TRCK - Finance Major: Finance Analytics Track,SOA
+ACCT 423,ACCT,423,Audit Analytics,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track,SOA
+ACCT 424,ACCT,424,Auditing Information Systems,GRD - Graded,Yes,Yes,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track,SOA
+ACCT 425,ACCT,425,Forensic Accounting and Investigation,GRD - Graded,Yes,,TRCK - Accounting Major: Data Analytics Track,SOA
+ACCT 426,ACCT,426,Cyber Risk and Forensics Work-Study Elective,PNP - Pass/Fail,No,Yes,,SOA
+ACCT 427,ACCT,427,Accounting Data and Analytics Work-Study Elective,PNP - Pass/Fail,No,Yes,,SOA
+ACCT 428,ACCT,428,Digital Transformation in Accounting (Personalised Learning),PNP - Pass/Fail,Yes,Yes,,SOA
+ACCT 429,ACCT,429,Guided Research in Accounting,GRD - Graded,Yes,Yes,,SOA
+ACCT 430,ACCT,430,Audit and Assurance Work-Study Elective,PNP - Pass/Fail,No,,,SOA
+ACCT 431,ACCT,431,Sustainability Accounting and Reporting,GRD - Graded,Yes,,TRCK - Accounting Major: Sustainability Accounting Track; TRCK - Finance Major: Sustainable Finance Track,SOA
+ACCT 432,ACCT,432,Financial Forensics Work-Study Elective,PNP - Pass/Fail,No,,,SOA
+ACCT 433,ACCT,433,Robotic Process Automation for Accounting,GRD - Graded,Yes,Yes,,SOA
+ACCT 434,ACCT,434,Sustainability Accounting Work-Study Elective,PNP - Pass/Fail,No,,TRCK - Accounting Major: Sustainability Accounting Track,SOA
+ACCT 435,ACCT,435,Sustainability Assurance,GRD - Graded,Yes,,TRCK - Accounting Major: Sustainability Accounting Track,SOA
+ACCT 436,ACCT,436,Taxation Work-Study Elective,PNP - Pass/Fail,Yes,,,SOA
+ACCT 437,ACCT,437,AI Literacy for Accounting Professionals,GRD - Graded,No,,,SOA
+ACCT 438,ACCT,438,Accounting Work-Study Elective,PNP - Pass/Fail,Yes,,,SOA
+ACCT 439,ACCT,439,Agentic AI for Accounting,GRD - Graded,Yes,Yes,,SOA
+ACCT 440,ACCT,440,Data Governance for AI in Accounting,GRD - Graded,Yes,Yes,,SOA
+ACM 001,ACM,001,The Arts and the Production of Culture in Everyday Life,GRD - Graded,No,,,SOSS
+ACM 002,ACM,002,Arts Leadership,GRD - Graded,Yes,,,SOSS
+ACM 004,ACM,004,Advanced Arts and Cultural Management,GRD - Graded,Yes,,,SOSS
+ACM 005,ACM,005,Arts and Culture Management Industry Project,GRD - Graded,No,,,SOSS
+ACM 103,ACM,103,Special Topics in Arts and Culture Management (Society and Industry),GRD - Graded,No,,,SOSS
+ACM 105,ACM,105,Artistic Traditions in China,GRD - Graded,No,,,SOSS
+ACM 201,ACM,201,Introduction to Performing Arts Management,GRD - Graded,Yes,,,SOSS
+ACM 202,ACM,202,Introduction to Event/Festival Management,GRD - Graded,No,,,SOSS
+ACM 203,ACM,203,Introduction to Visual Arts Management,GRD - Graded,No,,,SOSS
+ACM 204,ACM,204,Special Topics in Arts Management,GRD - Graded,Yes,,,SOSS
+ACM 205,ACM,205,Arts and Culture Study Mission,GRD - Graded,No,,,SOSS
+ACM 206,ACM,206,"Dance, Culture and Society",GRD - Graded,Yes,,,SOSS
+ACM 207,ACM,207,The Art World: A Context for Framing Arts and Culture Management,GRD - Graded,No,,,SOSS
+ACM 208,ACM,208,Art in Southeast Asia,GRD - Graded,No,,,SOSS
+ACM 209,ACM,209,Introduction to Literary Arts Management,GRD - Graded,No,,,SOSS
+ACM 210,ACM,210,Arts and Audiences,GRD - Graded,No,,,SOSS
+ACM 211,ACM,211,The Art of Participation,GRD - Graded,No,,,SOSS
+ACM 212,ACM,212,Arts and Cultural Marketing,GRD - Graded,Yes,,,SOSS
+ACM 213,ACM,213,Cultural Relations and Diplomacy in Asia,GRD - Graded,No,,,SOSS
+ACM 214,ACM,214,"Arts, Culture Industries and Everyday Life",GRD - Graded,No,,,SOSS
+ACM 301,ACM,301,Cultural Policy and Practice,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+ACM 304,ACM,304,Exhibitions and Curating,GRD - Graded,No,,,SOSS
+ACM 305,ACM,305,"Arts, Partnerships and Publics",GRD - Graded,No,,,SOSS
+ACM 306,ACM,306,"Arts, Culture and the Global City",GRD - Graded,Yes,,,SOSS
+ANLY 482,ANLY,482,Analytics Practicum,GRD - Graded,Yes,Yes,,SCIS
+ARTS 004,ARTS,004,Drama and Scriptwriting,GRD - Graded,No,,,SOSS
+ARTS 007,ARTS,007,Society and Culture in Film,GRD - Graded,No,,,SOSS
+ARTS 009,ARTS,009,People/Places/Practices: The Changing Art World in Asia,GRD - Graded,No,,,SOSS
+ASIA 002,ASIA,002,"Market, State and Society in Asian Economic Development",GRD - Graded,No,,,SOSS
+ASIA 003,ASIA,003,"“One People, One Nation, One Singapore”: Real or Imagined?",GRD - Graded,No,,,SOSS
+ASIA 004,ASIA,004,Cultural Diversity and Social Practices in Modern Indonesia,GRD - Graded,Yes,,,SOSS
+COMM 330,COMM,330,Persuasion: The Business of Influence,GRD - Graded,No,,TRCK - Culture,LKCSB
+COMM 102,COMM,102,Foundations in Strategic Communication,GRD - Graded,No,,,LKCSB
+COMM 121,COMM,121,Fundamentals of Media Engagement,GRD - Graded,Yes,,,LKCSB
+COMM 201,COMM,201,Communication Research,GRD - Graded,No,,,LKCSB
+COMM 205,COMM,205,Effective Business Presentations,GRD - Graded,No,,,LKCSB
+COMM 206,COMM,206,Leadership Communication: Seminar with Industry Leaders,GRD - Graded,No,,,LKCSB
+COMM 216,COMM,216,The Communication and Digital Media Industries,GRD - Graded,No,,,LKCSB
+COMM 221,COMM,221,Content Strategy for Creative Communication,GRD - Graded,No,,,LKCSB
+COMM 225,COMM,225,Public Relations Writing,GRD - Graded,No,,,LKCSB
+COMM 230,COMM,230,The Art of Pitching: Conveying Your Ideas Persuasively and Engagingly,GRD - Graded,No,,,LKCSB
+COMM 245,COMM,245,Internal Communication,GRD - Graded,No,,,LKCSB
+COMM 246,COMM,246,Crisis Management and Communication,GRD - Graded,No,,,LKCSB
+COMM 247,COMM,247,Managing Employee Communication,GRD - Graded,No,,,LKCSB
+COMM 250,COMM,250,Change Communication: A Leadership Instrument for Transforming Organisations,GRD - Graded,No,,,LKCSB
+COMM 252,COMM,252,Communication Theory,GRD - Graded,No,,,LKCSB
+COMM 253,COMM,253,Storytelling with AI,GRD - Graded,No,,TRCK - COMM: Data,LKCSB
+COMM 254,COMM,254,Overseas Project Experience (Corporate Culture and Values in Asia),GRD - Graded,Yes,,TRCK - COMM: Data,LKCSB
+COMM 255,COMM,255,User Experience and Digital Product Design,GRD - Graded,Yes,,TRCK - COMM: Data,LKCSB
+COMM 256,COMM,256,Design Communication,GRD - Graded,No,,TRCK - COMM: Data,LKCSB
+COMM 301,COMM,301,Visual Analytics for Decision Making,GRD - Graded,Yes,Yes,TRCK - COMM: Data,LKCSB
+COMM 302,COMM,302,Designing Communication for Behavioural Change,GRD - Graded,No,,,LKCSB
+COMM 320,COMM,320,Business Narratives for Asian Organizations,GRD - Graded,Yes,,TRCK - COMM: Data,LKCSB
+COMM 331,COMM,331,Public Relations,GRD - Graded,Yes,,,LKCSB
+COMM 332,COMM,332,Campaigning and Communication Planning,GRD - Graded,Yes,,,LKCSB
+COMM 333,COMM,333,Understanding Publics for Strategic Public Relations,GRD - Graded,No,,,LKCSB
+COMM 334,COMM,334,Overseas Project Experience: Strategic Communication in Asia,GRD - Graded,No,,,LKCSB
+COMM 340,COMM,340,Managing Corporate Reputation and External Relations,GRD - Graded,No,,,LKCSB
+COMM 345,COMM,345,Special Topics in Corporate Communication,GRD - Graded,Yes,,,LKCSB
+COMM 351,COMM,351,Communicating Risk in Organisations,GRD - Graded,No,,,LKCSB
+COMM 360,COMM,360,Financial Communication in Asia,GRD - Graded,No,,,LKCSB
+COMM 361,COMM,361,The Business of the Creative Industries,GRD - Graded,No,,TRCK - COMM: Data,LKCSB
+COMM 362,COMM,362,Brand Communication for Start-Ups (Singapore and South Korea),GRD - Graded,Yes,,,LKCSB
+COMM 388,COMM,388,Corporate Communication Work-Study Elective,PNP - Pass/Fail,Yes,,TRCK - COMM: Data,LKCSB
+COR-ACM 2624,COR-ACM,2624,"Art History: Modern, Postmodern, and Contemporary",GRD - Graded,No,,,SOSS
+COR-ACM 2629,COR-ACM,2629,Art & History: Beginnings to Revolutions,GRD - Graded,No,,,SOSS
+COR-ACM 2632,COR-ACM,2632,Introduction to Arts and Cultural Management,GRD - Graded,No,,,SOSS
+COR-ACM 2633,COR-ACM,2633,Overseas Project Experience (Arts Management and Cultural Exchange in Asia),GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+COR-COMM 1304,COR-COMM,1304,Management Communication,GRD - Graded,Yes,,,LKCSB
+COR-COMM 1312,COR-COMM,1312,Communication Strategies in the Digital Age,GRD - Graded,No,,TRCK - COMM: Data,LKCSB
+COR-COMM 1313,COR-COMM,1313,Intercultural Communication,GRD - Graded,Yes,,TRCK - COMM: Data; TRCK - Culture,LKCSB
+COR-COMM 1315,COR-COMM,1315,Misinformation Management,GRD - Graded,No,,TRCK - COMM: Data,LKCSB
+COR-CS 2232,COR-CS,2232,Internet of Things: Innovations for Driving Business Growth,GRD - Graded,Yes,,,SCIS
+COR-GA 2248,COR-GA,2248,Anthropocene Asia,GRD - Graded,No,,,SOSS
+COR-GA 2634,COR-GA,2634,Exploring Asian Identities,GRD - Graded,No,,,SOSS
+COR-GA 2635,COR-GA,2635,"Contemporary Asia: Power, Diversity & Change",GRD - Graded,No,,,SOSS
+COR-GA 2636,COR-GA,2636,Managing Diversity in Asia,GRD - Graded,No,,,SOSS
+COR-GA 2641,COR-GA,2641,India in the World: Traditions and Transitions,GRD - Graded,No,,,SOSS
+COR-GA 2642,COR-GA,2642,Overseas Project Experience (Managing Diversity in Asia),GRD - Graded,Yes,,,SOSS
+COR-GA 2648,COR-GA,2648,Popular Culture in Asia,GRD - Graded,No,,,SOSS
+COR-INTS 2240,COR-INTS,2240,"Climate Change: Past, Present and Future",GRD - Graded,No,,TRCK - Accounting Major: Sustainability Accounting Track,CIS
+COR-INTS 2255,COR-INTS,2255,Thinking with Data,GRD - Graded,No,,,CIS
+COR-INTS 2643,COR-INTS,2643,Exploring Music and Culture: An Interdisciplinary Approach,GRD - Graded,No,,,CIS
+COR-INTS 2644,COR-INTS,2644,Arts Entrepreneurship and Public Engagement in Southeast Asia,GRD - Graded,No,,,CIS
+COR-IS 1702,COR-IS,1702,Computational Thinking,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,SCIS
+COR-IS 1704,COR-IS,1704,Computational Thinking and Programming,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Law: Law and Technology Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,SCIS
+COR-JPAN 2401,COR-JPAN,2401,Japanese,GRD - Graded,No,,,CIS
+COR-KREA 2402,COR-KREA,2402,Korean,GRD - Graded,No,,,CIS
+COR-LAW 2630,COR-LAW,2630,"Introduction to Chinese History, Culture, Economy, Politics and Law",GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+COR-LAW 2215,COR-LAW,2215,Digital Intelligence for Lawyers,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+COR-LAW 2216,COR-LAW,2216,Law for Technologies and Pandemics,GRD - Graded,Yes,Yes,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+COR-LAW 2225,COR-LAW,2225,Governing for Sustainable Futures,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+COR-LAW 2235,COR-LAW,2235,Sustainable Ocean Law and Governance,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+COR-LAW 2236,COR-LAW,2236,"Artificial Intelligence Law, Policy and Ethics",GRD - Graded,No,,TRCK - Law: Law and Technology Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+COR-LAW 2237,COR-LAW,2237,Introduction to Sustainability Law,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+COR-LAW 2241,COR-LAW,2241,"Computational Thinking, Computational Law and Legal Technology",GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+COR-LAW 2242,COR-LAW,2242,"Digital Media Governance: Law, Policy and Practice",GRD - Graded,Yes,Yes,,YPHSL
+COR-LAW 2243,COR-LAW,2243,"Legal Technology, Operations and Digital Justice",GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+COR-LAW 2244,COR-LAW,2244,Medicine and the Law,GRD - Graded,No,,,YPHSL
+COR-LAW 2245,COR-LAW,2245,Sustainability Law in Business Practice,GRD - Graded,No,,,YPHSL
+COR-LAW 2610,COR-LAW,2610,"Constitutions, Cultures, and Context",GRD - Graded,No,,,CIS
+COR-LAW 2612,COR-LAW,2612,Jurisprudence: Modern and Critical Theories of Law,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,YPHSL
+COR-LAW 2640,COR-LAW,2640,EU-ASEAN Law and Relations,PNP - Pass/Fail,No,,,YPHSL
+COR-LAW 2649,COR-LAW,2649,The Future of the Singapore Legal Profession: Wellbeing and the Sustainability of the Profession,PNP - Pass/Fail,No,,,YPHSL
+COR-LAW 2653,COR-LAW,2653,ASEAN–Taiwan Law and Relations,PNP - Pass/Fail,No,,,YPHSL
+COR-MAND 2404,COR-MAND,2404,Mandarin,GRD - Graded,No,,,CIS
+COR-MGMT 1302,COR-MGMT,1302,"Business, Government and Society",GRD - Graded,Yes,,,LKCSB
+COR-MGMT 1303,COR-MGMT,1303,Entrepreneurship and Business Creation,GRD - Graded,Yes,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+COR-MGMT 1316,COR-MGMT,1316,Entrepreneurship and Business Creation in Asia,GRD - Graded,No,,TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+COR-MGMT 1317,COR-MGMT,1317,Innovation Mindset Symposia,GRD - Graded,No,Yes,,LKCSB
+COR-MGMT 2207,COR-MGMT,2207,Innovations for Asia’s Smart Cities,GRD - Graded,No,,,LKCSB
+COR-MGMT 2211,COR-MGMT,2211,"Harnessing Robotics, UAVs, and Digital Innovation for Business",GRD - Graded,Yes,Yes,,LKCSB
+COR-MGMT 2238,COR-MGMT,2238,Doing Business with Artificial Intelligence,GRD - Graded,Yes,Yes,,LKCSB
+COR-MGMT 2239,COR-MGMT,2239,Artificial Intelligence Fundamentals for Innovation and Business,GRD - Graded,Yes,Yes,,LKCSB
+COR-MLAY 2405,COR-MLAY,2405,Bahasa Melayu,GRD - Graded,Yes,,,CIS
+COR-OBHR 1309,COR-OBHR,1309,Negotiating in Management and Business,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+COR-OBHR 1310,COR-OBHR,1310,Working and Managing in a Digital World,GRD - Graded,No,,,LKCSB
+COR-OBHR 1308,COR-OBHR,1308,Transformative Leadership,GRD - Graded,Yes,,,LKCSB
+COR-OBHR 2247,COR-OBHR,2247,The Science and Practice of Mindfulness at Work,GRD - Graded,No,,,LKCSB
+COR-PHIL 2257,COR-PHIL,2257,Ethics of Artificial Intelligence,GRD - Graded,No,Yes,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Sustainable Futures Track,SOSS
+COR-PHIL 2262,COR-PHIL,2262,Environmental Ethics,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,SOSS
+COR-PHIL 2625,COR-PHIL,2625,Introduction to Classical Chinese Philosophy,GRD - Graded,No,,TRCK - Culture,SOSS
+COR-POSC 2604,COR-POSC,2604,Politics of South East Asia,GRD - Graded,No,,,SOSS
+COR-PPPM 1311,COR-PPPM,1311,Collaborative Governance,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+COR-PPPM 2233,COR-PPPM,2233,From Numbers to Narratives: Evidence in Modern Policy-making,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+COR-PPPM 2606,COR-PPPM,2606,Sustainable Cities,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,SOSS
+COR-PSYC 2231,COR-PSYC,2231,Cyberpsychology: Technology and The Human Mind,GRD - Graded,No,,,SOSS
+COR-PSYC 2638,COR-PSYC,2638,Subjective Well-Being,GRD - Graded,No,,,SOSS
+COR-SOCG 2251,COR-SOCG,2251,"Food, Environment and Sustainability",GRD - Graded,Yes,,TRCK - Culture; TRCK - PLE: Sustainable Futures Track,SOSS
+COR-SOCG 2607,COR-SOCG,2607,Contemporary South Asian Societies,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+COR-SOCG 2608,COR-SOCG,2608,Understanding China's Economic Miracle: Social Origins and Social Impact,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+COR-SOCG 2609,COR-SOCG,2609,Global and Transnational Sociology,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+COR-SOCG 2637,COR-SOCG,2637,Deconstructing Singapore Society,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+COR-SSOC 2227,COR-SSOC,2227,Sustainability and Society,GRD - Graded,No,,TRCK - Accounting Major: Sustainability Accounting Track; TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+COR-SSOC 2234,COR-SSOC,2234,Sustainability Reasoning in Policy and Practice,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+COR-STAT 1202,COR-STAT,1202,Introductory Statistics,GRD - Graded,No,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track,SOE
+COR-STAT 1203,COR-STAT,1203,Foundational Statistics for Data Analysis (B),GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track,SOE
+COR-THAI 2403,COR-THAI,2403,Thai,GRD - Graded,No,,,CIS
+COR 2601,COR,2601,Urban Cultures Study Mission,PNP - Pass/Fail,No,,,CIS
+COR 1100,COR,1100,Writing and Reasoning,GRD - Graded,Yes,,,Ctr for English Communication
+COR 1201,COR,1201,Calculus,GRD - Graded,No,,,LKCSB
+COR 1301,COR,1301,Leadership and Team Building,GRD - Graded,Yes,,,LKCSB
+COR 1305,COR,1305,Modeling & Data Analytics,GRD - Graded,No,,,SCIS
+COR 1306,COR,1306,Capital Markets in China,GRD - Graded,No,,,SOA
+COR 1307,COR,1307,Accounting for Entrepreneurs,GRD - Graded,No,,,SOA
+COR 1314,COR,1314,Sustainability Reporting,GRD - Graded,Yes,,TRCK - PLE: Sustainable Futures Track,SOA
+COR 1701,COR,1701,Critical Thinking in the Real World,GRD - Graded,Yes,,,SOSS
+COR 1703,COR,1703,"Managing in a Volatile, Uncertain, Complex and Ambiguous Context",GRD - Graded,No,,,LKCSB
+COR 1705,COR,1705,Playing Games: Navigating Social Life,GRD - Graded,No,,,SOSS
+COR 2100,COR,2100,Economics and Society,GRD - Graded,Yes,,,SOE
+COR 2201,COR,2201,Technology and World Change,GRD - Graded,Yes,,,LKCSB
+COR 2202,COR,2202,"Science, Environment and Empire",GRD - Graded,No,,,CIS
+COR 2203,COR,2203,Climate Change: Global and Local Solutions,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,CIS
+COR 2205,COR,2205,"Climate, History and Society",GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,CIS
+COR 2206,COR,2206,Digital Cultures,GRD - Graded,Yes,,,CIS
+COR 2209,COR,2209,"Can Machines Think? AI in History, Philosophy, and Fiction",GRD - Graded,No,,,CIS
+COR 2210,COR,2210,Technological Innovations Enhancing Urban Sustainability,GRD - Graded,No,,,CIS
+COR 2212,COR,2212,Epidemics - Biomedicine and Global Health,GRD - Graded,Yes,,,CIS
+COR 2213,COR,2213,Biotechnology in a Global Society,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,CIS
+COR 2214,COR,2214,What is this thing called Science?,GRD - Graded,No,,,CIS
+COR 2217,COR,2217,"Situating the Machine: Technology, Politics, and Societies",GRD - Graded,No,,,CIS
+COR 2219,COR,2219,Heated Debates: Climate Justice,GRD - Graded,No,,,CIS
+COR 2220,COR,2220,Digital Law and Technological Innovations,GRD - Graded,No,,,CIS
+COR 2221,COR,2221,AI and Humanity,GRD - Graded,No,,,CIS
+COR 2222,COR,2222,AI for Social Transformation,GRD - Graded,Yes,,,CIS
+COR 2222S,COR,2222S,AI for Social Transformation,GRD - Graded,No,,,CIS
+COR 2223,COR,2223,Frontiers of Modern Computing: Present Essentials and Future Promises,GRD - Graded,No,,,CIS
+COR 2224,COR,2224,"AI: Past, Present, and Future",GRD - Graded,No,,,CIS
+COR 2226,COR,2226,"Information Technology Policy, Law and Regulations",GRD - Graded,Yes,Yes,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,CIS
+COR 2228,COR,2228,Ethnographies of Climate Change,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Sustainable Futures Track,CIS
+COR 2229,COR,2229,Game Theory for Modern Challenges,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Sustainable Futures Track,CIS
+COR 2230,COR,2230,Self-respect in the Modern Digital Age,GRD - Graded,No,Yes,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Sustainable Futures Track,CIS
+COR 2249,COR,2249,"Paper, Pixels and 'Tortured Poets': Reading, Literature and Technology Today",GRD - Graded,No,Yes,,CIS
+COR 2250,COR,2250,Intelligent Systems: AI-Driven Healthcare and Social Media Insights,GRD - Graded,No,Yes,,CIS
+COR 2252,COR,2252,Weather and Climate,GRD - Graded,No,,,CIS
+COR 2253,COR,2253,Intimacy with Machines: A History of Technology,GRD - Graded,No,,,CIS
+COR 2254,COR,2254,AI and Smart Cities: Innovation for Cities,GRD - Graded,No,,,CIS
+COR 2256,COR,2256,RECAP: Rethinking Capital for the Planet,GRD - Graded,No,,,CIS
+COR 2258,COR,2258,Infrastructures of Experience in Global Asia,GRD - Graded,No,,,CIS
+COR 2259,COR,2259,Urban Development and Green Transitions In Asia,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOE
+COR 2260,COR,2260,"Sustainable Choices, Smart Trade-Offs: How We Value the Planet",GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,CIS
+COR 2261,COR,2261,A Good Enough Ancestor,GRD - Graded,No,,,SOSS
+COR 2263,COR,2263,"The Human Edge: Attention, Mind, and Moral Agency in the Age of AI",GRD - Graded,No,Yes,,CIS
+COR 2264,COR,2264,"Energy Transition Technologies, Trade-offs, and Justice",GRD - Graded,No,,,CIS
+COR 2265,COR,2265,Global City Workers: Inside Tech and Finance Worlds,GRD - Graded,No,Yes,,CIS
+COR 2406,COR,2406,French,GRD - Graded,No,,,CIS
+COR 2407,COR,2407,Italian,GRD - Graded,No,,,CIS
+COR 2408,COR,2408,Spanish,GRD - Graded,No,,,CIS
+COR 2409,COR,2409,Malay for Business,GRD - Graded,Yes,,,CIS
+COR 2410,COR,2410,Italian for Business,GRD - Graded,No,,,CIS
+COR 2411,COR,2411,Japanese for Business,GRD - Graded,No,,,CIS
+COR 2412,COR,2412,Korean for Business,GRD - Graded,No,,,CIS
+COR 2414,COR,2414,Thai for Business,GRD - Graded,No,,,CIS
+COR 2415,COR,2415,Vietnamese,GRD - Graded,No,,,CIS
+COR 2603,COR,2603,Singapore: Imagining The Next Fifty Years,PNP - Pass/Fail,No,,,CIS
+COR 2611,COR,2611,Cultural History of the Cold War in Asia,GRD - Graded,No,,,CIS
+COR 2613,COR,2613,"Screening Asia: History, Society, and Politics in Films",GRD - Graded,Yes,,,CIS
+COR 2614,COR,2614,Publics and Privates on The Pacific Rims,GRD - Graded,No,,,CIS
+COR 2616,COR,2616,Singapore and the Question of Cosmopolitanism,GRD - Graded,No,,,CIS
+COR 2617,COR,2617,Twentieth Century Southeast Asia: A Playground for Empires?,GRD - Graded,No,,,CIS
+COR 2618,COR,2618,"Food Cultures - Are We What, Where and How We Eat?",GRD - Graded,No,,,CIS
+COR 2619,COR,2619,Fashioning a Nation,GRD - Graded,No,,,CIS
+COR 2620,COR,2620,Redefining the Third Age in Singapore,GRD - Graded,Yes,,,CIS
+COR 2622,COR,2622,Asia and World Literature: Beyond Orientalism,GRD - Graded,No,,,CIS
+COR 2623,COR,2623,Tocqueville's Democracy in America and Beyond,GRD - Graded,No,,,CIS
+COR 2626,COR,2626,"Imagining the Self: Literature, Ethnicity and Gender in Asia",GRD - Graded,Yes,,,CIS
+COR 2627,COR,2627,European Cultural History: From Antiquity to Brexit,GRD - Graded,No,,,SOSS
+COR 2631,COR,2631,Scratches on their Minds: Images of Asia in Hollywood,GRD - Graded,No,,,CIS
+COR 2639,COR,2639,Sovereignties and Secularities: Political Theology in Postcolonial and Planetary Contexts,GRD - Graded,Yes,,,CIS
+COR 2645,COR,2645,Cultural Economics,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,CIS
+COR 2646,COR,2646,"Cities of Paradox: Exploring Hong Kong/Singapore, Histories and Cultures",GRD - Graded,No,,,CIS
+COR 2647,COR,2647,Social Norms in Cultural Context: An Interdisciplinary Inquiry,GRD - Graded,No,,,CIS
+COR 2650,COR,2650,Choreographing the City-State: Dance and Multiculturalism in Singapore,GRD - Graded,No,,,CIS
+COR 2652,COR,2652,Love in Modern Times,GRD - Graded,No,,,CIS
+COR 3001,COR,3001,Big Questions,GRD - Graded,No,,,CIS
+COR 3301,COR,3301,Ethics and Social Responsibility,GRD - Graded,Yes,,,YPHSL
+COR 3302,COR,3302,Ethics and Social Responsibility for Accounting,GRD - Graded,Yes,,,SOA
+COR 3304,COR,3304,Ethics and Corporate Responsibility,GRD - Graded,Yes,,,LKCSB
+COR 3305,COR,3305,Ethics and Society for the Social Sciences,GRD - Graded,Yes,,,SOSS
+CS 420,CS,420,Artificial Intelligence Fundamentals,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - CS/IS: Artificial Intelligence Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+CS 421,CS,421,Principles of Machine Learning,GRD - Graded,Yes,,TRCK - Analytics Major: Advanced Technology Track; TRCK - CS/IS: Artificial Intelligence Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+CS 101,CS,101,Programming Fundamentals I,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,SCIS
+CS 102,CS,102,Programming Fundamentals II,GRD - Graded,Yes,,TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 103,CS,103,Linear Algebra for Machine Learning,GRD - Graded,No,Yes,,SCIS
+CS 104,CS,104,Mathematical Foundations of Computing,GRD - Graded,No,Yes,,SCIS
+CS 105,CS,105,Statistical Thinking for Data Science,GRD - Graded,Yes,Yes,,SCIS
+CS 106,CS,106,Computer Architecture,GRD - Graded,Yes,Yes,,SCIS
+CS 201,CS,201,Data Structures and Algorithms,GRD - Graded,Yes,Yes,TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+CS 202,CS,202,Design and Analysis of Algorithms,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+CS 203,CS,203,Human-AI Collaborative Software Development,GRD - Graded,Yes,Yes,,SCIS
+CS 204,CS,204,Computer Networks,GRD - Graded,No,Yes,TRCK - IS Major: Software Development Track,SCIS
+CS 205,CS,205,Operating Systems,GRD - Graded,Yes,Yes,,SCIS
+CS 206,CS,206,Software Product Management,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Product Development Track,SCIS
+CS 301,CS,301,Solution Architecture,GRD - Graded,Yes,,TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 302,CS,302,DevOps Principles and Practices,GRD - Graded,Yes,,,SCIS
+CS 422,CS,422,"Reasoning, Planning and Learning under Uncertainty",GRD - Graded,Yes,Yes,TRCK - CS/IS: Artificial Intelligence Track,SCIS
+CS 423,CS,423,Heuristic Search and Optimisation,GRD - Graded,Yes,Yes,TRCK - CS/IS: Artificial Intelligence Track,SCIS
+CS 424,CS,424,Generative AI for Vision,GRD - Graded,Yes,Yes,TRCK - CS/IS: Artificial Intelligence Track,SCIS
+CS 425,CS,425,Generative AI for Natural Language Communication,GRD - Graded,Yes,Yes,TRCK - CS/IS: Artificial Intelligence Track,SCIS
+CS 426,CS,426,Agent-based Modeling and Simulation,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - CS/IS: Artificial Intelligence Track,SCIS
+CS 427,CS,427,AI Safety,GRD - Graded,Yes,Yes,TRCK - CS/IS: Artificial Intelligence Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+CS 440,CS,440,Foundations of Cybersecurity,GRD - Graded,Yes,Yes,TRCK - CS/IS: Cybersecurity Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 441,CS,441,Network Security,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Info Security & Assur Track; TRCK - CS/IS: Cybersecurity Track,SCIS
+CS 442,CS,442,Data Security and Privacy,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Info Security & Assur Track; TRCK - CS/IS: Cybersecurity Track,SCIS
+CS 443,CS,443,Software and Systems Security,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Info Security & Assur Track; TRCK - CS/IS: Cybersecurity Track; TRCK - CS: Cyber-Physical Systems Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Product Development Track; TRCK - CS: Software Systems Track,SCIS
+CS 444,CS,444,Strategic Cybersecurity Management,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Info Security & Assur Track; TRCK - CS/IS: Cybersecurity Track,SCIS
+CS 445,CS,445,Cyber Threat Intelligence,GRD - Graded,Yes,Yes,TRCK - CS/IS: Cybersecurity Track,SCIS
+CS 445S,CS,445S,Cyber Threat Intelligence,GRD - Graded,No,,,SCIS
+CS 446,CS,446,Offensive Cybersecurity,GRD - Graded,Yes,Yes,TRCK - CS/IS: Cybersecurity Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 447,CS,447,IT Audit and Data Protection,GRD - Graded,Yes,Yes,TRCK - CS/IS: Cybersecurity Track; TRCK - IS/T4BS: Product Development Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+CS 448,CS,448,Digital Forensics,GRD - Graded,No,Yes,TRCK - CS/IS: Cybersecurity Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+CS 449,CS,449,Purple Teaming and Adversary Emulation,GRD - Graded,Yes,Yes,TRCK - CS/IS: Cybersecurity Track; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 460,CS,460,Intelligent Cyber-Physical Systems,GRD - Graded,Yes,Yes,TRCK - CS: Cyber-Physical Systems Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - CS: Software Systems Track; TRCK - IS/T4BS: Product Development Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+CS 461,CS,461,Mobile & Pervasive Computing and Applications,GRD - Graded,Yes,Yes,TRCK - CS: Cyber-Physical Systems Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track; TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - CS: Software Systems Track,SCIS
+CS 462,CS,462,Internet of Things: Technology and Applications,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - Analytics Major: Operational Track; TRCK - Analytics Major: Urban and Regional Track; TRCK - CS: Cyber-Physical Systems Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+CS 463,CS,463,Computer Graphics and Virtual Reality,GRD - Graded,Yes,Yes,TRCK - CS: Cyber-Physical Systems Track; TRCK - CS: Software Systems Track,SCIS
+CS 464,CS,464,Full Stack Development,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 465,CS,465,Advanced Database Systems,GRD - Graded,Yes,Yes,TRCK - CS: Software Systems Track; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 466,CS,466,Web3 Development,GRD - Graded,Yes,Yes,TRCK - CS: Software Systems Track,SCIS
+CS 467,CS,467,Open-Source Software Systems,GRD - Graded,Yes,Yes,TRCK - CS: Software Systems Track; TRCK - IS/T4BS: Product Development Track,SCIS
+CS 470,CS,470,Guided Research in Computer Science,GRD - Graded,Yes,,,SCIS
+CS 471,CS,471,Guided Research in Computer Science II,GRD - Graded,Yes,,,SCIS
+CS 472,CS,472,Guided Advanced Research in Computer Science,GRD - Graded,Yes,,,SCIS
+CS 480,CS,480,Computer Science Project Experience,GRD - Graded,Yes,,,SCIS
+CS 490,CS,490,Computer Science Work-Study Elective,PNP - Pass/Fail,Yes,Yes,,SCIS
+DSA 201,DSA,201,Statistical Inference for Data Science,GRD - Graded,Yes,Yes,,SOE
+DSA 211,DSA,211,Statistical Learning,GRD - Graded,Yes,Yes,,SOE
+DSA 212,DSA,212,Data Analytics with R,GRD - Graded,Yes,Yes,,SOE
+DSA 301,DSA,301,Time Series Data Analysis,GRD - Graded,Yes,Yes,TRCK - Actuarial Science Major: Industry Intgrt Track,SOE
+DSA 302,DSA,302,Financial Data Analysis,GRD - Graded,Yes,Yes,,SOE
+DSA 303,DSA,303,Spatial Data Analysis,GRD - Graded,Yes,Yes,,SOE
+DSA 304,DSA,304,Social and Economic Network Data Analysis,GRD - Graded,Yes,Yes,,SOE
+DSA 305,DSA,305,Panel Data Analysis,GRD - Graded,Yes,Yes,,SOE
+DSA 306,DSA,306,Big Data Analytics,GRD - Graded,Yes,Yes,,SOE
+DSA 307,DSA,307,Big Data Analytics with Spark,GRD - Graded,Yes,Yes,,SOE
+DSA 308,DSA,308,SQL and NoSQL Databases,GRD - Graded,Yes,,,SOE
+DSA 311,DSA,311,Machine Learning with Applications in Economics,GRD - Graded,Yes,Yes,,SOE
+DSA 312,DSA,312,Data Science with Python,GRD - Graded,Yes,Yes,,SOE
+ECON 001,ECON,001,Introductory Economics,GRD - Graded,Yes,,,SOE
+ECON 101,ECON,101,Intermediate Microeconomics,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Culture,SOE
+ECON 102,ECON,102,Intermediate Macroeconomics,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Public Policy,SOE
+ECON 103,ECON,103,International Economics A,GRD - Graded,Yes,,,SOE
+ECON 104,ECON,104,Mathematics for Economics,GRD - Graded,Yes,,,SOE
+ECON 106,ECON,106,Game Theory: Introduction and Applications,GRD - Graded,Yes,,TRCK - Culture,SOE
+ECON 107,ECON,107,Introduction to Econometrics,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track,SOE
+ECON 111,ECON,111,Microeconomics 1,GRD - Graded,Yes,,,SOE
+ECON 112,ECON,112,Macroeconomics 1,GRD - Graded,Yes,,,SOE
+ECON 113,ECON,113,Economics of Globalisation,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,SOE
+ECON 113S,ECON,113S,Economic Globalisation and Asia,GRD - Graded,No,,,SOE
+ECON 114,ECON,114,Economics of Privatisation and Regulation,GRD - Graded,Yes,,,SOE
+ECON 116,ECON,116,Economic History,GRD - Graded,No,,,SOE
+ECON 117,ECON,117,Economic Globalisation and Asia,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,SOE
+ECON 118,ECON,118,Economic Development in Asia,GRD - Graded,No,,TRCK - Culture; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOE
+ECON 120,ECON,120,Maritime Industry Economics,GRD - Graded,No,,TRCK - Culture,SOE
+ECON 123,ECON,123,Financial Programming and Policy,GRD - Graded,Yes,,TRCK - Public Policy,SOE
+ECON 124,ECON,124,Macroeconomic Management and Financial Sector Issues,GRD - Graded,No,,,SOE
+ECON 125,ECON,125,Economics of the Financial System,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 128,ECON,128,The Economic Growth of East and South Asia,GRD - Graded,No,,,SOE
+ECON 131,ECON,131,Maritime Economics and Shipping Finance,GRD - Graded,No,,TRCK - Maritime Economics Concentration; TRCK - Public Policy,SOE
+ECON 132,ECON,132,Port Economics and Management,GRD - Graded,No,,TRCK - Maritime Economics Concentration,SOE
+ECON 145,ECON,145,Introductory Data Analytics in Healthcare,GRD - Graded,No,Yes,,SOE
+ECON 155,ECON,155,Healthcare Management,GRD - Graded,No,,,SOE
+ECON 203,ECON,203,International Economics,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,SOE
+ECON 204,ECON,204,Development Economics,GRD - Graded,Yes,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Sustainable Futures Track; TRCK - Public Policy,SOE
+ECON 206,ECON,206,Game Theory,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track,SOE
+ECON 207,ECON,207,Intermediate Econometrics,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - ECON: Quantitative Econ Track,SOE
+ECON 208,ECON,208,Industrial Organisation,GRD - Graded,Yes,,TRCK - Culture; TRCK - Maritime Economics Concentration,SOE
+ECON 209,ECON,209,Labour Economics,GRD - Graded,Yes,,TRCK - Culture; TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOE
+ECON 210,ECON,210,Monetary Economics,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 211,ECON,211,Public Sector Economics,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOE
+ECON 212,ECON,212,Real Estate Economics,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track,SOE
+ECON 213,ECON,213,Environmental Economics,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track; TRCK - Public Policy,SOE
+ECON 214,ECON,214,Mathematical Economics,GRD - Graded,Yes,,,SOE
+ECON 215,ECON,215,Health Economics,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 216,ECON,216,Economics of Ageing,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 216S,ECON,216S,Economics of Ageing in Asia,GRD - Graded,No,,,SOE
+ECON 217,ECON,217,Macroeconomics of Income Distribution,GRD - Graded,Yes,,TRCK - PLE: Distribution and Justice Track,SOE
+ECON 219,ECON,219,Organisational Economics,GRD - Graded,Yes,,,SOE
+ECON 220,ECON,220,Economic Growth,GRD - Graded,Yes,,TRCK - PLE: Distribution and Justice Track,SOE
+ECON 221,ECON,221,Financial Econometrics,GRD - Graded,No,,,SOE
+ECON 222,ECON,222,"Economics of Privatisation, Regulation and Competition Policy",GRD - Graded,Yes,,TRCK - Public Policy,SOE
+ECON 225,ECON,225,Health Systems and Policy,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 226,ECON,226,Urban Economics and Policy,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOE
+ECON 228,ECON,228,Economic Analysis of Multinational Firms,GRD - Graded,Yes,,TRCK - Culture,SOE
+ECON 229,ECON,229,The Economics of Asymmetric Information,GRD - Graded,Yes,,,SOE
+ECON 230,ECON,230,Urban Economics and Real Estate,GRD - Graded,Yes,,TRCK - Public Policy,SOE
+ECON 231,ECON,231,Economic Aspects of Maritime Law,GRD - Graded,Yes,,TRCK - Maritime Economics Concentration; TRCK - Public Policy,SOE
+ECON 233,ECON,233,Economic Forecasting,GRD - Graded,Yes,Yes,TRCK - Actuarial Science Major: Actuarial Analyst Track,SOE
+ECON 234,ECON,234,International Trade,GRD - Graded,Yes,,TRCK - ECON: Quantitative Econ Track,SOE
+ECON 235,ECON,235,International Macroeconomics,GRD - Graded,Yes,,TRCK - ECON: Quantitative Econ Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 238,ECON,238,Political Economy of Globalization,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track; TRCK - Public Policy,SOE
+ECON 239,ECON,239,Human Capital and Economics of Education,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 240,ECON,240,Family and the Society: Economic Theories and Practices,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 241,ECON,241,Strategic Thinking,GRD - Graded,Yes,,,SOE
+ECON 242,ECON,242,Political Economy Analysis of Institutions,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 243,ECON,243,Demographic and Family Economics,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track,SOE
+ECON 244,ECON,244,Behavioural Economics,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track,SOE
+ECON 245,ECON,245,Applied Healthcare Analytics,GRD - Graded,Yes,Yes,,SOE
+ECON 247,ECON,247,Overseas Project Experience (Economics of a Green Economy: An Introduction),GRD - Graded,Yes,,,SOE
+ECON 248,ECON,248,Overseas Project Experience (Macroeconomics in Asia),GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 249,ECON,249,Empirical Economics,GRD - Graded,Yes,,,SOE
+ECON 251,ECON,251,Microeconomics 2,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 252,ECON,252,Macroeconomics 2,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 253,ECON,253,Infrastructure Economics and Policy,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track; TRCK - PLE: Public Policy and Governance Track,SOE
+ECON 301,ECON,301,Advanced Microeconomics,GRD - Graded,Yes,,TRCK - ECON: Quantitative Econ Track; TRCK - PLE: Choice and Behaviour Track,SOE
+ECON 302,ECON,302,Advanced Macroeconomics,GRD - Graded,Yes,,TRCK - ECON: Quantitative Econ Track,SOE
+ECON 305,ECON,305,Advanced Mathematical Methods,GRD - Graded,Yes,,,SOE
+ECON 307,ECON,307,The Economics of Politics,GRD - Graded,Yes,,TRCK - Culture; TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOE
+ECON 308,ECON,308,Empirical Industrial Economics,GRD - Graded,Yes,,,SOE
+ECON 315,ECON,315,Economic Dynamics,GRD - Graded,Yes,,,SOE
+ECON 325,ECON,325,Asian Monetary Policy,GRD - Graded,Yes,,TRCK - Public Policy,SOE
+ECON 350,ECON,350,Research Methods in Economics,GRD - Graded,Yes,,,SOE
+ECON 400,ECON,400,Senior Thesis,HON - Honours Course,Yes,,,SOE
+ECON 401,ECON,401,Economics Work-Study Elective,PNP - Pass/Fail,No,,,SOE
+ECON 490,ECON,490,Health Economics and Management Work-Study Elective,PNP - Pass/Fail,No,,,SOE
+ENGL 001,ENGL,001,From Text to Screen: Shakespeare on Film,GRD - Graded,No,,,SOSS
+ENGL 002,ENGL,002,Creative Writing,GRD - Graded,No,,,SOSS
+ENGL 004,ENGL,004,Living Better: Literature and Technology,GRD - Graded,No,,,SOSS
+FNAR 001,FNAR,001,Dance: East and West,GRD - Graded,Yes,,,SOSS
+FNAR 002,FNAR,002,Art: East and West,GRD - Graded,No,,,SOSS
+FNCE 210,FNCE,210,International Finance,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 213,FNCE,213,Entrepreneurial Finance,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Wealth Management Track; TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+FNCE 315,FNCE,315,Analytics in Finance And Real Estate,GRD - Graded,Yes,Yes,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: Real Estate Track,LKCSB
+FNCE 101,FNCE,101,Finance,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Law: Corporate Transaction Track,LKCSB
+FNCE 102,FNCE,102,Financial Markets and Investments,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track,LKCSB
+FNCE 103,FNCE,103,Finance For Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,LKCSB
+FNCE 104,FNCE,104,Financial Management,GRD - Graded,Yes,,,LKCSB
+FNCE 201,FNCE,201,Corporate Finance,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track,LKCSB
+FNCE 203,FNCE,203,Analysis of Equity Securities,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 204,FNCE,204,Analysis of Fixed-Income Securities,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 217,FNCE,217,Wealth Management and Advisory,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 218,FNCE,218,Wealth Management and the Law,GRD - Graded,Yes,,TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 221,FNCE,221,Investment Banking,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track,LKCSB
+FNCE 225,FNCE,225,Retail Banking,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track,LKCSB
+FNCE 229,FNCE,229,Corporate Banking,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track,LKCSB
+FNCE 231,FNCE,231,Real Estate Investments and Finance,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track,LKCSB
+FNCE 232,FNCE,232,Project Financing,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Real Estate Track,LKCSB
+FNCE 234,FNCE,234,Real Estate Valuation and Taxation,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 235,FNCE,235,Real Estate Development,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track,LKCSB
+FNCE 305,FNCE,305,Analysis of Derivative Securities,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 307,FNCE,307,Advanced Portfolio Management,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 310,FNCE,310,Trade Finance,GRD - Graded,Yes,,TRCK - Finance Major: International Trading Track; TRCK - Maritime Economics Concentration; TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+FNCE 311,FNCE,311,Mergers and Acquisitions,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track,LKCSB
+FNCE 312,FNCE,312,Behavioral Finance,GRD - Graded,Yes,,TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 313,FNCE,313,"Financial Innovation, Blockchains and Decentralised Finance",GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: Investment Banking/Banking Track,LKCSB
+FNCE 314,FNCE,314,Sustainable Finance,GRD - Graded,Yes,,TRCK - Accounting Major: Sustainability Accounting Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Sustainable Finance Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 316,FNCE,316,"Financial Literacy, Inclusion, and Technology",GRD - Graded,Yes,,,LKCSB
+FNCE 317,FNCE,317,Private Banking Work-Study Internship,WSI - Pass/Fail (Work-Study Internship),Yes,,,LKCSB
+FNCE 318,FNCE,318,Sustainable Finance Instruments,GRD - Graded,Yes,,TRCK - Finance Major: Sustainable Finance Track,LKCSB
+FNCE 319,FNCE,319,Sustainability Risk Management,GRD - Graded,Yes,,TRCK - Finance Major: Sustainable Finance Track,LKCSB
+FNCE 320,FNCE,320,Sectoral Decarbonisation Knowledge,GRD - Graded,Yes,,TRCK - Accounting Major: Sustainability Accounting Track; TRCK - Finance Major: Sustainable Finance Track,LKCSB
+FNCE 321,FNCE,321,Carbon Markets and Products,GRD - Graded,Yes,,TRCK - Finance Major: Sustainable Finance Track,LKCSB
+FNCE 322,FNCE,322,Sustainable and Impact Investing,GRD - Graded,Yes,,TRCK - Finance Major: Sustainable Finance Track,LKCSB
+FNCE 323,FNCE,323,Family Office Advisory,GRD - Graded,Yes,,TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 388,FNCE,388,Finance Work-Study Elective,PNP - Pass/Fail,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - Finance Major: International Trading Track; TRCK - Finance Major: Investment Banking/Banking Track; TRCK - Finance Major: Real Estate Track; TRCK - Finance Major: Sustainable Finance Track; TRCK - Finance Major: Wealth Management Track,LKCSB
+FNCE 400,FNCE,400,Guided Research in Business (Finance),GRD - Graded,Yes,,,LKCSB
+GA 102,GA,102,Southeast Asian Literature,GRD - Graded,No,,,SOSS
+GA 103,GA,103,Changing Policyscapes in Singapore,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+GA 203,GA,203,History of Southeast Asia,GRD - Graded,No,,,SOSS
+GA 303,GA,303,"Special Topics in Asian History, Culture, and Society",GRD - Graded,Yes,,,SOSS
+GA 304,GA,304,"Special Topics in Asian Politics, Economics, and Law",GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+GA 305,GA,305,Global Asia Study Mission,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,SOSS
+GA 306,GA,306,Special Project,GRD - Graded,No,,,SOSS
+GA 307,GA,307,IAS/GA Independent Project,GRD - Graded,No,,,SOSS
+GA 308,GA,308,Overseas Project Experience (Applied Social Sciences in Globalised Asia),GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,SOSS
+HUMN 004,HUMN,004,Culture Identities and Arts,GRD - Graded,No,,TRCK - Culture,SOSS
+HUMN 009,HUMN,009,Why We Work: Different Perspectives on the Value of Work and Play,GRD - Graded,Yes,,,SOSS
+HUMN 010,HUMN,010,Governance of Ethnic Relations in Singapore,GRD - Graded,No,,TRCK - Public Policy,SOSS
+HUMN 011,HUMN,011,20th Century Chinese Literature: Socio-ideological Evolution,GRD - Graded,No,,,SOSS
+HUMN 012,HUMN,012,Education and Society,GRD - Graded,No,,,SOSS
+HUMN 013,HUMN,013,Women and New Media,GRD - Graded,No,,,SOSS
+HUMN 015,HUMN,015,"Global-City Stage - Singapore in the World, the World in Singapore",GRD - Graded,No,,,SOSS
+HUMN 016,HUMN,016,Foundations of Societal Leadership,GRD - Graded,No,,,SOSS
+HUMN 017,HUMN,017,A Cultural Introduction to India: From Indus Valley to Infosys,GRD - Graded,No,,,SOSS
+HUMN 018,HUMN,018,Understanding Singapore Politics,GRD - Graded,No,,,SOSS
+HUMN 019,HUMN,019,Asian Organised Crime: A Multidisciplinary Perspective,GRD - Graded,No,,,SOSS
+HUMN 021,HUMN,021,Religions in Asia,GRD - Graded,No,,,SOSS
+IAS 202,IAS,202,Asia and the World in the Twentieth Century,GRD - Graded,No,,,SOSS
+IAS 301,IAS,301,"Culture, Society, and Religion in Contemporary Indonesia",GRD - Graded,No,,,SOSS
+IAS 302,IAS,302,Emerging Powers in Asia,GRD - Graded,No,,,SOSS
+IDIS 001,IDIS,001,Analytical Skills,GRD - Graded,Yes,,,SOSS
+IDIS 009,IDIS,009,"Intellectual Assets, Technology and Society",GRD - Graded,No,,,SOSS
+IDIS 010,IDIS,010,Southeast Asia: Past and Present,GRD - Graded,No,,,SOSS
+IDIS 100,IDIS,100,Research Methods in Sociology and Political Science,GRD - Graded,Yes,,TRCK - Analytics Major: Urban and Regional Track; TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+IDIS 103,IDIS,103,"Understanding Drone & Robotic Technology - History, Usage, Ethics & Legal Issues",GRD - Graded,Yes,,,SOSS
+IDIS 110,IDIS,110,Social Science Practicum,PNP - Pass/Fail,No,,,SOSS
+IDIS 201,IDIS,201,Overseas Project Experience (Sustainability Communication in Asia),GRD - Graded,No,,,CIS
+IDIS 202,IDIS,202,Promoting Sustainability,GRD - Graded,No,,,CIS
+IDIS 204,IDIS,204,SuperConcepts: Thinking 360°,GRD - Graded,No,,,CIS
+IDIS 205,IDIS,205,The Geopolitics of Technology: Southeast Asia in an Age of U.S.-China Rivalry,GRD - Graded,No,Yes,,CIS
+IDIS 300,IDIS,300,Scholars Study Mission,PNP - Pass/Fail,No,,,LKCSB
+IDIS 301,IDIS,301,GIS Capstone: An Interdisciplinary Approach to Achieving Significance in the Third Age,GRD - Graded,No,,,LKCSB
+IDST 300,IDST,300,Independent Study,GRD - Graded,No,,,LKCSB
+IDST 302,IDST,302,Independent Study,GRD - Graded,No,,,SOE
+IDST 303,IDST,303,Independent Study,GRD - Graded,No,,,SCIS
+IDST 304,IDST,304,Independent Study,GRD - Graded,No,,,SOSS
+IDST 305,IDST,305,Independent Study,GRD - Graded,No,,,CIS
+INDN 201,INDN,201,Bahasa Indonesia,GRD - Graded,Yes,,,SOSS
+INTS 001,INTS,001,"Perspectives, Challenges, and Insights in Singapore",GRD - Graded,No,,,CIS
+INTS 002,INTS,002,ASEAN Perspectives on Contemporary Issues,GRD - Graded,No,,TRCK - PLE: Global Studies Track,CIS
+INTS 101,INTS,101,Methods Across Majors: An Interdisciplinary Introduction to Research,GRD - Graded,No,,,CIS
+INTS 202,INTS,202,Creating Integrative Solutioning through Projects (CIS Projects),GRD - Graded,Yes,,,CIS
+INTS 203,INTS,203,Conceptualising Integrative Solutions through Research Design (CIS Research Design),PNP - Pass/Fail,No,,,CIS
+INTS 302,INTS,302,Modern Challenges,GRD - Graded,No,,,CIS
+INTS 303,INTS,303,Integrative Studies Work-Study Elective,PNP - Pass/Fail,No,,,CIS
+INTS 304,INTS,304,The Human Condition: Who are we? What are we?,GRD - Graded,Yes,,,CIS
+INTS 401,INTS,401,Senior Thesis,GRD - Graded,No,,,CIS
+INTS 402,INTS,402,Capstone Project,GRD - Graded,No,,,CIS
+INTS 403,INTS,403,Capstone Project,GRD - Graded,No,,,CIS
+IS 215,IS,215,Digital Business - Technologies and Transformation,GRD - Graded,Yes,,,SCIS
+IS 404,IS,404,Technology Entrepreneurship Study Mission (Asia),PNP - Pass/Fail,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 405,IS,405,Technology Entrepreneurship Study Mission (Non-Asia),PNP - Pass/Fail,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 406,IS,406,Supply Chain Processes and Technology,GRD - Graded,No,,TRCK - Adv Bus Tech Major: Enterprise Systems & Sol Track; TRCK - Analytics Major: Operational Track; TRCK - Maritime Economics Concentration,SCIS
+IS 425,IS,425,Digital Transformation Strategy,GRD - Graded,No,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 428,IS,428,Visual Analytics for Business Intelligence,GRD - Graded,No,Yes,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 432,IS,432,Public Sector Systems,GRD - Graded,Yes,Yes,,SCIS
+IS 433,IS,433,Information Security Management,GRD - Graded,Yes,,TRCK - Adv Bus Tech Major: Info Security & Assur Track,SCIS
+IS 438,IS,438,Financial Technology Study Mission,PNP - Pass/Fail,No,,,SCIS
+IS 440,IS,440,Design Thinking for IT projects,GRD - Graded,No,,,SCIS
+IS 444,IS,444,Digital Banking Enterprise Architecture,GRD - Graded,Yes,Yes,TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 445,IS,445,Corporate Banking Technology,GRD - Graded,No,Yes,TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 446,IS,446,Managing Customer Relations with Analytics,GRD - Graded,No,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 447,IS,447,Smart Healthcare in Asia,GRD - Graded,No,Yes,TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+IS 456,IS,456,Overseas Project Experience (IS Technopreneurship),GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 105,IS,105,Business Data Management,GRD - Graded,Yes,,TRCK - Accounting Major: Data Analytics Track; TRCK - Finance Major: Finance Analytics Track; TRCK - Law: Law and Technology Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,SCIS
+IS 105S,IS,105S,Business Data Management,GRD - Graded,No,,,SCIS
+IS 110,IS,110,Information Systems and Innovation,GRD - Graded,Yes,,,SCIS
+IS 111,IS,111,Introduction to Programming,GRD - Graded,Yes,,TRCK - Accounting Major: Data Analytics Track; TRCK - Law: Law and Technology Track,SCIS
+IS 112,IS,112,Data Management,GRD - Graded,Yes,,TRCK - Accounting Major: Data Analytics Track; TRCK - Analytics Major: Accounting Track; TRCK - Finance Major: Finance Analytics Track; TRCK - Law: Law and Technology Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,SCIS
+IS 113,IS,113,Web Application Development I,GRD - Graded,Yes,,TRCK - Technology for Business: Solutions Track,SCIS
+IS 114,IS,114,Computing Fundamentals,GRD - Graded,Yes,,,SCIS
+IS 115,IS,115,Algorithms and Programming,GRD - Graded,Yes,,,SCIS
+IS 210,IS,210,Business Process Analysis & Solutioning,GRD - Graded,Yes,,TRCK - Technology for Business: Solutions Track,SCIS
+IS 211,IS,211,Interaction Design and Prototyping,GRD - Graded,Yes,,TRCK - COMM: Data; TRCK - Technology for Business: Solutions Track,SCIS
+IS 212,IS,212,Software Project Management,GRD - Graded,Yes,,TRCK - Technology for Business: Solutions Track,SCIS
+IS 213,IS,213,Enterprise Solution Development,GRD - Graded,Yes,,TRCK - Technology for Business: Solutions Track,SCIS
+IS 214,IS,214,Enterprise Solution Management,GRD - Graded,Yes,,TRCK - Technology for Business: Solutions Track,SCIS
+IS 216,IS,216,Web Application Development II,GRD - Graded,Yes,,TRCK - IS Major: Software Development Track,SCIS
+IS 217,IS,217,Analytics Foundation,GRD - Graded,Yes,Yes,TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,SCIS
+IS 410,IS,410,Advanced Data Management,GRD - Graded,Yes,,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Advanced Technology Track,SCIS
+IS 412,IS,412,Enterprise Business Solutions,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Enterprise Systems & Sol Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 414,IS,414,Search Engine Technologies,GRD - Graded,Yes,,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Marketing Track,SCIS
+IS 415,IS,415,Geospatial Analytics and Applications,GRD - Graded,No,Yes,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Advanced Technology Track; TRCK - Analytics Major: Urban and Regional Track; TRCK - CS: Cyber-Physical Systems Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 417,IS,417,Data Warehousing and Business Analytics,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Accounting Track; TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 419,IS,419,Retail Banking and Mobile Technology,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Banking Proc & Tech Track; TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 421,IS,421,Enterprise Analytics for Decision Support,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - Analytics Major: Operational Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 423,IS,423,Financial Markets Processes and Technology,GRD - Graded,No,Yes,TRCK - Adv Bus Tech Major: Banking Proc & Tech Track; TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 424,IS,424,Data Mining and Business Analytics,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Bus Intelli & Analytics Track; TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 429,IS,429,Cloud Computing and SaaS Solutions,GRD - Graded,Yes,,TRCK - Adv Bus Tech Major: Enterprise Systems & Sol Track,SCIS
+IS 430,IS,430,Digital Payments and Innovation,GRD - Graded,Yes,Yes,TRCK - Adv Bus Tech Major: Banking Proc & Tech Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 434,IS,434,Social Analytics and Applications,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - Analytics Major: Marketing Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 442,IS,442,Object Oriented Programming,GRD - Graded,Yes,,TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 450,IS,450,Text Mining and Language Processing,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 451,IS,451,Digital Analytics Technology,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 452,IS,452,Blockchain Applications in Financial Services,GRD - Graded,No,Yes,TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 452S,IS,452S,Blockchain Applications in Asia-Pacific's Financial Services,GRD - Graded,No,,,SCIS
+IS 453,IS,453,Financial Analytics,GRD - Graded,Yes,Yes,TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 454,IS,454,Applied Enterprise Analytics,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 455,IS,455,Overseas Project Experience (Data Analytics in Asia),GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 457,IS,457,Fairness in Socio-technical Systems,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - PLE: Distribution and Justice Track,SCIS
+IS 458,IS,458,Cloud Management and Engineering,GRD - Graded,Yes,,TRCK - CS: Cyber-Physical Systems Track; TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 459,IS,459,Big Data Architecture,GRD - Graded,Yes,,TRCK - IS Major: Software Development Track; TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 460,IS,460,Machine Learning and Applications,GRD - Graded,Yes,,TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 461,IS,461,AI Governance,GRD - Graded,No,,TRCK - IS/T4BS: Business Analytics Track; TRCK - PLE: Public Policy and Governance Track,SCIS
+IS 462,IS,462,Virtual Reality for Business,GRD - Graded,Yes,,TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 463,IS,463,Digital Technologies for Environmental Sustainability,GRD - Graded,Yes,,TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - PLE: Sustainable Futures Track,SCIS
+IS 463S,IS,463S,Digital Technologies for Environmental Sustainability,GRD - Graded,Yes,,,SCIS
+IS 464,IS,464,Data Analytics and Technology Guided External Course,PNP - Pass/Fail,No,Yes,,SCIS
+IS 465,IS,465,Quantum Computing in Financial Services,GRD - Graded,No,,TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 465S,IS,465S,Quantum Computing in Financial Services,GRD - Graded,No,,,SCIS
+IS 466,IS,466,Digital Ethics for Responsible Computing,GRD - Graded,No,,TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+IS 467,IS,467,Low Code Solution Development,GRD - Graded,No,,TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Financial Technology Track; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 468,IS,468,Sustainable Digital Cities,GRD - Graded,No,Yes,TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SCIS
+IS 469,IS,469,Generative and Agentic AI,GRD - Graded,Yes,,TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 470,IS,470,Guided Research in Computing,GRD - Graded,Yes,Yes,,SCIS
+IS 471,IS,471,Guided Research in Computing 2,GRD - Graded,Yes,Yes,,SCIS
+IS 472,IS,472,Guided Advanced Research in Computing,GRD - Graded,Yes,Yes,,SCIS
+IS 480,IS,480,IS Application Project,GRD - Graded,Yes,Yes,,SCIS
+IS 481,IS,481,IS Application Project 2,GRD - Graded,Yes,,,SCIS
+IS 483,IS,483,IS/SMT/C&L Project Experience (Applications),GRD - Graded,No,,,SCIS
+IS 484,IS,484,IS Project Experience [FinTech],GRD - Graded,No,Yes,,SCIS
+IS 485,IS,485,IS/SMT/C&L Project Experience (Research),GRD - Graded,No,,,SCIS
+IS 490,IS,490,Google Analytics Work-Study Elective,PNP - Pass/Fail,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+IS 491,IS,491,Analytics and Cloud Technology Work-Study Elective,PNP - Pass/Fail,Yes,Yes,TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions,SCIS
+IS 492,IS,492,Cloud Solution Development Work-Study Elective,PNP - Pass/Fail,Yes,,TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+IS 493,IS,493,Information Systems Work-Study Elective,PNP - Pass/Fail,Yes,Yes,,SCIS
+IS 4000,IS,4000,Application of AI in Financial Services,GRD - Graded,Yes,,TRCK - Finance Major: Finance Analytics Track; TRCK - IS/T4BS: Financial Technology Track,SCIS
+IS 4001,IS,4001,Smart Building Analytics,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track; TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+IS 4002,IS,4002,Financial Services AI Immersion Program,PNP - Pass/Fail,Yes,,TRCK - IS/T4BS: Financial Technology Track,SCIS
+LAW 4009,LAW,4009,China’s BRI: Practical Legal and Commercial Aspects of Cross-Border Projects on the New Silk Route,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track,YPHSL
+LAW 4025,LAW,4025,Overseas Project Experience (Law in Asia),PNP - Pass/Fail,No,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 404,LAW,404,Public International Law,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 410,LAW,410,World Trade Organization: Law and Policy,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 419,LAW,419,International and Comparative Criminal Justice,GRD - Graded,No,,,YPHSL
+LAW 438,LAW,438,Law Study Mission to Asia,PNP - Pass/Fail,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 472,LAW,472,Information & Communication Technology and Law: Transactions,GRD - Graded,Yes,Yes,,YPHSL
+LAW 473,LAW,473,Information & Communication Technology and Law: Intermediaries,GRD - Graded,Yes,Yes,,YPHSL
+LAW 481,LAW,481,International Mediation Law and Practice,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 485,LAW,485,Intellectual Property and International Trade,GRD - Graded,Yes,,,YPHSL
+LAW 486,LAW,486,Privacy and Data Protection Law,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 489,LAW,489,Introduction to Law and Technology,GRD - Graded,Yes,Yes,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 491,LAW,491,Law and Digital Commerce,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 493,LAW,493,Intellectual Property Law and Competition Law at Interplay,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 306,LAW,306,Law of Evidence & Civil Procedure,GRD - Graded,Yes,,,YPHSL
+LAW 400,LAW,400,Directed Research,GRD - Graded,Yes,,,YPHSL
+LAW 401,LAW,401,Intellectual Property Law,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 402,LAW,402,Chinese Contract Law,GRD - Graded,No,,,YPHSL
+LAW 403,LAW,403,Negotiation and Mediation for Lawyers,GRD - Graded,Yes,,,YPHSL
+LAW 405,LAW,405,Information Technology and the Law,GRD - Graded,Yes,,TRCK - Law: Law and Technology Track,YPHSL
+LAW 406,LAW,406,International Commercial Arbitration,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 407,LAW,407,Complex International Litigation,GRD - Graded,Yes,,,YPHSL
+LAW 408,LAW,408,Chinese Foreign Investment Law,GRD - Graded,Yes,,,YPHSL
+LAW 409,LAW,409,"Law of Confidential Information, Trade Secrets and Privacy",GRD - Graded,Yes,Yes,,YPHSL
+LAW 411,LAW,411,Corporate Crime,GRD - Graded,Yes,,,YPHSL
+LAW 412,LAW,412,Islamic Commercial Law,GRD - Graded,No,,,YPHSL
+LAW 413,LAW,413,Banking Law,GRD - Graded,Yes,,,YPHSL
+LAW 414,LAW,414,International Commercialisation of Intellectual Property Rights,GRD - Graded,Yes,,TRCK - Law: Law and Technology Track,YPHSL
+LAW 415,LAW,415,International Patent Law and Policy,GRD - Graded,Yes,,,YPHSL
+LAW 416,LAW,416,International Moots 1,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 417,LAW,417,Law of Mergers and Acquisitions,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 418,LAW,418,Insurance Law,GRD - Graded,Yes,,,YPHSL
+LAW 421,LAW,421,Law of Corporate Finance,GRD - Graded,Yes,,,YPHSL
+LAW 422,LAW,422,Trade and Investment Law,GRD - Graded,Yes,,,YPHSL
+LAW 423,LAW,423,Maritime and Admiralty Law in International Commerce,GRD - Graded,Yes,,,YPHSL
+LAW 424,LAW,424,Personal Property,GRD - Graded,Yes,,,YPHSL
+LAW 425,LAW,425,Advocacy,GRD - Graded,Yes,,,YPHSL
+LAW 426,LAW,426,Law and Policy of Ethnic Relations in Singapore,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 427,LAW,427,Comparative Law of Sales,GRD - Graded,Yes,,,YPHSL
+LAW 428,LAW,428,Family Law,GRD - Graded,Yes,,,YPHSL
+LAW 429,LAW,429,Corporate Insolvency Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 430,LAW,430,International Moots 2,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 431,LAW,431,Law and Development,GRD - Graded,Yes,,TRCK - PLE: Sustainable Futures Track,YPHSL
+LAW 432,LAW,432,Foreign Direct Investment Law and Practice,GRD - Graded,Yes,,,YPHSL
+LAW 433,LAW,433,Financial & Securities Regulation,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 434,LAW,434,Global Financial Regulation: Crisis and Coordination,GRD - Graded,Yes,,,YPHSL
+LAW 435,LAW,435,Philosophical Foundations of the International Legal Order,GRD - Graded,Yes,,,YPHSL
+LAW 436,LAW,436,Comparative Law and Economics,GRD - Graded,Yes,,,YPHSL
+LAW 437,LAW,437,Law and the Technologies of the Twenty-First Century,GRD - Graded,Yes,,,YPHSL
+LAW 439,LAW,439,Principles of Singapore Income Tax,GRD - Graded,Yes,,,YPHSL
+LAW 440,LAW,440,Entertainment Law,GRD - Graded,Yes,,,YPHSL
+LAW 441,LAW,441,The Law of Guarantees and Related Securities,GRD - Graded,Yes,,,YPHSL
+LAW 442,LAW,442,Contract Negotiation and Drafting,GRD - Graded,Yes,,,YPHSL
+LAW 443,LAW,443,Law of International Trade,GRD - Graded,Yes,,TRCK - Finance Major: International Trading Track; TRCK - Law: Corporate Transaction Track; TRCK - Ops Mgmt Major: Maritime Business & Ops Track,YPHSL
+LAW 444,LAW,444,Competition Law,GRD - Graded,Yes,,,YPHSL
+LAW 445,LAW,445,Principles of the Law of Restitution,GRD - Graded,No,,,YPHSL
+LAW 446,LAW,446,International Law and Global Politics,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 447,LAW,447,International Construction Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 448,LAW,448,Joint Venture Law (Singapore - Indonesia),GRD - Graded,Yes,,,YPHSL
+LAW 449,LAW,449,Legal and Commercial Principles in Project Financing Transactions,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 450,LAW,450,International Arbitration Practice,GRD - Graded,Yes,,,YPHSL
+LAW 451,LAW,451,Pre-trial Practice in Civil Litigation,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 452,LAW,452,Appellate Practice in Civil Litigation,GRD - Graded,No,,,YPHSL
+LAW 453,LAW,453,An Introduction to International Banking and Financial Regulation,GRD - Graded,No,,,YPHSL
+LAW 454,LAW,454,Law and the Changing Media Environment,GRD - Graded,Yes,,,YPHSL
+LAW 455,LAW,455,Law of Cybercrime and Digital Investigations,GRD - Graded,Yes,,,YPHSL
+LAW 456,LAW,456,Domestic and International Sales,GRD - Graded,Yes,,,YPHSL
+LAW 457,LAW,457,Construction Law,GRD - Graded,Yes,,,YPHSL
+LAW 458,LAW,458,Public International Law and Domestic Law: International Commerce,GRD - Graded,Yes,,,YPHSL
+LAW 459,LAW,459,Drafting in Corporate Practice,GRD - Graded,Yes,,,YPHSL
+LAW 460,LAW,460,Drafting of Commercial Agreements,GRD - Graded,Yes,,,YPHSL
+LAW 461,LAW,461,Principles of Taxation of International Business Transactions,GRD - Graded,No,,,YPHSL
+LAW 462,LAW,462,Introduction to Civil Procedure,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 463,LAW,463,Intellectual Assets and the Law in Asian Economies,GRD - Graded,No,,TRCK - Law: Law and Technology Track,YPHSL
+LAW 464,LAW,464,Legal Issues in E-commerce,GRD - Graded,No,,,YPHSL
+LAW 465,LAW,465,Law Study Mission (to non-Asian Country),PNP - Pass/Fail,Yes,,,YPHSL
+LAW 466,LAW,466,"Evidence, Litigation and the Criminal Process",GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 467,LAW,467,International Financial Regulation,GRD - Graded,No,,,YPHSL
+LAW 468,LAW,468,Foreign Investment Law in China,GRD - Graded,Yes,,,YPHSL
+LAW 471,LAW,471,Capital Markets Law in Asia,GRD - Graded,No,,,YPHSL
+LAW 474,LAW,474,International Dispute Resolution and Arbitration Practice,GRD - Graded,Yes,,,YPHSL
+LAW 475,LAW,475,Transnational Business & Human Rights,GRD - Graded,No,,,YPHSL
+LAW 476,LAW,476,Medical Law and Health Policy,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 477,LAW,477,Law and Psychology,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track; TRCK - PLE: Choice and Behaviour Track,YPHSL
+LAW 478,LAW,478,Professional Mediation Skills,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 480,LAW,480,Foundations of ASEAN Law and Policy,GRD - Graded,No,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 482,LAW,482,Deal-making and Dispute Resolution: Negotiation in an Age of Disruption,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 483,LAW,483,Law & Regulation,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 484,LAW,484,Economic Analysis of Law,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 487,LAW,487,Topics in Financial Crime,GRD - Graded,Yes,,,YPHSL
+LAW 488,LAW,488,International Humanitarian Law,GRD - Graded,No,,,YPHSL
+LAW 490,LAW,490,International and Comparative Insolvency Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 492,LAW,492,Dispute Resolution: The Role of Experts,GRD - Graded,No,,,YPHSL
+LAW 494,LAW,494,Comparative Corporate Governance,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 495,LAW,495,Compliance and Risk Management for Lawyers,GRD - Graded,Yes,,,YPHSL
+LAW 496,LAW,496,Launching an Online Financial Business - the Lawyer’s Role,GRD - Graded,No,,,YPHSL
+LAW 497,LAW,497,Chinese Commercial Arbitration,GRD - Graded,No,,,YPHSL
+LAW 498,LAW,498,State Courts Clerkship Programme,GRD - Graded,No,,,YPHSL
+LAW 499,LAW,499,Legal Commentaries for Practice (Advanced Legal Writing),GRD - Graded,Yes,,,YPHSL
+LAW 4001,LAW,4001,Shareholder Deals and Litigation,GRD - Graded,Yes,,,YPHSL
+LAW 4002,LAW,4002,Legal Analytics and Artificial Intelligence in Law,GRD - Graded,No,Yes,,YPHSL
+LAW 4003,LAW,4003,International and Comparative Secured Transactions Law,GRD - Graded,Yes,,,YPHSL
+LAW 4005,LAW,4005,Comparative Criminal Law,GRD - Graded,Yes,,,YPHSL
+LAW 4006,LAW,4006,Legal Innovation and Technology,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4007,LAW,4007,Advanced Law of Obligations,GRD - Graded,No,,,YPHSL
+LAW 4008,LAW,4008,International Investment Law,GRD - Graded,Yes,,,YPHSL
+LAW 4010,LAW,4010,Legal Design,GRD - Graded,Yes,,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4012,LAW,4012,Entrepreneurship in Singapore - From Cradle To Grave,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4013,LAW,4013,Commercial Remedies in Litigation,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4014,LAW,4014,Dealmaking In Practice,GRD - Graded,Yes,,,YPHSL
+LAW 4015,LAW,4015,FinTech Law,GRD - Graded,Yes,Yes,,YPHSL
+LAW 4016,LAW,4016,Legal Issues in US-China Economic Relations,GRD - Graded,No,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 4017,LAW,4017,Using Dystopian Films To Regulate Against A Dystopian Future,GRD - Graded,No,Yes,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4018,LAW,4018,Dispute Resolution Advocacy,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4019,LAW,4019,Computational Thinking and Legal Technology,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4021,LAW,4021,International Investment Law and the Belt-and-Road Initiative,GRD - Graded,Yes,,,YPHSL
+LAW 4022,LAW,4022,Digital Innovation for Access to Justice,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4023,LAW,4023,The Settlement of Inter-State Disputes,GRD - Graded,No,,,YPHSL
+LAW 4024,LAW,4024,Corporate and Securities Laws in China and US: A Comparison,GRD - Graded,No,,TRCK - Law: Corporate Transaction Track; TRCK - PLE: Global Studies Track,YPHSL
+LAW 4026,LAW,4026,Critical Topics in Chinese Commercial Law,GRD - Graded,No,,,YPHSL
+LAW 4027,LAW,4027,Sustainability Law and Policy,GRD - Graded,Yes,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+LAW 4028,LAW,4028,Advanced Topics in the Belt and Road Initiative Dispute Resolution,GRD - Graded,No,,,YPHSL
+LAW 4029,LAW,4029,Sentencing Advocacy,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4031,LAW,4031,"Regulation: Theory, Law and Policy",GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4032,LAW,4032,Law and Technology,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+LAW 4033,LAW,4033,Advanced Topics in Law and Technology,GRD - Graded,Yes,Yes,,YPHSL
+LAW 4034,LAW,4034,Climate Change Law and Policy,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4035,LAW,4035,"Consumer Law, Digital Market and New Technologies",GRD - Graded,No,Yes,,YPHSL
+LAW 4036,LAW,4036,Global Constitutionalism in a Comparative Perspective,GRD - Graded,Yes,,,YPHSL
+LAW 4037,LAW,4037,Employment Law and Regulations in Singapore,GRD - Graded,No,,,YPHSL
+LAW 4038,LAW,4038,Artificial Intelligence and Law,GRD - Graded,No,,,YPHSL
+LAW 4039,LAW,4039,Community Based Projects in the Real World,GRD - Graded,No,,,YPHSL
+LAW 4040,LAW,4040,International Investment Law and Dispute Resolution,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 4041,LAW,4041,International Anti-Corruption Compliance Law and Practice,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4042,LAW,4042,Sustainability Law,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,YPHSL
+LAW 4043,LAW,4043,The Singapore International Arbitration Centre and Institutional Arbitration: Law and Practice,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4044,LAW,4044,Consumer Law in Australasia,GRD - Graded,No,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 4045,LAW,4045,FinTech: Law and Policy,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4046,LAW,4046,European Business Law,GRD - Graded,No,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 4047,LAW,4047,Commercial Law in Asia,GRD - Graded,No,,TRCK - Law: Corporate Transaction Track; TRCK - PLE: Global Studies Track,YPHSL
+LAW 4048,LAW,4048,Comparative Secured Transactions Law,GRD - Graded,No,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4049,LAW,4049,Advanced Law of Torts,GRD - Graded,Yes,,,YPHSL
+LAW 4050,LAW,4050,The Law and Finance of Corporate Transactions,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4053,LAW,4053,Overseas Project Experience (Non-Asia),PNP - Pass/Fail,No,,,YPHSL
+LAW 4054,LAW,4054,Singapore Competition Policy and Law,GRD - Graded,Yes,,,YPHSL
+LAW 4055,LAW,4055,"Introduction to Large Language Models, GPT and Legal Technology",GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4056,LAW,4056,Civil Litigation Pre-trial Advocacy,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4057,LAW,4057,Comparative Arbitration in East Asia,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4058,LAW,4058,Corporate Deals,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4059,LAW,4059,Understanding Law in Context: A Multidisciplinary Approach,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4062,LAW,4062,International Energy Disputes,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4063,LAW,4063,Advanced Legal Writing: Student Publishing,GRD - Graded,Yes,,,YPHSL
+LAW 4064,LAW,4064,International Law in Practice,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LAW 4065,LAW,4065,Introduction to Dealings in Personal Property,GRD - Graded,No,,,YPHSL
+LAW 4067,LAW,4067,AI Literacy and Digital Innovation for Lawyers,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4069,LAW,4069,Law of Insurance,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4071,LAW,4071,Banking and Finance in Legal Practice,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4072,LAW,4072,Foundations of Financial Crime Compliance,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4076,LAW,4076,The Death of Law,GRD - Graded,No,,,YPHSL
+LAW 4077,LAW,4077,Directed Research (Corporate Transaction),GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4078,LAW,4078,Directed Research (Law & Technology),GRD - Graded,Yes,,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4079,LAW,4079,Directed Research (Dispute Resolution),GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4080,LAW,4080,Legal Information Retrieval and AI,GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4081,LAW,4081,Legal Writing Masterclass,GRD - Graded,Yes,,,YPHSL
+LAW 4082,LAW,4082,Law of Armed Conflict,GRD - Graded,No,,,YPHSL
+LAW 4083,LAW,4083,The Illusion of Rationality in Decision-Making: Insights from Psychology,GRD - Graded,No,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4084,LAW,4084,International Law through a Practical Lens,GRD - Graded,Yes,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4085,LAW,4085,"Rule of Law in Singapore: Approach, Application, and Autochthony",GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 4086,LAW,4086,Singapore Competition Law,GRD - Graded,Yes,,,YPHSL
+LAW 4087,LAW,4087,International Sports Law,PNP - Pass/Fail,No,,,YPHSL
+LAW 4088,LAW,4088,Singapore Taxation Law,GRD - Graded,Yes,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4089,LAW,4089,Commercial Remedies in Litigation and Arbitration,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4090,LAW,4090,International Investment Law and Arbitration,GRD - Graded,Yes,,,YPHSL
+LAW 4091,LAW,4091,"The Economics of Corporate, Finance and Business Law",GRD - Graded,No,,TRCK - Law: Corporate Transaction Track,YPHSL
+LAW 4092,LAW,4092,"Law of Emerging Technologies: Cybersecurity, Cryptocurrency and Artificial Intelligence",GRD - Graded,No,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 4094,LAW,4094,Civil Litigation – Pre-trial Practice,GRD - Graded,Yes,,TRCK - Law: Dispute Resolution Track,YPHSL
+LAW 4095,LAW,4095,Digital Property and Information Law,GRD - Graded,Yes,Yes,TRCK - Law: Law and Technology Track,YPHSL
+LAW 101_601,LAW,101_601,Contract Law 1,GRD - Graded,Yes,,,YPHSL
+LAW 102_602,LAW,102_602,Contract Law 2,GRD - Graded,Yes,,,YPHSL
+LAW 103_603,LAW,103_603,Criminal Law,GRD - Graded,No,,,YPHSL
+LAW 105_605,LAW,105_605,Law of Torts,GRD - Graded,No,,,YPHSL
+LAW 106_606,LAW,106_606,Legal Research and Writing I,GRD - Graded,No,,,YPHSL
+LAW 107_607,LAW,107_607,Legal Research and Writing II,GRD - Graded,Yes,,,YPHSL
+LAW 108_608,LAW,108_608,The Singapore Legal System,PNP - Pass/Fail,No,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LAW 109_609,LAW,109_609,Comparative Legal Systems,GRD - Graded,Yes,,,YPHSL
+LAW 201_621,LAW,201_621,Corporate Law,GRD - Graded,Yes,,,YPHSL
+LAW 202_622,LAW,202_622,Law of Property,GRD - Graded,Yes,,,YPHSL
+LAW 203_623,LAW,203_623,Comparative Legal Systems,GRD - Graded,Yes,,,YPHSL
+LAW 204_624,LAW,204_624,Constitutional and Administrative Law,GRD - Graded,No,,,YPHSL
+LAW 301_631,LAW,301_631,Legal Theory and Philosophy,GRD - Graded,No,,,YPHSL
+LAW 302_632,LAW,302_632,Commercial Conflict of Laws,GRD - Graded,Yes,,,YPHSL
+LAW 303_633,LAW,303_633,Law of Equity & Trusts,GRD - Graded,Yes,,,YPHSL
+LAW 307_637,LAW,307_637,Law of Evidence,GRD - Graded,Yes,,,YPHSL
+LGST 232,LGST,232,The Law and Information Technology in Asia: Developments and Issues,GRD - Graded,No,Yes,TRCK - PLE: Sustainable Futures Track,YPHSL
+LGST 101,LGST,101,Business Law,GRD - Graded,Yes,,,YPHSL
+LGST 102,LGST,102,The Singapore Legal System and Legal Analysis Skills,GRD - Graded,No,,,YPHSL
+LGST 103,LGST,103,"Governance Through Law In Singapore: Institutions, Jurisprudence, And Values",GRD - Graded,No,,,YPHSL
+LGST 201,LGST,201,Company Law,GRD - Graded,Yes,,,YPHSL
+LGST 203,LGST,203,Intellectual Property Rights,GRD - Graded,Yes,Yes,,YPHSL
+LGST 210,LGST,210,Risk and Regulations in Real Estate,GRD - Graded,Yes,,TRCK - Economics Major: Real Estate Track; TRCK - Finance Major: Real Estate Track; TRCK - PLE: Public Policy and Governance Track,YPHSL
+LGST 223,LGST,223,Law of International Trade,GRD - Graded,No,,TRCK - Finance Major: International Trading Track; TRCK - Ops Mgmt Major: Maritime Business & Ops Track,YPHSL
+LGST 233,LGST,233,Health Law and Medical Ethics,GRD - Graded,Yes,,TRCK - PLE: Public Policy and Governance Track,YPHSL
+LGST 234,LGST,234,The Legal Environment of Business: An Asian Perspective,GRD - Graded,Yes,,,YPHSL
+LGST 235,LGST,235,China's Belt and Road Initiative: Challenges and Opportunities,GRD - Graded,Yes,,,YPHSL
+LGST 236,LGST,236,Financial Crime,GRD - Graded,Yes,,TRCK - PLE: Global Studies Track,YPHSL
+LGST 237,LGST,237,"Sustainability, Multinational Corporations and International Law",GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,YPHSL
+MGMT 104,MGMT,104,Corporate Entrepreneurship and Innovation,GRD - Graded,No,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 205,MGMT,205,International Business,GRD - Graded,Yes,,TRCK - Public Policy,LKCSB
+MGMT 206,MGMT,206,Intelligent Organisations,GRD - Graded,No,,TRCK - Public Policy,LKCSB
+MGMT 222,MGMT,222,Family Business,GRD - Graded,No,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 223,MGMT,223,Sustainable Entrepreneurship,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track; TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 233,MGMT,233,Leadership Seminar with CEOs,GRD - Graded,Yes,,,LKCSB
+MGMT 234,MGMT,234,Strategic Management in China,GRD - Graded,No,,,LKCSB
+MGMT 235,MGMT,235,Sustainability Management and Governance,GRD - Graded,No,,TRCK - Accounting Major: Sustainability Accounting Track; TRCK - Finance Major: Sustainable Finance Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,LKCSB
+MGMT 236,MGMT,236,Managing Strategic Change and Digital Transformation,GRD - Graded,Yes,Yes,,LKCSB
+MGMT 239,MGMT,239,Play in Design and Cultural Invention,GRD - Graded,No,,,LKCSB
+MGMT 243,MGMT,243,Negotiating Early Stage Startup Financing,GRD - Graded,No,,,LKCSB
+MGMT 244,MGMT,244,Fraud Protection for Entrepreneurs,GRD - Graded,No,,,LKCSB
+MGMT 299,MGMT,299,Special Topics in Management,GRD - Graded,No,,TRCK - Public Policy,LKCSB
+MGMT 302,MGMT,302,The Games and Digital Media Industries,GRD - Graded,No,Yes,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 304,MGMT,304,Entrepreneurial Leadership in Ethnic Chinese Business,GRD - Graded,No,,,LKCSB
+MGMT 305,MGMT,305,Enterprise Consulting,GRD - Graded,Yes,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 308,MGMT,308,Corporate Governance,GRD - Graded,No,,TRCK - Public Policy,LKCSB
+MGMT 310,MGMT,310,Leading New Ventures to Growth,GRD - Graded,Yes,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 312,MGMT,312,Asia Pacific Business,GRD - Graded,Yes,,TRCK - Public Policy,LKCSB
+MGMT 315,MGMT,315,Global Mega-Trends,GRD - Graded,Yes,,TRCK - Public Policy,LKCSB
+MGMT 318,MGMT,318,Human-centred Design for Innovation,GRD - Graded,No,Yes,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 319,MGMT,319,Management of Technology and Innovation,GRD - Graded,No,,TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 322,MGMT,322,International Corporate Governance and Strategy,GRD - Graded,No,,,LKCSB
+MGMT 325,MGMT,325,Entrepreneurship Study Mission (Asian Studies),PNP - Pass/Fail,No,,,LKCSB
+MGMT 326,MGMT,326,Entrepreneurship Study Mission (Globalisation),PNP - Pass/Fail,No,,,LKCSB
+MGMT 327,MGMT,327,Entrepreneurship Practicum,GRD - Graded,No,,TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 330,MGMT,330,The Design of Business,GRD - Graded,Yes,,,LKCSB
+MGMT 331,MGMT,331,Management of Multinationals Across Asia,GRD - Graded,Yes,,,LKCSB
+MGMT 334,MGMT,334,Sustainable Entrepreneurship Practicum,GRD - Graded,No,,,LKCSB
+MGMT 337,MGMT,337,Sustainability Study Mission (Asian Studies),PNP - Pass/Fail,No,,TRCK - PLE: Sustainable Futures Track,LKCSB
+MGMT 338,MGMT,338,Sustainability Study Mission (Globalisation),PNP - Pass/Fail,No,,TRCK - PLE: Sustainable Futures Track,LKCSB
+MGMT 339,MGMT,339,The Innovation and Entrepreneurship Ecosystem in China,GRD - Graded,No,,,LKCSB
+MGMT 344,MGMT,344,Scaling Start-ups and Social Ventures Through Governance,GRD - Graded,No,,,LKCSB
+MGMT 102,MGMT,102,Strategy,GRD - Graded,Yes,,,LKCSB
+MGMT 105,MGMT,105,"Current Issues in Business, Culture, and Society",GRD - Graded,No,,,LKCSB
+MGMT 106,MGMT,106,Introduction to Organisations,GRD - Graded,No,,,LKCSB
+MGMT 107,MGMT,107,Airline Strategy,GRD - Graded,No,,,LKCSB
+MGMT 108,MGMT,108,Introduction to Business Analytics,GRD - Graded,Yes,Yes,TRCK - Finance Major: Finance Analytics Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Ops Mgmt Major: Operations Analytics Track,LKCSB
+MGMT 207,MGMT,207,Leadership and Organisations,GRD - Graded,Yes,,TRCK - Public Policy,LKCSB
+MGMT 214,MGMT,214,Management and Leadership: A Seminar with CEOs,GRD - Graded,Yes,,,LKCSB
+MGMT 215,MGMT,215,Work and Family,GRD - Graded,No,,,LKCSB
+MGMT 216,MGMT,216,Social Intelligence for Enhancing Interpersonal Skills,GRD - Graded,No,,,LKCSB
+MGMT 218S,MGMT,218S,Entrepreneurship in Asia,GRD - Graded,Yes,,,LKCSB
+MGMT 222S,MGMT,222S,Asian Family Businesses,GRD - Graded,No,,,LKCSB
+MGMT 223S,MGMT,223S,Social Entrepreneurship in Asia,GRD - Graded,No,,,LKCSB
+MGMT 225S,MGMT,225S,Social Innovation and Entrepreneurship in Asia,GRD - Graded,No,,,LKCSB
+MGMT 226,MGMT,226,Facilitation and Counselling Skills,PNP - Pass/Fail,No,,,LKCSB
+MGMT 227,MGMT,227,Managing Creativity in Organizations,GRD - Graded,No,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MGMT 228,MGMT,228,Learning From Experience,GRD - Graded,No,,,LKCSB
+MGMT 232,MGMT,232,Business Consulting,GRD - Graded,No,,TRCK - Public Policy,LKCSB
+MGMT 237,MGMT,237,Corporate Strategy,GRD - Graded,Yes,,,LKCSB
+MGMT 238,MGMT,238,Strategic Leadership in Business,GRD - Graded,Yes,,,LKCSB
+MGMT 242,MGMT,242,Sustainable Business Design,GRD - Graded,No,,,LKCSB
+MGMT 245,MGMT,245,Overseas Project Experience (Digital Business Transformation across Asia Practicum),GRD - Graded,Yes,Yes,,LKCSB
+MGMT 246,MGMT,246,Strategic Risks and Opportunities Management,GRD - Graded,Yes,Yes,,LKCSB
+MGMT 247,MGMT,247,The Business of Fun: Developing Sustainable Tourism Destinations Through Interdisciplinarity,GRD - Graded,No,,,LKCSB
+MGMT 248,MGMT,248,Strategy in the Age of AI and Big Data,GRD - Graded,Yes,Yes,,LKCSB
+MGMT 301,MGMT,301,Business Study Mission (Asian Studies),PNP - Pass/Fail,No,,,LKCSB
+MGMT 315S,MGMT,315S,Global Megatrends: Opportunities and Challenges in Asia,GRD - Graded,No,,,LKCSB
+MGMT 317,MGMT,317,Managing Process Improvement,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Operational Track; TRCK - Ops Mgmt Major: Maritime Business & Ops Track; TRCK - Ops Mgmt Major: Operations Analytics Track; TRCK - Public Policy,LKCSB
+MGMT 321,MGMT,321,Business Study Mission (Globalisation),PNP - Pass/Fail,No,,,LKCSB
+MGMT 323,MGMT,323,"Sustainable Growth in ASEAN: Singapore, Malaysia and Indonesia",PNP - Pass/Fail,No,,TRCK - PLE: Sustainable Futures Track,LKCSB
+MGMT 332,MGMT,332,Approaching Asian Business through Classics,GRD - Graded,No,,,LKCSB
+MGMT 333,MGMT,333,Belt and Road Initiative (China),GRD - Graded,No,,,LKCSB
+MGMT 340,MGMT,340,Understanding Chinese Culture and Business Environment,PNP - Pass/Fail,Yes,,,LKCSB
+MGMT 342,MGMT,342,Organisational Aspects of Sustainable Innovation,GRD - Graded,No,,,LKCSB
+MGMT 343,MGMT,343,Strategic Management of Public Issues and Campaigns,GRD - Graded,No,,,LKCSB
+MGMT 345,MGMT,345,"Digital Media, Entertainment & E-commerce Ecosystem",GRD - Graded,No,Yes,TRCK - COMM: Data,LKCSB
+MGMT 346,MGMT,346,Global Trade and Maritime Work-Study Elective,PNP - Pass/Fail,No,,TRCK - Finance Major: International Trading Track; TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+MGMT 348,MGMT,348,Family Office Management Work-Study Elective,PNP - Pass/Fail,No,,,LKCSB
+MGMT 349,MGMT,349,Management Consulting Work-Study Elective,PNP - Pass/Fail,No,,,LKCSB
+MGMT 350,MGMT,350,Overseas Entrepreneurship Work-Study Elective,PNP - Pass/Fail,No,,,LKCSB
+MGMT 351,MGMT,351,Digital Payments Business Models and Platform Economy,GRD - Graded,Yes,Yes,,LKCSB
+MGMT 386,MGMT,386,Sustainability Management Work-Study Elective,PNP - Pass/Fail,Yes,,,LKCSB
+MGMT 387,MGMT,387,Digital Business Work-Study Elective,PNP - Pass/Fail,Yes,Yes,,LKCSB
+MGMT 388,MGMT,388,Innovation & Entrepreneurship Work-Study Elective,PNP - Pass/Fail,No,Yes,,LKCSB
+MGMT 389,MGMT,389,Strategic Management Work-Study Elective,PNP - Pass/Fail,Yes,,,LKCSB
+MKTG 220,MKTG,220,Digital Marketing,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Marketing Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 221,MKTG,221,Global Marketing,GRD - Graded,Yes,,TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 229,MKTG,229,Marketing in Emerging Markets,GRD - Graded,Yes,,,LKCSB
+MKTG 101,MKTG,101,Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 102,MKTG,102,Consumer Behaviour,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+MKTG 103,MKTG,103,Marketing Research,GRD - Graded,Yes,,TRCK - Analytics Major: Marketing Track; TRCK - Culture,LKCSB
+MKTG 204,MKTG,204,Services Marketing,GRD - Graded,Yes,,TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 205,MKTG,205,Advertising,GRD - Graded,Yes,,TRCK - Culture; TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 206,MKTG,206,Promotions Management,GRD - Graded,No,,,LKCSB
+MKTG 207,MKTG,207,Marketing Strategy,GRD - Graded,Yes,,,LKCSB
+MKTG 208,MKTG,208,Sales Management,GRD - Graded,Yes,,,LKCSB
+MKTG 210,MKTG,210,Marketing Management,GRD - Graded,Yes,,,LKCSB
+MKTG 211,MKTG,211,Marketing of Innovations,GRD - Graded,No,,,LKCSB
+MKTG 212,MKTG,212,Internet Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 214,MKTG,214,Technology Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 215,MKTG,215,New Product Development,GRD - Graded,Yes,,TRCK - Public Policy; TRCK - Strategic Management Major: Entrepreneurship Track,LKCSB
+MKTG 216,MKTG,216,B2B Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 217,MKTG,217,Strategic Brand Management,GRD - Graded,Yes,,TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 218,MKTG,218,Financial Services Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 225,MKTG,225,Customer Relationship Management,GRD - Graded,Yes,,TRCK - Analytics Major: Marketing Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 226,MKTG,226,Models for Marketing Decision Making,GRD - Graded,Yes,,,LKCSB
+MKTG 227,MKTG,227,Integrated Marketing Communications: A Brand Perspective,GRD - Graded,Yes,,TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 228,MKTG,228,Marketing Analytics,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Marketing Track; TRCK - Marketing Major: Marketing Analytics Track; TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 231,MKTG,231,"Marketing, Branding and Service Excellence in Hospitality Industry",GRD - Graded,Yes,,,LKCSB
+MKTG 233,MKTG,233,E-Commerce Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 234,MKTG,234,Sustainable Marketing,GRD - Graded,Yes,,,LKCSB
+MKTG 236,MKTG,236,Digital Marketing Strategy,GRD - Graded,Yes,Yes,TRCK - Marketing Major: Marketing Analytics Track,LKCSB
+MKTG 237,MKTG,237,AI-Powered Marketing,GRD - Graded,Yes,Yes,TRCK - Marketing Major: Marketing Analytics Track,LKCSB
+MKTG 311,MKTG,311,Customer Acquisition and Retention,GRD - Graded,Yes,,,LKCSB
+MKTG 313,MKTG,313,Pricing,GRD - Graded,Yes,,TRCK - Marketing Major: Marketing Analytics Track; TRCK - Marketing Major: Retail & Svc Mgmt Track,LKCSB
+MKTG 315,MKTG,315,Business of Luxury,GRD - Graded,Yes,,,LKCSB
+MKTG 388,MKTG,388,Marketing Work-Study Elective,PNP - Pass/Fail,Yes,,,LKCSB
+MUSC 001,MUSC,001,Music: East and West,GRD - Graded,No,,,SOSS
+OBHR 211,OBHR,211,"Governing, Managing and Protecting Knowledge in Organisations",GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 212,OBHR,212,Cross-Cultural Management & the Management of Diversity,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 217,OBHR,217,Leadership Skills & Practices,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 218,OBHR,218,Negotiation Skills for Business,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 221,OBHR,221,Managerial Decision Making,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 225,OBHR,225,Technology Solutions for Human Resources,GRD - Graded,Yes,Yes,TRCK - Culture,LKCSB
+OBHR 227,OBHR,227,Managing Work-life Balance – Myth or Reality?,GRD - Graded,No,,,LKCSB
+OBHR 101,OBHR,101,Management of People at Work,GRD - Graded,No,,,LKCSB
+OBHR 201,OBHR,201,Human Capital Management,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 202,OBHR,202,Compensation,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 203,OBHR,203,Talent Acquisition and Assessment,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 204,OBHR,204,Training & Development,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 213,OBHR,213,Decision Making,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 214,OBHR,214,Managing with Power,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 215,OBHR,215,Organisational Change & Design,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 216,OBHR,216,Theory & Practice of Consulting,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 219,OBHR,219,Contemporary Theories of Leadership,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 220,OBHR,220,Working and Leading in High-Performance Teams,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 224,OBHR,224,Human Capital Strategy,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 226,OBHR,226,"Strategic HR Transformation, Analytics and HR Metrics",GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 228,OBHR,228,The Psychology of Managerial Decision Making,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 229,OBHR,229,Talent Management,GRD - Graded,Yes,,,LKCSB
+OBHR 230,OBHR,230,Seminar with Chief Human Resource Officers and Human Resource Practitioners,GRD - Graded,Yes,,,LKCSB
+OBHR 231,OBHR,231,The Mosaic of Leadership,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 232,OBHR,232,Employment Law for Business Professionals,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 233,OBHR,233,Overseas Project Experience (Employer Branding for Human Resource - Asia),GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 234,OBHR,234,Power and Politics in Organisations,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track,LKCSB
+OBHR 235,OBHR,235,Human Resources Consulting,GRD - Graded,No,,,LKCSB
+OBHR 298,OBHR,298,Managing Generation Y in a Multigenerational Workforce,GRD - Graded,Yes,,TRCK - Culture,LKCSB
+OBHR 299,OBHR,299,Special Topics in Organisational Behaviour,GRD - Graded,No,,TRCK - Culture,LKCSB
+OBHR 300,OBHR,300,Human Resources Analytics,GRD - Graded,Yes,Yes,,LKCSB
+OBHR 301,OBHR,301,Group Dynamics in Organisations,GRD - Graded,Yes,,,LKCSB
+OBHR 388,OBHR,388,Human Capital Management Work-Study Elective,PNP - Pass/Fail,Yes,,,LKCSB
+OPIM 101,OPIM,101,Decision Analysis,GRD - Graded,No,,TRCK - Analytics Major: Operational Track,LKCSB
+OPIM 201,OPIM,201,Operations Management,GRD - Graded,No,,,LKCSB
+OPIM 311,OPIM,311,Service Processes,GRD - Graded,Yes,,,LKCSB
+OPIM 313,OPIM,313,Project Management,GRD - Graded,Yes,,,LKCSB
+OPIM 314,OPIM,314,Logistics and Transportation Management,GRD - Graded,Yes,,TRCK - Ops Mgmt Major: Maritime Business & Ops Track; TRCK - Ops Mgmt Major: Operations Analytics Track,LKCSB
+OPIM 315,OPIM,315,Shipping Logistics,GRD - Graded,Yes,,TRCK - Finance Major: International Trading Track; TRCK - Maritime Economics Concentration,LKCSB
+OPIM 318,OPIM,318,Sustainable Operations,GRD - Graded,Yes,,TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+OPIM 319,OPIM,319,Operations Strategy: Principles and Practice,GRD - Graded,Yes,,,LKCSB
+OPIM 321,OPIM,321,Supply Chain Management,GRD - Graded,Yes,,TRCK - Maritime Economics Concentration,LKCSB
+OPIM 322,OPIM,322,High Performance Warehousing and Fulfillment,GRD - Graded,Yes,,TRCK - Analytics Major: Operational Track; TRCK - Ops Mgmt Major: Maritime Business & Ops Track; TRCK - Ops Mgmt Major: Operations Analytics Track,LKCSB
+OPIM 324,OPIM,324,Global Supply Chains,GRD - Graded,Yes,,TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+OPIM 325,OPIM,325,Sales and Operations Planning,GRD - Graded,Yes,,,LKCSB
+OPIM 326,OPIM,326,Service and Operations Analytics,GRD - Graded,Yes,Yes,TRCK - Ops Mgmt Major: Maritime Business & Ops Track; TRCK - Ops Mgmt Major: Operations Analytics Track,LKCSB
+OPIM 340,OPIM,340,Retail Operations,GRD - Graded,Yes,,,LKCSB
+OPIM 341,OPIM,341,Procurement and Strategic Sourcing,GRD - Graded,No,,,LKCSB
+OPIM 342,OPIM,342,Operational Risk Management,GRD - Graded,Yes,Yes,,LKCSB
+OPIM 343,OPIM,343,Port-Focal Logistics and Maritime Operations,GRD - Graded,No,,TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+OPIM 344,OPIM,344,Sustainable Shipping and Ports,GRD - Graded,No,,TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+OPIM 346,OPIM,346,Operations and Supply Chain Management in Healthcare,GRD - Graded,No,Yes,,LKCSB
+OPIM 347,OPIM,347,Shipping Strategies – The Digital Dimensions,GRD - Graded,No,Yes,TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+OPIM 348,OPIM,348,Supply Chain Analytics,GRD - Graded,Yes,Yes,TRCK - Ops Mgmt Major: Maritime Business & Ops Track; TRCK - Ops Mgmt Major: Operations Analytics Track,LKCSB
+OPIM 349,OPIM,349,E-Commerce and Marketplace Operations,GRD - Graded,Yes,Yes,,LKCSB
+OPIM 388,OPIM,388,Operations Management Work-Study Elective,PNP - Pass/Fail,Yes,Yes,,LKCSB
+PHIL 101,PHIL,101,Philosophy,GRD - Graded,No,,,SOSS
+PHIL 203,PHIL,203,Philosophy of Religion,GRD - Graded,No,,,SOSS
+PHIL 204,PHIL,204,Theory of Knowledge,GRD - Graded,No,,,SOSS
+PHIL 205,PHIL,205,Political Philosophy,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+PLE 100,PLE,100,Interdisciplinary Perspectives and Methods,GRD - Graded,No,,,SOSS
+PLE 230,PLE,230,"Social Impact Elective for Public, Law and Economics",PNP - Pass/Fail,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+PLE 300,PLE,300,"Politics, Law, and Economics (PLE) Capstone",GRD - Graded,Yes,,,SOSS
+PLE 401,PLE,401,"Senior Thesis in Politics, Law and Economics",GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+POSC 003,POSC,003,Introduction to Political and Policy Studies,GRD - Graded,No,,TRCK - Public Policy,SOSS
+POSC 101,POSC,101,Introduction to Public Policy,GRD - Graded,No,,TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+POSC 103,POSC,103,World Politics,GRD - Graded,No,,TRCK - Culture; TRCK - PLE: Global Studies Track,SOSS
+POSC 106,POSC,106,International Political Economy,GRD - Graded,No,,TRCK - Public Policy,SOSS
+POSC 108,POSC,108,AI-Driven Media Research,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 202,POSC,202,"The Rise and Fall of the Great Powers, 1500 to Present",GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+POSC 203,POSC,203,Comparing Political Systems,GRD - Graded,No,,TRCK - Culture; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 206,POSC,206,Politics of Japan and Korea,GRD - Graded,No,,TRCK - Public Policy,SOSS
+POSC 208,POSC,208,Global Security,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - Public Policy,SOSS
+POSC 210,POSC,210,Political Economy of East Asia,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - Public Policy,SOSS
+POSC 211,POSC,211,European Union Politics,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - Public Policy,SOSS
+POSC 215,POSC,215,Democracy,GRD - Graded,No,,TRCK - Culture; TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+POSC 216,POSC,216,Politics and Society of India,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 217,POSC,217,Corporate Responsibility in the Global Era,GRD - Graded,No,,,SOSS
+POSC 218,POSC,218,Global Political Economy,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track,SOSS
+POSC 219,POSC,219,Political Theory,GRD - Graded,No,,,SOSS
+POSC 220,POSC,220,International Relations of East Asia,GRD - Graded,No,,,SOSS
+POSC 221,POSC,221,Politics of the Two Koreas,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 223,POSC,223,Political Economy of Inequality in Singapore,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 224,POSC,224,The Ethics and Politics of Environmental Sustainability,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Sustainable Futures Track,SOSS
+POSC 225,POSC,225,Contemporary American Politics,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 230,POSC,230,Social Impact Elective for Political Science,PNP - Pass/Fail,No,,,SOSS
+POSC 304,POSC,304,Social Movements in Asia,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track,SOSS
+POSC 306,POSC,306,Special Topics in Political Science,GRD - Graded,No,,,SOSS
+POSC 307,POSC,307,Political Science Study Mission,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,SOSS
+POSC 308,POSC,308,Gender Politics: Exclusion and Empowerment,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - Public Policy,SOSS
+POSC 309,POSC,309,Intervention and Justice in International Relations,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track,SOSS
+POSC 310,POSC,310,"Development, Underdevelopment and Poverty",GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Sustainable Futures Track; TRCK - Public Policy,SOSS
+POSC 313,POSC,313,Political Science Study Mission to Europe,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 314,POSC,314,Global Issues and Institutions,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 315,POSC,315,Human Rights in International Relations,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 316,POSC,316,The Politics of Water in Asia,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Sustainable Futures Track,SOSS
+POSC 317,POSC,317,Special Projects with International Organisations,GRD - Graded,No,,TRCK - Public Policy,SOSS
+POSC 318,POSC,318,Global Migration and Human Security,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 319,POSC,319,Political Economy of Development,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+POSC 320,POSC,320,Elections and Media,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track,SOSS
+POSC 321,POSC,321,Politics of Food Security,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Sustainable Futures Track,SOSS
+POSC 323,POSC,323,"Politics, Philosophy, and Economics",GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 324,POSC,324,Media and International Relations,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 325,POSC,325,Capitalism and Its Critics,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+POSC 326,POSC,326,The Global South in World Politics,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track,SOSS
+POSC 327,POSC,327,Global Politics of China,GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+POSC 328,POSC,328,Ethnic and National Identity Politics,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,SOSS
+POSC 329,POSC,329,The Politics of Immigration,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track,SOSS
+POSC 401,POSC,401,Senior Thesis in Political Issue,GRD - Graded,Yes,,,SOSS
+PPPM 101,PPPM,101,Public Sector Management,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+PPPM 102,PPPM,102,Ethics and Public Policy,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+PPPM 104,PPPM,104,Psychology and Public Policy,GRD - Graded,No,,,SOSS
+PPPM 105,PPPM,105,New Thinking in Governance,GRD - Graded,No,,,SOSS
+PPPM 106,PPPM,106,Policy Design and Analysis,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+PPPM 201,PPPM,201,Environmental Policy,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Public Policy and Governance Track; TRCK - PLE: Sustainable Futures Track,SOSS
+PPPM 203,PPPM,203,Education Policy - A Global Perspective,GRD - Graded,No,,TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+PPPM 204,PPPM,204,Political Participation and Policy,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+PPPM 205,PPPM,205,Religion and Policy in Asia,GRD - Graded,No,,,SOSS
+PPPM 206,PPPM,206,Public Policy and Public Management Work-Study Elective,PNP - Pass/Fail,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+PPPM 230,PPPM,230,Public Policy and Public Management Societal Impact Elective,PNP - Pass/Fail,No,,,SOSS
+PPPM 301,PPPM,301,Public Policy Task Force,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track,SOSS
+PSYC 001,PSYC,001,Introduction to Psychology,GRD - Graded,Yes,,TRCK - Culture; TRCK - Law: Dispute Resolution Track,SOSS
+PSYC 102,PSYC,102,Psychopathology,GRD - Graded,Yes,,,SOSS
+PSYC 103,PSYC,103,Cognitive Psychology,GRD - Graded,Yes,,TRCK - Culture,SOSS
+PSYC 104,PSYC,104,Developmental Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 105,PSYC,105,Industrial and Organisational Psychology,GRD - Graded,Yes,,TRCK - Culture; TRCK - Public Policy,SOSS
+PSYC 106,PSYC,106,Physiological Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 107,PSYC,107,Psychology of Individual Differences,GRD - Graded,Yes,,TRCK - Culture,SOSS
+PSYC 108,PSYC,108,Social Psychology,GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+PSYC 109,PSYC,109,Psychology of Group Processes and Decision Making,GRD - Graded,Yes,,TRCK - PLE: Choice and Behaviour Track,SOSS
+PSYC 110,PSYC,110,Psychology Research Methods I,GRD - Graded,Yes,,,SOSS
+PSYC 112,PSYC,112,Health Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 113,PSYC,113,Family Dynamics and Processes,GRD - Graded,Yes,,,SOSS
+PSYC 114,PSYC,114,Psychology of Identity and Personal Narrative,GRD - Graded,No,,,SOSS
+PSYC 201,PSYC,201,Psychometrics and Psychological Testing,GRD - Graded,Yes,,TRCK - Culture,SOSS
+PSYC 202,PSYC,202,Cultural Psychology,GRD - Graded,Yes,,TRCK - Culture; TRCK - Public Policy,SOSS
+PSYC 203,PSYC,203,Social Cognition,GRD - Graded,Yes,,TRCK - Culture; TRCK - Public Policy,SOSS
+PSYC 204,PSYC,204,Psychology of Reasoning and Thinking,GRD - Graded,Yes,,TRCK - Culture; TRCK - PLE: Choice and Behaviour Track; TRCK - Public Policy,SOSS
+PSYC 205,PSYC,205,Evolutionary Psychology,GRD - Graded,Yes,,TRCK - Culture; TRCK - PLE: Choice and Behaviour Track,SOSS
+PSYC 206,PSYC,206,Psychology of Emotions,GRD - Graded,Yes,,TRCK - Culture,SOSS
+PSYC 207,PSYC,207,Psychology of Motivation,GRD - Graded,Yes,,TRCK - Culture,SOSS
+PSYC 208,PSYC,208,Psychology Research Methods II,GRD - Graded,Yes,,,SOSS
+PSYC 209,PSYC,209,Psychology of Close Relationships,GRD - Graded,Yes,,,SOSS
+PSYC 210,PSYC,210,Aging and Cognition,GRD - Graded,Yes,,,SOSS
+PSYC 212,PSYC,212,Psychology of Sustainability,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Sustainable Futures Track,SOSS
+PSYC 213,PSYC,213,"Work, Play, and Life",GRD - Graded,Yes,,,SOSS
+PSYC 230,PSYC,230,Psychology Societal Impact Elective,PNP - Pass/Fail,No,,,SOSS
+PSYC 231,PSYC,231,Psychology Work-Study Elective,PNP - Pass/Fail,No,,,SOSS
+PSYC 301,PSYC,301,History and Systems of Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 302,PSYC,302,Topics in Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 303,PSYC,303,Psychology of Mating,GRD - Graded,Yes,,,SOSS
+PSYC 307,PSYC,307,Psychology Study Mission,PNP - Pass/Fail,Yes,,,SOSS
+PSYC 308,PSYC,308,Overseas Project Experience (Applied Psychology in Asia),PNP - Pass/Fail,Yes,,,SOSS
+PSYC 401,PSYC,401,Senior Thesis in Psychology,GRD - Graded,Yes,,,SOSS
+PSYC 402,PSYC,402,Guided Research in Social Science (Psychology),GRD - Graded,Yes,,,SOSS
+QF 205,QF,205,Computing Technology For Finance,GRD - Graded,No,Yes,TRCK - Actuarial Science Major: Risk Analyst Track,LKCSB
+QF 305,QF,305,Global Financial Risk Management,GRD - Graded,No,,TRCK - Actuarial Science Major: Risk Analyst Track,LKCSB
+QF 101,QF,101,Quantitative Finance,GRD - Graded,Yes,,,LKCSB
+QF 102,QF,102,Investment Statistics,GRD - Graded,Yes,,,LKCSB
+QF 206,QF,206,Quantitative Trading Strategies,GRD - Graded,No,,,LKCSB
+QF 208,QF,208,Linear Algebra and Numerical Methods,GRD - Graded,Yes,Yes,,LKCSB
+QF 209,QF,209,Machine Learning in Quantitative Finance,GRD - Graded,Yes,Yes,,LKCSB
+QF 210,QF,210,Reinforcement Learning in Quantitative Finance,GRD - Graded,Yes,Yes,,LKCSB
+QF 307,QF,307,Stochastic Finance,GRD - Graded,Yes,,,LKCSB
+QF 388,QF,388,Quantitative Finance Work-Study Elective,PNP - Pass/Fail,Yes,,,LKCSB
+SE 101,SE,101,Operating Systems and Networking,GRD - Graded,Yes,Yes,,SCIS
+SE 201,SE,201,AI-Driven Software Engineering,GRD - Graded,Yes,,TRCK - IS/T4BS: Business Analytics Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+SE 301,SE,301,Advanced Programming and Design,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Product Development Track,SCIS
+SE 401,SE,401,Software Engineering Apprenticeship,WSI - Pass/Fail (Work-Study Internship),Yes,,,SCIS
+SMT 201,SMT,201,Geographic Information Systems for Urban Planning,GRD - Graded,No,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+SMT 401,SMT,401,Social Technopreneurship Studies (Asia),GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+SMT 110,SMT,110,Information Systems and Innovation in Smart Cities,GRD - Graded,Yes,,,SCIS
+SMT 111,SMT,111,Programming for Smart City Solutions,GRD - Graded,Yes,,,SCIS
+SMT 113,SMT,113,Sensors and IoT Programming,GRD - Graded,Yes,,,SCIS
+SMT 202,SMT,202,Data-Driven Sustainable Smart Buildings,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track; TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+SMT 203,SMT,203,Computational Social Science: Principles and Applications,GRD - Graded,Yes,Yes,TRCK - IS/T4BS: Smart-City Management & Technology Track,SCIS
+SMT 403,SMT,403,Overseas Project Experience (SMT Technopreneurship in Asia),GRD - Graded,Yes,Yes,,SCIS
+SMT 481,SMT,481,Smart-City Operations Research,GRD - Graded,Yes,Yes,TRCK - CS: Cyber-Physical Systems Track; TRCK - IS/T4BS: Digitalisation & Cloud Solutions; TRCK - IS/T4BS: Smart-City Management & Technology Track; TRCK - IS/T4BS: Business Analytics Track,SCIS
+SMT 482,SMT,482,SMT Project Experience (Research),GRD - Graded,No,,,SCIS
+SMT 483,SMT,483,SMT Project Experience (Applications),GRD - Graded,Yes,,,SCIS
+SOCG 001,SOCG,001,Understanding Societies,GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+SOCG 111,SOCG,111,Media and Society,GRD - Graded,Yes,,,SOSS
+SOCG 201,SOCG,201,Social Stratification and Inequality,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - Public Policy,SOSS
+SOCG 203,SOCG,203,Gender and Family,GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+SOCG 206,SOCG,206,The Sociology of AI: Technology and Digital Society,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+SOCG 212,SOCG,212,Population and Society,GRD - Graded,No,,TRCK - Public Policy,SOSS
+SOCG 213,SOCG,213,Sociology of Fads and Fashion,GRD - Graded,Yes,,TRCK - Culture,SOSS
+SOCG 214,SOCG,214,Bureaucracy and Complex Organization,GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+SOCG 215,SOCG,215,Introduction to Sociological Theory,GRD - Graded,No,,,SOSS
+SOCG 217,SOCG,217,Qualitative Research Methods,GRD - Graded,Yes,,,SOSS
+SOCG 218,SOCG,218,Social Problems in Asia,GRD - Graded,Yes,,TRCK - Public Policy,SOSS
+SOCG 220,SOCG,220,Sociology of Terrorism and Political Violence,GRD - Graded,No,,TRCK - PLE: Choice and Behaviour Track; TRCK - PLE: Global Studies Track,SOSS
+SOCG 221,SOCG,221,Sociological Theories of Crime and Deviance,GRD - Graded,No,,,SOSS
+SOCG 222,SOCG,222,Nation-Building in Asia,GRD - Graded,No,,,SOSS
+SOCG 223,SOCG,223,Sociology of Education,GRD - Graded,No,,,SOSS
+SOCG 224,SOCG,224,Sociology of Work,GRD - Graded,No,,,SOSS
+SOCG 225,SOCG,225,International Migration,GRD - Graded,No,,TRCK - PLE: Distribution and Justice Track; TRCK - PLE: Global Studies Track; TRCK - PLE: Public Policy and Governance Track,SOSS
+SOCG 226,SOCG,226,Medical Sociology,GRD - Graded,No,,,SOSS
+SOCG 227,SOCG,227,InterAsian Mobilities,GRD - Graded,No,,,SOSS
+SOCG 228,SOCG,228,Social Entrepreneurship Challenge in the Indo-Pacific,GRD - Graded,No,,,SOSS
+SOCG 229,SOCG,229,Life Course and Ageing,GRD - Graded,No,,,SOSS
+SOCG 230,SOCG,230,Social Impact Elective for Sociology,PNP - Pass/Fail,No,,,SOSS
+SOCG 231,SOCG,231,Sociology Work-Study Elective,PNP - Pass/Fail,No,,,SOSS
+SOCG 232,SOCG,232,Sociology of Sex and Gender,GRD - Graded,No,,,SOSS
+SOCG 301,SOCG,301,Special Topics in Sociology,GRD - Graded,No,,,SOSS
+SOCG 303,SOCG,303,Capitalism: Past and Present,GRD - Graded,No,,,SOSS
+SOCG 304,SOCG,304,Social Networks,GRD - Graded,No,Yes,TRCK - Analytics Major: Urban and Regional Track; TRCK - Culture; TRCK - PLE: Choice and Behaviour Track,SOSS
+SOCG 305,SOCG,305,Economic Sociology: Capitalism,GRD - Graded,No,,TRCK - Public Policy,SOSS
+SOCG 306,SOCG,306,Sociology Study Mission,GRD - Graded,No,,,SOSS
+SOCG 307,SOCG,307,Governance and Development in the Global South,GRD - Graded,No,,TRCK - PLE: Public Policy and Governance Track; TRCK - Public Policy,SOSS
+SOCG 309,SOCG,309,"Science, Technology and Public Policy",GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+SOCG 310,SOCG,310,Social Innovation: Tools for Social Change,GRD - Graded,Yes,,,SOSS
+SOCG 312,SOCG,312,Overseas Project Experience (Applied Sociology in Asia),GRD - Graded,No,,TRCK - PLE: Global Studies Track,SOSS
+SOCG 401,SOCG,401,Senior Thesis in Sociology,GRD - Graded,Yes,,,SOSS
+SOCG 402,SOCG,402,Guided Research in Social Science (Sociology),GRD - Graded,Yes,,,SOSS
+SPRT 001,SPRT,001,Principles of Coaching in Sports,GRD - Graded,No,,,SOSS
+SPRT 002,SPRT,002,Introduction to Sport Management – Functional Areas and Issues,GRD - Graded,No,,,SOSS
+SSCS 400,SSCS,400,Capstone Seminar,PNP - Pass/Fail,Yes,,,SOSS
+SSGS 002,SSGS,002,Global Social Challenges,GRD - Graded,No,,TRCK - Public Policy,SOSS
+SSGS 003,SSGS,003,Peer Mentoring and Facilitation,GRD - Graded,Yes,,,SOSS
+SSOC 110,SSOC,110,Sustainability Practicum,PNP - Pass/Fail,No,,,SOSS
+SSOC 201,SSOC,201,Sustainable Societies Work-Study Elective,PNP - Pass/Fail,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+SSOC 202,SSOC,202,Overseas Project Experience (Sustainability Practices in Asia),GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+SSOC 230,SSOC,230,Social Impact Elective for Sustainable Societies,PNP - Pass/Fail,No,,,SOSS
+SSRM 001,SSRM,001,Research Methods in the Social Sciences,GRD - Graded,No,,TRCK - Culture; TRCK - Public Policy,SOSS
+SSW 001,SSW,001,Public Policy Roundtable,NPT - Not Printed,No,,,SOSS
+SSW 002,SSW,002,International and Asian Studies Workshop,NPT - Not Printed,No,,,SOSS
+STAT 121,STAT,121,Cracking Statistics!,GRD - Graded,No,,,SOE
+STAT 201,STAT,201,Probability Theory and Applications,GRD - Graded,Yes,Yes,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - PLE: Choice and Behaviour Track,SOE
+STAT 203,STAT,203,Financial Mathematics,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track,SOE
+STAT 204,STAT,204,Survey Methods,GRD - Graded,Yes,,,SOE
+STAT 205,STAT,205,Computational Statistics,GRD - Graded,Yes,Yes,,SOE
+STAT 301,STAT,301,Advanced Statistical Theory,GRD - Graded,Yes,,,SOE
+STAT 306,STAT,306,Applied Stochastic Models,GRD - Graded,Yes,Yes,,SOE
+STAT 310,STAT,310,Life Contingent Risks,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track,SOE
+STAT 311,STAT,311,Risk Theory and Loss Models,GRD - Graded,Yes,,TRCK - Actuarial Science Major: Actuarial Analyst Track; TRCK - Actuarial Science Major: Risk Analyst Track,SOE
+STAT 312,STAT,312,Applied Regression Methods,GRD - Graded,Yes,Yes,TRCK - Analytics Major: Advanced Technology Track,SOE
+STAT 313,STAT,313,Quantitative Risk Analysis,GRD - Graded,Yes,Yes,TRCK - Actuarial Science Major: Risk Analyst Track; TRCK - Finance Major: Financial Risk Analysis Track,SOE
+STAT 314,STAT,314,Statistical Methods for Actuarial Analysis,GRD - Graded,Yes,,,SOE
+STAT 401,STAT,401,Actuarial Science Work-Study Elective,PNP - Pass/Fail,No,,TRCK - Actuarial Science Major: Industry Intgrt Track,SOE
+STEC 202,STEC,202,Environmental Science,GRD - Graded,No,,TRCK - PLE: Sustainable Futures Track,SOSS
+STEC 204,STEC,204,Physics for Managers,GRD - Graded,No,,,LKCSB
+STEC 205,STEC,205,"From Gene, Cell to Final Products - Introduction to Life Sciences",GRD - Graded,No,,,LKCSB
+STEC 206,STEC,206,Introduction to Physical Science,GRD - Graded,No,,,SOSS
+STEC 207,STEC,207,Science Exploration and Society,GRD - Graded,No,,,LKCSB
+STEC 208,STEC,208,"Introduction to Our Quantum World: Concepts, Principles and Applications",GRD - Graded,No,,,LKCSB
+STEC 209,STEC,209,Biological Models for Business Applications,GRD - Graded,No,,,SOSS
+STEC 210,STEC,210,Biotechnology and Bioentrepreneurship,GRD - Graded,No,,,SOSS
+STEC 211,STEC,211,The Business of Biotechnology,GRD - Graded,No,,,SOSS
+THAR 003,THAR,003,Post Modern Theatre Studies,GRD - Graded,No,,TRCK - Culture,SOSS
+TRAD 201,TRAD,201,Shipping Business,GRD - Graded,No,,TRCK - Finance Major: International Trading Track; TRCK - Maritime Economics Concentration; TRCK - Ops Mgmt Major: Maritime Business & Ops Track,LKCSB
+WRIT 200,WRIT,200,Virtual Business Professional,GRD - Graded,Yes,,,Ctr for English Communication
+WRIT 300,WRIT,300,Professional Writing,GRD - Graded,Yes,,,Ctr for English Communication

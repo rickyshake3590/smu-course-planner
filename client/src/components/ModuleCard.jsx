@@ -3,11 +3,10 @@ import { SEMS, GRADES } from '../data/curriculum';
 import { usePlannerContext } from '../App';
 
 const TRACK_COLORS = {
-  BA:     'badge-blue',
-  FinTech:'badge-gold',
-  PD:     'badge-green',
-  DCS:    'badge-purple',
-  SC:     'badge-gray',
+  BA:      'badge-blue',
+  FinTech: 'badge-gold',
+  PD:      'badge-green',
+  SC:      'badge-gray',
 };
 
 export default function ModuleCard({ module }) {

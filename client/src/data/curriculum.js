@@ -1,9 +1,26 @@
 // ============================================================
-// SMU IS Curriculum Data — AY2025/2026
-// Verify against official SMU IS handbook before use.
+// SMU BSc (Information Systems) curriculum data
+//
+// Sources:
+//   - IS major curriculum screenshots (degree structure, IS Core, track rules)
+//   - SMU undergraduate course catalogue export (data/smu-ug-course-index.csv)
+//     Titles and grading come from the catalogue via ./catalogue.js.
+//
+// Total: 36 CU = SMU Core 12 + IS Major Core 12 + Track Electives 4
+//                + IS Major Electives 2 + Free Electives 6
+//
+// Known gaps (see README): Business Analytics track rules were not captured in the
+// screenshots; IS Project Experience block contents were cut off; attribute-based
+// SMU Core slots (Cultures of the Modern World, Community Service, Internship,
+// Global Exposure) are open picks. Verify against OASIS before planning enrolment.
 // ============================================================
 
+import { CATALOGUE_BY_ID } from './catalogue';
+
+export { CATALOGUE } from './catalogue';
+
 // --------------- GRADES (SMU 4.3 scale) ---------------
+// P / NP are for Pass/Fail (PNP) courses. They carry no GPA points.
 export const GRADES = [
   { value: 'A+', label: 'A+', gpa: 4.3 },
   { value: 'A',  label: 'A',  gpa: 4.0 },
@@ -17,6 +34,8 @@ export const GRADES = [
   { value: 'D+', label: 'D+', gpa: 1.3 },
   { value: 'D',  label: 'D',  gpa: 1.0 },
   { value: 'F',  label: 'F',  gpa: 0.0 },
+  { value: 'P',  label: 'P',  gpa: null },
+  { value: 'NP', label: 'NP', gpa: null },
 ];
 
 export function gradeGPA(value) {
@@ -42,302 +61,291 @@ export const SEMS = [
 // Regular semesters (for grid view — excludes special terms)
 export const REGULAR_SEMS = SEMS.filter((s) => s.sem !== 3);
 
-// --------------- IS CORE MODULES ---------------
-// cu = Credit Units
-export const IS_CORE = [
-  { id: 'IS101', code: 'IS101', name: 'Digitalization and Society', cu: 1, compulsory: true, basket: 'is-core', track: null, note: 'Freshmen only, non-graded' },
-  { id: 'IS111', code: 'IS111', name: 'Introduction to Programming', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS112', code: 'IS112', name: 'Data Management', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS113', code: 'IS113', name: 'Web Application Development I', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS211', code: 'IS211', name: 'Interaction Design and Prototyping', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS212', code: 'IS212', name: 'Software Engineering', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS213', code: 'IS213', name: 'Enterprise Solution Management', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS214', code: 'IS214', name: 'IT Project Management', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS215', code: 'IS215', name: 'Web Application Development II', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS216', code: 'IS216', name: 'Cybersecurity', cu: 1, compulsory: true, basket: 'is-core', track: null, note: null },
-  { id: 'IS311', code: 'IS311', name: 'Analytics Capstone I', cu: 1, compulsory: true, basket: 'is-core', track: null, note: 'Pre-req: IS track modules' },
-  { id: 'IS312', code: 'IS312', name: 'Analytics Capstone II', cu: 1, compulsory: true, basket: 'is-core', track: null, note: 'Continuation of IS311' },
-];
-
-// --------------- IS ELECTIVES by TRACK ---------------
-export const IS_ELECTIVES = [
-  // Business Analytics
-  { id: 'IS428', code: 'IS428', name: 'Visual Analytics for Business Intelligence', cu: 1, compulsory: false, basket: 'is-elective', track: 'BA', note: null },
-  { id: 'IS434', code: 'IS434', name: 'Smart Nation and Digital Government', cu: 1, compulsory: false, basket: 'is-elective', track: 'BA', note: 'Also Smart-City track' },
-  { id: 'IS459', code: 'IS459', name: 'Text Analytics and Applications', cu: 1, compulsory: false, basket: 'is-elective', track: 'BA', note: null },
-  { id: 'IS460', code: 'IS460', name: 'Numerical Methods and Statistics for Analytics', cu: 1, compulsory: false, basket: 'is-elective', track: 'BA', note: null },
-  // FinTech
-  { id: 'IS444', code: 'IS444', name: 'Digital Payments and Blockchain', cu: 1, compulsory: false, basket: 'is-elective', track: 'FinTech', note: null },
-  { id: 'IS446', code: 'IS446', name: 'Robo-Advisors and AI in Finance', cu: 1, compulsory: false, basket: 'is-elective', track: 'FinTech', note: null },
-  { id: 'IS447', code: 'IS447', name: 'InsurTech and RegTech', cu: 1, compulsory: false, basket: 'is-elective', track: 'FinTech', note: null },
-  { id: 'IS450', code: 'IS450', name: 'Digital Banking and FinTech Ecosystems', cu: 1, compulsory: false, basket: 'is-elective', track: 'FinTech', note: null },
-  // Product Development
-  { id: 'IS452', code: 'IS452', name: 'App Design and Development', cu: 1, compulsory: false, basket: 'is-elective', track: 'PD', note: null },
-  { id: 'IS453', code: 'IS453', name: 'Social Computing', cu: 1, compulsory: false, basket: 'is-elective', track: 'PD', note: null },
-  { id: 'IS454', code: 'IS454', name: 'Entrepreneurial Product Development', cu: 1, compulsory: false, basket: 'is-elective', track: 'PD', note: null },
-  // Digital & Cloud Solutions
-  { id: 'IS442', code: 'IS442', name: 'Cloud Infrastructure and DevOps', cu: 1, compulsory: false, basket: 'is-elective', track: 'DCS', note: null },
-  { id: 'IS443', code: 'IS443', name: 'Microservices and API Design', cu: 1, compulsory: false, basket: 'is-elective', track: 'DCS', note: null },
-  { id: 'IS456', code: 'IS456', name: 'Big Data Tools and Platforms', cu: 1, compulsory: false, basket: 'is-elective', track: 'DCS', note: null },
-  // Smart-City
-  { id: 'IS425', code: 'IS425', name: 'Geographic Information Systems', cu: 1, compulsory: false, basket: 'is-elective', track: 'SC', note: null },
-  { id: 'IS441', code: 'IS441', name: 'Internet of Things: Technologies and Applications', cu: 1, compulsory: false, basket: 'is-elective', track: 'SC', note: null },
-];
-
-// All IS modules combined
-export const IS_MODS = [...IS_CORE, ...IS_ELECTIVES];
-
-// Track metadata
-export const IS_TRACKS = [
-  { id: 'all',    label: 'All Tracks' },
-  { id: 'BA',     label: 'Business Analytics' },
-  { id: 'FinTech',label: 'FinTech' },
-  { id: 'PD',     label: 'Product Development' },
-  { id: 'DCS',    label: 'Digital & Cloud Solutions' },
-  { id: 'SC',     label: 'Smart-City' },
-];
-
-// --------------- SMU CORE SLOTS ---------------
-// Each slot has an id, name, required CU, and a list of module options
-export const SLOTS = [
-  // --- SMU Core Capabilities (6 slots) ---
-  {
-    id: 'CORE-COM',
-    name: 'Core Curriculum: Communication',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-COMM1', code: 'COR-COMM1', name: 'Writing and Reasoning' },
-      { id: 'COR-COMM2', code: 'COR-COMM2', name: 'Persuasion and Argumentation' },
-    ],
-  },
-  {
-    id: 'CORE-ETH',
-    name: 'Core Curriculum: Ethics and Social Responsibility',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-ETHICS1', code: 'MGMT001', name: 'Ethics and Social Responsibility' },
-      { id: 'COR-ETHICS2', code: 'COR-ETH2', name: 'Business Ethics' },
-    ],
-  },
-  {
-    id: 'CORE-ECON',
-    name: 'Core Curriculum: Economics',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-ECON1', code: 'ECON101', name: 'Principles of Economics (Micro)' },
-      { id: 'COR-ECON2', code: 'ECON102', name: 'Principles of Economics (Macro)' },
-    ],
-  },
-  {
-    id: 'CORE-QUANT',
-    name: 'Core Curriculum: Quantitative Reasoning',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-QUANT1', code: 'STAT101', name: 'Statistical Theory and Methods' },
-      { id: 'COR-QUANT2', code: 'QF101',   name: 'Calculus and Linear Algebra' },
-    ],
-  },
-  {
-    id: 'CORE-BUS',
-    name: 'Core Curriculum: Business Fundamentals',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-BUS1', code: 'MGMT101', name: 'Management and Organization' },
-      { id: 'COR-BUS2', code: 'MKT101',  name: 'Marketing' },
-      { id: 'COR-BUS3', code: 'ACCT101', name: 'Accounting' },
-    ],
-  },
-  {
-    id: 'CORE-LAW',
-    name: 'Core Curriculum: Legal Environment of Business',
-    basket: 'smu-core',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COR-LAW1', code: 'LAW101', name: 'Law and Business Environment' },
-      { id: 'COR-LAW2', code: 'LAW102', name: 'Contract Law Essentials' },
-    ],
-  },
-  // --- SMU Core Communities (4 slots) ---
-  {
-    id: 'COMM-1',
-    name: 'Communities: Cluster 1 (Service Learning)',
-    basket: 'communities',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COMM1-SL1', code: 'CIS001', name: 'Community Involvement and Service 1' },
-      { id: 'COMM1-SL2', code: 'CIS002', name: 'Community Involvement and Service 2' },
-    ],
-  },
-  {
-    id: 'COMM-2',
-    name: 'Communities: Cluster 2 (Global Exposure)',
-    basket: 'communities',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'COMM2-GE1', code: 'GEX001', name: 'Global Perspectives Seminar' },
-      { id: 'COMM2-GE2', code: 'GEX002', name: 'Cross-Cultural Communication' },
-    ],
-  },
-  {
-    id: 'COMM-3',
-    name: 'Communities: Cluster 3 (Interdisciplinary)',
-    basket: 'communities',
-    cu: 1,
-    compulsory: false,
-    options: [
-      { id: 'COMM3-ID1', code: 'ISMT001', name: 'Technology and Society' },
-      { id: 'COMM3-ID2', code: 'ISMT002', name: 'Digital Futures' },
-      { id: 'COMM3-ID3', code: 'ISMT003', name: 'Sustainability and Smart Systems' },
-    ],
-  },
-  {
-    id: 'COMM-4',
-    name: 'Communities: Cluster 4 (Leadership)',
-    basket: 'communities',
-    cu: 1,
-    compulsory: false,
-    options: [
-      { id: 'COMM4-LD1', code: 'LDR001', name: 'Leadership in Practice' },
-      { id: 'COMM4-LD2', code: 'LDR002', name: 'Team Dynamics and Leadership' },
-    ],
-  },
-  // --- SMU Core Civilisations (2 slots) ---
-  {
-    id: 'CIV-1',
-    name: 'Civilisations and Cultures: Slot 1',
-    basket: 'civilisations',
-    cu: 1,
-    compulsory: true,
-    options: [
-      { id: 'CIV1-EAC', code: 'CIV001', name: 'East Asian Civilisations' },
-      { id: 'CIV1-IND', code: 'CIV002', name: 'Indian Civilisation' },
-      { id: 'CIV1-ISL', code: 'CIV003', name: 'Islamic Civilisation and Culture' },
-      { id: 'CIV1-EUR', code: 'CIV004', name: 'European Civilisations' },
-    ],
-  },
-  {
-    id: 'CIV-2',
-    name: 'Civilisations and Cultures: Slot 2',
-    basket: 'civilisations',
-    cu: 1,
-    compulsory: false,
-    options: [
-      { id: 'CIV2-WC1', code: 'CIV005', name: 'World Heritage and Cultures' },
-      { id: 'CIV2-WC2', code: 'CIV006', name: 'Arts and Humanities: Asia in Context' },
-    ],
-  },
-];
-
 // --------------- BASKETS ---------------
+// openPicker: which catalogue courses may be added as open entries in this basket.
+//   'is'  = IS-subject or IS-related courses (IS Major Electives)
+//   'all' = any undergraduate course
+//   null  = no open entries (fixed modules and slots only)
 export const BASKETS = [
   {
     id: 'is-core',
-    label: 'IS Core',
+    label: 'IS Major Core',
     requiredCU: 12,
+    openPicker: null,
     color: 'bg-blue-600',
     colorLight: 'bg-blue-100',
     textColor: 'text-blue-800',
-    description: 'Compulsory IS foundation and advanced modules.',
+    description: 'Technology Solutioning (5 CU), Software Design & Development (6 CU) and one IS Project Experience module (1 CU).',
+  },
+  {
+    id: 'track-elective',
+    label: 'Track Electives',
+    requiredCU: 4,
+    openPicker: null,
+    color: 'bg-violet-600',
+    colorLight: 'bg-violet-100',
+    textColor: 'text-violet-800',
+    description: 'Choose one track below. Its courses fill these four slots.',
   },
   {
     id: 'is-elective',
-    label: 'IS Electives',
-    requiredCU: 4,
+    label: 'IS Major Electives',
+    requiredCU: 2,
+    openPicker: 'is',
     color: 'bg-purple-600',
     colorLight: 'bg-purple-100',
     textColor: 'text-purple-800',
-    description: 'Choose electives from one or more IS tracks.',
+    description: 'Any IS course or IS-related course from the catalogue.',
   },
   {
     id: 'smu-core',
-    label: 'SMU Core Capabilities',
+    label: 'SMU Core: Capabilities',
     requiredCU: 6,
-    color: 'bg-smu-blue',
+    openPicker: 'all',
+    color: 'bg-indigo-700',
     colorLight: 'bg-indigo-100',
     textColor: 'text-indigo-800',
-    description: 'Six cross-disciplinary core curriculum modules.',
+    description: 'Four fixed courses, one Managing course, and one Internship (add the internship course code manually).',
   },
   {
     id: 'communities',
-    label: 'Communities',
+    label: 'SMU Core: Communities',
     requiredCU: 4,
+    openPicker: 'all',
     color: 'bg-green-600',
     colorLight: 'bg-green-100',
     textColor: 'text-green-800',
-    description: 'Service learning, global exposure, and leadership.',
+    description: 'COR 2100 is fixed. Add one course each for Technology, Science & Society; Cultures of the Modern World; and Community Service.',
   },
   {
     id: 'civilisations',
-    label: 'Civilisations & Cultures',
+    label: 'SMU Core: Civilisations',
     requiredCU: 2,
+    openPicker: null,
     color: 'bg-yellow-600',
     colorLight: 'bg-yellow-100',
     textColor: 'text-yellow-800',
-    description: 'Two civilisation and culture elective slots.',
+    description: 'COR 3301 and COR 3001. Global Exposure is listed in the curriculum with no CU, so it is not counted here.',
   },
   {
     id: 'free-elective',
     label: 'Free Electives',
-    requiredCU: 8,
+    requiredCU: 6,
+    openPicker: 'all',
     color: 'bg-gray-500',
     colorLight: 'bg-gray-100',
     textColor: 'text-gray-700',
-    description: 'Any modules to fulfil remaining CU requirements.',
+    description: 'Any course from the catalogue to reach 36 CU.',
   },
 ];
 
+export const BASKET_BY_ID = Object.fromEntries(BASKETS.map((b) => [b.id, b]));
 export const TOTAL_REQUIRED_CU = BASKETS.reduce((s, b) => s + b.requiredCU, 0);
 
-// --------------- BASKET PLANS ---------------
-// Pre-defined semester assignments for IS Core modules
-export const PLANS = {
-  A: {
-    label: 'Basket A (Standard)',
-    description: 'Standard IS programme plan — recommended for most students.',
-    assignments: {
-      IS111: 'Y1S1',
-      IS101: 'Y1S1',
-      IS112: 'Y1S1',
-      IS113: 'Y1S2',
-      IS211: 'Y2S1',
-      IS212: 'Y2S1',
-      IS213: 'Y2S2',
-      IS214: 'Y2S2',
-      IS215: 'Y2S2',
-      IS216: 'Y3S1',
-      IS311: 'Y3S1',
-      IS312: 'Y3S2',
-    },
+// --------------- HELPERS ---------------
+const DEFAULT_CU = 1;
+
+function courseOf(id) {
+  const c = CATALOGUE_BY_ID[id];
+  if (!c) throw new Error(`curriculum.js references unknown course id "${id}". Check the catalogue CSV.`);
+  return c;
+}
+
+/** Option shape used by SlotCard: { id, code, name } */
+export function optionOf(id) {
+  const c = courseOf(id);
+  return { id: c.id, code: c.code, name: c.title };
+}
+
+// --------------- FIXED MODULES (always in the plan) ---------------
+// Each entry is a compulsory course. Name and code come from the catalogue.
+const FIXED_SPEC = [
+  // IS Major Core: Technology Solutioning (5 CU)
+  { id: 'IS114', basket: 'is-core', group: 'Technology Solutioning' },
+  { id: 'IS210', basket: 'is-core', group: 'Technology Solutioning' },
+  { id: 'IS214', basket: 'is-core', group: 'Technology Solutioning' },
+  { id: 'IS212', basket: 'is-core', group: 'Technology Solutioning' },
+  { id: 'IS215', basket: 'is-core', group: 'Technology Solutioning' },
+  // IS Major Core: Software Design & Development (6 CU)
+  { id: 'IS115', basket: 'is-core', group: 'Software Design & Development' },
+  { id: 'IS112', basket: 'is-core', group: 'Software Design & Development' },
+  { id: 'IS211', basket: 'is-core', group: 'Software Design & Development' },
+  { id: 'IS113', basket: 'is-core', group: 'Software Design & Development' },
+  { id: 'IS216', basket: 'is-core', group: 'Software Design & Development' },
+  { id: 'IS213', basket: 'is-core', group: 'Software Design & Development' },
+  // SMU Core: Capabilities (fixed part, 4 CU)
+  { id: 'COR1100',    basket: 'smu-core', group: 'Capabilities' },
+  { id: 'COR-STAT1202', basket: 'smu-core', group: 'Capabilities' },
+  { id: 'COR-IS1704', basket: 'smu-core', group: 'Capabilities' },
+  { id: 'COR1305',    basket: 'smu-core', group: 'Capabilities' },
+  // SMU Core: Communities (fixed part, 1 CU)
+  { id: 'COR2100',    basket: 'communities', group: 'Communities' },
+  // SMU Core: Civilisations (2 CU)
+  { id: 'COR3301',    basket: 'civilisations', group: 'Civilisations' },
+  { id: 'COR3001',    basket: 'civilisations', group: 'Civilisations' },
+];
+
+export const FIXED_MODULES = FIXED_SPEC.map((spec) => {
+  const c = courseOf(spec.id);
+  return {
+    id: c.id,
+    code: c.code,
+    name: c.title,
+    cu: DEFAULT_CU,
+    basket: spec.basket,
+    group: spec.group,
+    compulsory: true,
+    track: null,
+    note: null,
+  };
+});
+
+// Kept as an alias for components that used the old name
+export const IS_CORE = FIXED_MODULES.filter((m) => m.basket === 'is-core');
+
+// --------------- CHOICE SLOTS (pick one from a list) ---------------
+// Each slot holds exactly one course. Options that are already placed elsewhere are hidden.
+export const SLOTS = [
+  {
+    id: 'IS-PROJ',
+    name: 'IS Project Experience',
+    basket: 'is-core',
+    group: 'IS Project Experience',
+    cu: DEFAULT_CU,
+    compulsory: true,
+    note: 'Block contents were cut off in the screenshot. Confirm which project module applies on OASIS.',
+    options: ['IS480', 'IS481', 'IS483', 'IS484', 'IS485'].map(optionOf),
   },
-  B: {
-    label: 'Basket B (Accelerated)',
-    description: 'Accelerated plan front-loading more IS modules.',
-    assignments: {
-      IS101: 'Y1S1',
-      IS111: 'Y1S1',
-      IS112: 'Y1S2',
-      IS113: 'Y1S2',
-      IS211: 'Y1S2',
-      IS212: 'Y2S1',
-      IS213: 'Y2S1',
-      IS214: 'Y2S1',
-      IS215: 'Y2S2',
-      IS216: 'Y2S2',
-      IS311: 'Y3S1',
-      IS312: 'Y3S2',
-    },
+  {
+    id: 'CAP-MGT',
+    name: 'Managing (Capabilities)',
+    basket: 'smu-core',
+    group: 'Capabilities',
+    cu: DEFAULT_CU,
+    compulsory: true,
+    note: 'Any course with the Capabilities-Managing attribute. COR 1305 is excluded because it is already a fixed Capabilities course.',
+    options: ['COR1301', 'COR1306', 'COR1307', 'COR1314'].map(optionOf),
   },
-};
+];
+
+// --------------- TRACKS ---------------
+// compulsory: courses from which compulsoryCount must be chosen.
+// electives:  pool from which electivesCount must be chosen.
+// Pools come from the screenshots, except Business Analytics (see note).
+export const TRACKS = [
+  {
+    id: 'PD',
+    label: 'Product Development',
+    compulsory: ['IS442', 'CS102'],
+    compulsoryCount: 1,
+    electives: [
+      'SE201', 'CS465', 'SE301', 'IS458', 'IS492', 'IS412', 'CS440', 'CS464', 'IS469', 'CS447',
+      'CS460', 'IS467', 'IS446', 'CS461', 'CS446', 'CS467', 'CS449', 'CS443', 'CS206', 'CS301',
+    ],
+    electivesCount: 3,
+    note: null,
+  },
+  {
+    id: 'FinTech',
+    label: 'Financial Technology',
+    compulsory: ['IS444'],
+    compulsoryCount: 1,
+    electives: [
+      'IS4000', 'IS452', 'IS445', 'IS430', 'IS453', 'IS423', 'IS4002', 'IS467', 'IS465', 'IS419',
+    ],
+    electivesCount: 3,
+    note: null,
+  },
+  {
+    id: 'SC',
+    label: 'Smart-City Management & Technology',
+    compulsory: [],
+    compulsoryCount: 0,
+    electives: [
+      'IS217', 'IS466', 'IS463', 'SMT201', 'CS447', 'CS460', 'POSC101', 'CS461',
+      'IS4001', 'IS447', 'SMT481', 'IS468',
+    ],
+    electivesCount: 4,
+    note: null,
+  },
+  {
+    id: 'BA',
+    label: 'Business Analytics (unverified)',
+    compulsory: [],
+    compulsoryCount: 0,
+    // Not in the screenshots. This pool is every course tagged "TRCK - IS/T4BS: Business Analytics Track"
+    // in the catalogue export. The number of required courses (4) is an assumption.
+    electives: [
+      'CS420', 'CS421', 'CS427', 'CS448', 'IS428', 'IS446', 'IS217', 'IS415', 'IS417', 'IS424',
+      'IS434', 'IS450', 'IS451', 'IS453', 'IS454', 'IS455', 'IS459', 'IS460', 'IS461', 'IS466',
+      'IS469', 'IS490', 'IS491', 'IS4001', 'SE201', 'SMT481',
+    ],
+    electivesCount: 4,
+    note: 'Track rules were not captured in the curriculum screenshots. The course pool is taken from catalogue track tags and the 4-course count is assumed. Confirm on OASIS.',
+  },
+];
+
+export const TRACK_BY_ID = Object.fromEntries(TRACKS.map((t) => [t.id, t]));
+
+// Setting key in the slot_selections table that stores the chosen track.
+export const TRACK_SETTING_KEY = '__track__';
+
+/** Slots generated for the selected track. Ids are TRK-1..n, so a track change can clear them. */
+export function trackSlots(trackId) {
+  const track = TRACK_BY_ID[trackId];
+  if (!track) return [];
+  const slots = [];
+  let n = 1;
+  if (track.compulsoryCount > 0) {
+    slots.push({
+      id: `TRK-${n++}`,
+      name: 'Compulsory track course',
+      basket: 'track-elective',
+      group: track.label,
+      cu: DEFAULT_CU,
+      compulsory: true,
+      note: null,
+      options: track.compulsory.map(optionOf),
+    });
+  }
+  for (let i = 0; i < track.electivesCount; i++) {
+    slots.push({
+      id: `TRK-${n++}`,
+      name: `Track elective ${i + 1}`,
+      basket: 'track-elective',
+      group: track.label,
+      cu: DEFAULT_CU,
+      compulsory: false,
+      note: track.note,
+      options: track.electives.map(optionOf),
+    });
+  }
+  return slots;
+}
+
+// --------------- TRACK METADATA (for the track selector) ---------------
+export const TRACK_OPTIONS = [{ id: '', label: 'Choose a track…' }, ...TRACKS.map((t) => ({ id: t.id, label: t.label }))];
+
+// --------------- Validation helper ---------------
+// Returns a list of problems. Run with: node -e "import('./src/data/curriculum.js').then(m=>console.log(m.validate()))"
+export function validate() {
+  const problems = [];
+  const sumBy = (arr) => arr.reduce((s, x) => s + x.cu, 0);
+  for (const b of BASKETS) {
+    const fixed = sumBy(FIXED_MODULES.filter((m) => m.basket === b.id));
+    const slots = sumBy(SLOTS.filter((s) => s.basket === b.id));
+    if (b.id === 'track-elective') continue; // depends on selected track; checked below
+    if (fixed + slots > b.requiredCU) problems.push(`${b.label}: fixed+slot CU ${fixed + slots} exceeds required ${b.requiredCU}`);
+  }
+  for (const t of TRACKS) {
+    const total = t.compulsoryCount + t.electivesCount;
+    if (total !== 4) problems.push(`${t.label}: track requires ${total} CU, expected 4`);
+    if (t.compulsoryCount > t.compulsory.length) problems.push(`${t.label}: compulsoryCount exceeds compulsory list`);
+    if (t.electivesCount > t.electives.length) problems.push(`${t.label}: electivesCount exceeds electives pool`);
+  }
+  if (TOTAL_REQUIRED_CU !== 36) problems.push(`Total required CU is ${TOTAL_REQUIRED_CU}, expected 36`);
+  const ids = [...FIXED_MODULES.map((m) => m.id), ...SLOTS.flatMap((s) => s.options.map((o) => o.id))];
+  const dup = ids.filter((id, i) => ids.indexOf(id) !== i);
+  if (dup.length) problems.push(`Course appears in more than one fixed/slot position: ${[...new Set(dup)].join(', ')}`);
+  return problems;
+}

@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { IS_MODS, SLOTS, IS_TRACKS, SEMS, GRADES } from '../data/curriculum';
+import { FIXED_MODULES, TRACK_OPTIONS, TRACK_BY_ID, GRADES, SEMS } from '../data/curriculum';
 import { usePlannerContext } from '../App';
 import ModuleCard from './ModuleCard';
 import SlotCard from './SlotCard';
 import AddModuleModal from './AddModuleModal';
 
-// ---- Custom module card (for free electives) ----
+// ---- Open pick card (catalogue course added to a basket) ----
 function CustomModuleCard({ module, onDelete }) {
   const { planState, updateModule } = usePlannerContext();
   const state     = planState[module.id] || {};
@@ -24,7 +24,6 @@ function CustomModuleCard({ module, onDelete }) {
           <div className="flex items-center gap-1.5 flex-wrap">
             <span className="font-bold text-sm text-smu-blue">{module.code}</span>
             <span className="badge-gray">{module.cu} CU</span>
-            {module.track && <span className="badge-purple">{module.track}</span>}
           </div>
           <p className="text-xs text-gray-600 mt-0.5 line-clamp-2" title={module.name}>
             {module.name}
@@ -47,7 +46,7 @@ function CustomModuleCard({ module, onDelete }) {
           <button
             onClick={() => onDelete(module.id)}
             className="text-[10px] text-red-400 hover:text-red-600"
-            title="Delete this module"
+            title="Remove this course from the plan"
           >
             Remove
           </button>
@@ -83,28 +82,25 @@ function CustomModuleCard({ module, onDelete }) {
 // ---- Main BasketAccordion ----
 export default function BasketAccordion({ basket }) {
   const [open, setOpen]           = useState(true);
-  const [track, setTrack]         = useState('all');
   const [showModal, setShowModal] = useState(false);
 
-  const { customModules, addCustomModule, deleteCustomModule, basketStats } = usePlannerContext();
+  const {
+    customModules, addCustomModule, deleteCustomModule, basketStats,
+    currentTrack, setTrack, activeSlots, placedIds,
+  } = usePlannerContext();
+
   const stats = basketStats(basket.id);
   const pct   = basket.requiredCU > 0 ? Math.min((stats.done / basket.requiredCU) * 100, 100) : 0;
 
-  // IS Core
-  const isMods = IS_MODS.filter((m) => m.basket === basket.id);
-
-  // IS Electives with track filter
-  const electives = IS_MODS.filter((m) => m.basket === 'is-elective');
-  const visibleElectives = track === 'all' ? electives : electives.filter((m) => m.track === track);
-
-  // Slot-based baskets
-  const slots = SLOTS.filter((s) => s.basket === basket.id);
-
-  // Custom modules for this basket
+  const fixed   = FIXED_MODULES.filter((m) => m.basket === basket.id);
+  const groups  = [...new Set(fixed.map((m) => m.group))];
+  const slots   = activeSlots.filter((s) => s.basket === basket.id);
   const customs = customModules.filter((cm) => cm.basket === basket.id);
+  const isTrackBasket = basket.id === 'track-elective';
+  const trackNote     = TRACK_BY_ID[currentTrack]?.note;
 
   function handleSaveCustom(data) {
-    addCustomModule({ ...data, basket: basket.id });
+    addCustomModule(data);
   }
 
   return (
@@ -132,77 +128,61 @@ export default function BasketAccordion({ basket }) {
         <div className="px-4 pb-4 border-t border-gray-100">
           <p className="text-xs text-gray-400 italic mt-2 mb-3">{basket.description}</p>
 
-          {/* IS Core */}
-          {basket.id === 'is-core' && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
-              {isMods.map((m) => <ModuleCard key={m.id} module={m} />)}
-            </div>
-          )}
-
-          {/* IS Electives */}
-          {basket.id === 'is-elective' && (
-            <>
-              <div className="flex flex-wrap gap-1 mb-3">
-                {IS_TRACKS.map((t) => (
-                  <button
-                    key={t.id}
-                    onClick={() => setTrack(t.id)}
-                    className={`px-2 py-0.5 rounded-full text-xs font-medium transition-colors border ${
-                      track === t.id
-                        ? 'bg-smu-blue text-white border-smu-blue'
-                        : 'bg-white text-gray-600 border-gray-300 hover:bg-gray-50'
-                    }`}
-                  >
-                    {t.label}
-                  </button>
+          {/* Track selector */}
+          {isTrackBasket && (
+            <div className="mb-3 flex flex-col gap-1 max-w-sm">
+              <label className="text-xs font-medium text-gray-700">Track</label>
+              <select
+                className="form-select"
+                value={currentTrack}
+                onChange={(e) => setTrack(e.target.value)}
+              >
+                {TRACK_OPTIONS.map((t) => (
+                  <option key={t.id} value={t.id}>{t.label}</option>
                 ))}
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
-                {visibleElectives.map((m) => <ModuleCard key={m.id} module={m} />)}
-              </div>
-              {visibleElectives.length === 0 && (
-                <p className="text-sm text-gray-400 text-center py-4">
-                  No modules for this track.
-                </p>
+              </select>
+              {!currentTrack && (
+                <p className="text-xs text-gray-400">Choose a track to see its four course slots.</p>
               )}
-
-              <div className="mt-3">
-                <button className="btn-secondary text-xs" onClick={() => setShowModal(true)}>
-                  + Add Custom Elective
-                </button>
-              </div>
-            </>
-          )}
-
-          {/* Slot-based baskets */}
-          {(basket.id === 'smu-core' || basket.id === 'communities' || basket.id === 'civilisations') && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {slots.map((slot) => <SlotCard key={slot.id} slot={slot} />)}
-              {slots.length === 0 && (
-                <p className="text-sm text-gray-400">No slots defined for this basket.</p>
-              )}
+              {trackNote && <p className="text-[10px] text-amber-700 bg-amber-50 rounded px-2 py-1">{trackNote}</p>}
             </div>
           )}
 
-          {/* Free Electives */}
-          {basket.id === 'free-elective' && (
-            <>
-              {customs.length > 0 ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 mb-3">
-                  {customs.map((cm) => (
-                    <CustomModuleCard key={cm.id} module={cm} onDelete={deleteCustomModule} />
-                  ))}
-                </div>
-              ) : (
-                <p className="text-sm text-gray-400 text-center py-4 mb-2">
-                  No free electives added yet.
-                </p>
+          {/* Fixed (compulsory) modules, grouped */}
+          {groups.map((g) => (
+            <div key={g} className="mb-4">
+              <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">{g}</h4>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
+                {fixed.filter((m) => m.group === g).map((m) => <ModuleCard key={m.id} module={m} />)}
+              </div>
+            </div>
+          ))}
+
+          {/* Choice slots (pick one course per slot) */}
+          {slots.length > 0 && (
+            <div className="mb-4">
+              {fixed.length > 0 && (
+                <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">Choose one per slot</h4>
               )}
-              <button className="btn-gold text-sm" onClick={() => setShowModal(true)}>
-                + Add Free Elective
-              </button>
-            </>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
+                {slots.map((slot) => <SlotCard key={slot.id} slot={slot} />)}
+              </div>
+            </div>
+          )}
+
+          {/* Open picks added from the catalogue */}
+          {customs.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 mb-3">
+              {customs.map((cm) => (
+                <CustomModuleCard key={cm.id} module={cm} onDelete={deleteCustomModule} />
+              ))}
+            </div>
+          )}
+
+          {basket.openPicker && (
+            <button className="btn-secondary text-xs" onClick={() => setShowModal(true)}>
+              {basket.id === 'is-elective' ? '+ Add IS Elective' : '+ Add Course'}
+            </button>
           )}
         </div>
       )}
@@ -210,6 +190,7 @@ export default function BasketAccordion({ basket }) {
       {showModal && (
         <AddModuleModal
           basketId={basket.id}
+          placedIds={placedIds}
           onClose={() => setShowModal(false)}
           onSave={handleSaveCustom}
         />

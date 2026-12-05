@@ -3,7 +3,7 @@ import { SEMS, GRADES } from '../data/curriculum';
 import { usePlannerContext } from '../App';
 
 export default function SlotCard({ slot }) {
-  const { slotSelections, slotState, selectSlot, updateSlotOption } = usePlannerContext();
+  const { slotSelections, slotState, selectSlot, updateSlotOption, placedIds } = usePlannerContext();
 
   const selectedOptId = slotSelections[slot.id] || '';
   const optState      = (selectedOptId && slotState[selectedOptId]) || {};
@@ -13,8 +13,11 @@ export default function SlotCard({ slot }) {
 
   const selectedOpt = slot.options.find((o) => o.id === selectedOptId);
 
+  // Hide options already placed in another position (a course can only be used once).
+  const availableOptions = slot.options.filter((o) => o.id === selectedOptId || !placedIds.has(o.id));
+
   function handleSelectOption(optId) {
-    selectSlot(slot.id, optId);
+    selectSlot(slot.id, optId || null);
   }
 
   function handleOptChange(field, value) {
@@ -28,7 +31,7 @@ export default function SlotCard({ slot }) {
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <div className="flex items-center gap-1.5 flex-wrap">
-            <span className="font-semibold text-sm text-smu-blue truncate max-w-[180px]" title={slot.name}>
+            <span className="font-semibold text-sm text-smu-blue" title={slot.name}>
               {slot.name}
             </span>
             {slot.compulsory && (
@@ -36,6 +39,7 @@ export default function SlotCard({ slot }) {
             )}
             <span className="badge-gray">{slot.cu} CU</span>
           </div>
+          {slot.note && <p className="text-[10px] text-gray-400 italic mt-0.5">{slot.note}</p>}
         </div>
 
         {/* Completion checkbox — only shown when option selected */}
@@ -52,14 +56,14 @@ export default function SlotCard({ slot }) {
         )}
       </div>
 
-      {/* Module option selector */}
+      {/* Course option selector */}
       <select
         className="form-select"
         value={selectedOptId}
         onChange={(e) => handleSelectOption(e.target.value)}
       >
-        <option value="">— Select a module —</option>
-        {slot.options.map((opt) => (
+        <option value="">— Select a course —</option>
+        {availableOptions.map((opt) => (
           <option key={opt.id} value={opt.id}>
             {opt.code}: {opt.name}
           </option>
@@ -98,7 +102,7 @@ export default function SlotCard({ slot }) {
 
           {grade && (
             <div className="text-[10px] text-gray-500">
-              GPA points: {GRADES.find((g) => g.value === grade)?.gpa?.toFixed(1) ?? '—'}
+              GPA points: {GRADES.find((g) => g.value === grade)?.gpa?.toFixed(1) ?? 'not counted'}
             </div>
           )}
         </>
