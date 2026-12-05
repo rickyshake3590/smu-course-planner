@@ -74,7 +74,7 @@ function ExemptionForm({ onSave }) {
       id: `EXEMPT-${Math.random().toString(36).slice(2, 10)}`,
       code: match ? match.code : raw,
       name: match ? match.title : raw,
-      cu: 0,
+      cu: match ? cuOf(match) : 1,
       basket: EXEMPTION_BASKET,
       track: null,
       note: 'Exempted',
@@ -107,7 +107,7 @@ function ExemptionCard({ entry, onDelete }) {
       <div className="min-w-0">
         <span className="font-bold text-sm text-smu-blue">{entry.code}</span>
         <p className="text-xs text-gray-600 mt-0.5 line-clamp-2" title={entry.name}>{entry.name}</p>
-        <p className="text-[10px] text-gray-400 italic mt-0.5">Exempt: not counted toward CU</p>
+        <p className="text-[10px] text-gray-400 italic mt-0.5">Exempt: counts as done ({entry.cu} CU)</p>
       </div>
       <button onClick={() => onDelete(entry.id)} className="text-[10px] text-red-400 hover:text-red-600 shrink-0">
         Remove
@@ -324,7 +324,7 @@ export default function BasketAccordion({ basket }) {
             <div className="mt-5 pt-4 border-t border-gray-100">
               <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Exemptions</h4>
               <p className="text-[10px] text-gray-400 italic mb-2">
-                Courses you are exempt from. They are listed here and do not count toward CU.
+                Courses you are exempt from. Each counts as done toward Free Electives.
               </p>
               {exemptions.length > 0 && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-3">

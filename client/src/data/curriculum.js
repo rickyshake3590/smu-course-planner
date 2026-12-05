@@ -165,8 +165,6 @@ export function cuOf(course) {
  * a CU rule change are corrected. Other entries keep their stored CU.
  */
 export function customCu(cm) {
-  // Exemptions are listed only and never count toward CU.
-  if (cm.basket === 'exemption') return 0;
   const course = CATALOGUE_BY_ID[cm.id] || CATALOGUE_BY_ID[String(cm.code || '').replace(/\s+/g, '').toUpperCase()];
   return course ? cuOf(course) : cm.cu;
 }

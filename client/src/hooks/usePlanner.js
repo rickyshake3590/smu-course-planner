@@ -161,10 +161,14 @@ export function usePlanner() {
 
     for (const cm of customModules) {
       const st = planState[cm.id] || {};
+      // Exemptions count as done toward Free Electives (they are not taken in a semester).
+      const exempt = cm.basket === 'exemption';
       out.push({
         type: 'custom', id: cm.id, code: cm.code, name: cm.name, cu: customCu(cm),
-        basket: cm.basket || 'free-elective', track: cm.track, note: cm.note,
-        semester: st.semester || null, completed: !!st.completed, grade: st.grade || '',
+        basket: exempt ? 'free-elective' : (cm.basket || 'free-elective'), track: cm.track, note: cm.note,
+        semester: st.semester || null,
+        completed: exempt ? true : !!st.completed,
+        grade: st.grade || '',
       });
     }
 
