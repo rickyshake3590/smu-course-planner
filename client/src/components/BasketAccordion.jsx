@@ -197,7 +197,7 @@ export default function BasketAccordion({ basket }) {
 
   const {
     customModules, addCustomModule, deleteCustomModule, basketStats,
-    currentTrack, setTrack, activeSlots, placedIds,
+    currentTrack, setTrack, currentSecondTrack, setSecondTrack, activeSlots, placedIds,
   } = usePlannerContext();
 
   const stats = basketStats(basket.id);
@@ -265,6 +265,28 @@ export default function BasketAccordion({ basket }) {
                 <p className="text-xs text-gray-400">Choose a track to see its four course slots.</p>
               )}
               {trackNote && <p className="text-[10px] text-amber-700 bg-amber-50 rounded px-2 py-1">{trackNote}</p>}
+
+              {/* Optional second track */}
+              <label className="text-xs font-medium text-gray-700 mt-2">Second track (optional)</label>
+              <select
+                className="form-select"
+                value={currentSecondTrack}
+                disabled={!currentTrack}
+                onChange={(e) => setSecondTrack(e.target.value)}
+              >
+                <option value="">None</option>
+                {TRACK_OPTIONS.slice(1)
+                  .filter((t) => t.id !== currentTrack)
+                  .map((t) => (
+                    <option key={t.id} value={t.id}>{t.label}</option>
+                  ))}
+              </select>
+              {currentSecondTrack && (
+                <p className="text-[10px] text-amber-700 bg-amber-50 rounded px-2 py-1">
+                  The second track takes 2 IS Major Elective slots and 2 Free Elective slots. IS Major Electives are
+                  fully used by the second track, so no other IS electives can be added.
+                </p>
+              )}
             </div>
           )}
 
@@ -313,7 +335,7 @@ export default function BasketAccordion({ basket }) {
             </div>
           )}
 
-          {basket.openPicker && (
+          {basket.openPicker && !(basket.id === 'is-elective' && currentSecondTrack) && (
             <button className="btn-secondary text-xs" onClick={() => setShowModal(true)}>
               {basket.id === 'is-elective' ? '+ Add IS Elective' : '+ Add Course'}
             </button>

@@ -336,35 +336,47 @@ export const TRACK_BY_ID = Object.fromEntries(TRACKS.map((t) => [t.id, t]));
 // Setting key in the slot_selections table that stores the chosen track.
 export const TRACK_SETTING_KEY = '__track__';
 
-/** Slots generated for the selected track. Ids are TRK-1..n, so a track change can clear them. */
-export function trackSlots(trackId) {
+/** Setting key in slot_selections for the optional second track. */
+export const SECOND_TRACK_SETTING_KEY = '__track2__';
+
+/**
+ * Slots generated for a track.
+ *  - First track: four slots in Track Electives (ids TRK-1..4).
+ *  - Second track (second = true): four slots taken from the IS Major Electives (first two)
+ *    and Free Electives (last two), ids TRK2-1..4. This replaces the IS depth electives and two
+ *    free electives.
+ */
+export function trackSlots(trackId, second = false) {
   const track = TRACK_BY_ID[trackId];
   if (!track) return [];
-  const slots = [];
+  const prefix = second ? 'TRK2' : 'TRK';
+  const label  = second ? '2nd track: ' : '';
+  const slots  = [];
   let n = 1;
-  if (track.compulsoryCount > 0) {
+
+  const basketFor = (index) => {
+    if (!second) return 'track-elective';
+    return index < 2 ? 'is-elective' : 'free-elective';
+  };
+  const push = (name, options, compulsory, note) => {
+    const index = slots.length;
     slots.push({
-      id: `TRK-${n++}`,
-      name: 'Compulsory track course',
-      basket: 'track-elective',
+      id: `${prefix}-${n++}`,
+      name: label + name,
+      basket: basketFor(index),
       group: track.label,
       cu: DEFAULT_CU,
-      compulsory: true,
-      note: null,
-      options: track.compulsory.map(optionOf),
+      compulsory,
+      note,
+      options,
     });
+  };
+
+  if (track.compulsoryCount > 0) {
+    push('Compulsory track course', track.compulsory.map(optionOf), true, null);
   }
   for (let i = 0; i < track.electivesCount; i++) {
-    slots.push({
-      id: `TRK-${n++}`,
-      name: `Track elective ${i + 1}`,
-      basket: 'track-elective',
-      group: track.label,
-      cu: DEFAULT_CU,
-      compulsory: false,
-      note: track.note,
-      options: track.electives.map(optionOf),
-    });
+    push(`Track elective ${i + 1}`, track.electives.map(optionOf), false, track.note);
   }
   return slots;
 }

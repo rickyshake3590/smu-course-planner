@@ -1,7 +1,8 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import axios from 'axios';
 import {
-  SEMS, BASKETS, BASKET_BY_ID, FIXED_MODULES, SLOTS, TRACK_SETTING_KEY, trackSlots, gradeGPA, customCu,
+  SEMS, BASKETS, BASKET_BY_ID, FIXED_MODULES, SLOTS, TRACK_SETTING_KEY, SECOND_TRACK_SETTING_KEY,
+  trackSlots, gradeGPA, customCu,
 } from '../data/curriculum';
 
 const API = '/api/plan';
@@ -48,10 +49,21 @@ export function usePlanner() {
 
   // --- Track ---
 
-  const currentTrack = slotSelections[TRACK_SETTING_KEY] || '';
+  const currentTrack       = slotSelections[TRACK_SETTING_KEY] || '';
+  const currentSecondTrack = slotSelections[SECOND_TRACK_SETTING_KEY] || '';
 
-  /** Every choice slot that applies now: static slots plus the selected track's slots. */
-  const activeSlots = useMemo(() => [...SLOTS, ...trackSlots(currentTrack)], [currentTrack]);
+  /**
+   * Every choice slot that applies now: static slots, the first track's slots (Track Electives),
+   * and the second track's slots (taken from IS Major Electives and Free Electives).
+   */
+  const activeSlots = useMemo(
+    () => [
+      ...SLOTS,
+      ...trackSlots(currentTrack),
+      ...(currentSecondTrack ? trackSlots(currentSecondTrack, true) : []),
+    ],
+    [currentTrack, currentSecondTrack]
+  );
 
   // --- Mutators ---
 
@@ -65,17 +77,35 @@ export function usePlanner() {
     await fetchAll();
   }, [fetchAll]);
 
-  const setTrack = useCallback(async (trackId) => {
-    // Changing track clears the track-elective slots, since their options differ by track.
+  /** Clears every slot selection whose id starts with prefix (e.g. "TRK-" or "TRK2-"). */
+  const clearTrackSlots = useCallback(async (prefix) => {
     for (let n = 1; n <= 4; n++) {
-      const slotId = `TRK-${n}`;
+      const slotId = `${prefix}${n}`;
       if (slotSelections[slotId]) {
         await axios.put(`${API}/slot/${slotId}`, { option_id: null });
       }
     }
+  }, [slotSelections]);
+
+  const setTrack = useCallback(async (trackId) => {
+    // Changing the first track clears its slots, since their options differ by track.
+    await clearTrackSlots('TRK-');
+    // A second track must differ from the first, so drop it if it now matches (or no first track).
+    if (currentSecondTrack && (!trackId || trackId === currentSecondTrack)) {
+      await clearTrackSlots('TRK2-');
+      await axios.put(`${API}/slot/${enc(SECOND_TRACK_SETTING_KEY)}`, { option_id: null });
+    }
     await axios.put(`${API}/slot/${enc(TRACK_SETTING_KEY)}`, { option_id: trackId || null });
     await fetchAll();
-  }, [slotSelections, fetchAll]);
+  }, [clearTrackSlots, currentSecondTrack, fetchAll]);
+
+  const setSecondTrack = useCallback(async (trackId) => {
+    // Only allowed with a first track, and it must be different from the first.
+    if (trackId && (!currentTrack || trackId === currentTrack)) return;
+    await clearTrackSlots('TRK2-');
+    await axios.put(`${API}/slot/${enc(SECOND_TRACK_SETTING_KEY)}`, { option_id: trackId || null });
+    await fetchAll();
+  }, [currentTrack, clearTrackSlots, fetchAll]);
 
   const updateSlotOption = useCallback(async (optId, patch) => {
     await axios.put(`${API}/slot-option/${enc(optId)}`, patch);
@@ -243,6 +273,7 @@ export function usePlanner() {
     slotState,
     customModules,
     currentTrack,
+    currentSecondTrack,
     activeSlots,
     placedIds,
     loading,
@@ -251,6 +282,7 @@ export function usePlanner() {
     updateModule,
     selectSlot,
     setTrack,
+    setSecondTrack,
     updateSlotOption,
     addCustomModule,
     deleteCustomModule,
