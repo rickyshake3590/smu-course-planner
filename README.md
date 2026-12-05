@@ -61,7 +61,7 @@ The script expects the columns `Code, Subject, Title, Grading, Requisites_YN, IS
 ## Features
 
 - 36 CU degree structure: SMU Core (12), IS Major Core (12), Track Electives (4), IS Major Electives (2), Free Electives (6)
-- Track selection: Product Development, Financial Technology, Smart-City, Business Analytics (unverified, see below)
+- Track selection: Product Development, Financial Technology, Smart-City, Business Analytics
 - Catalogue search over all 1,145 undergraduate courses for open picks (IS electives, free electives, open SMU Core slots)
 - A course can be placed only once in the plan
 - Assign courses to semesters (Y1S1 through Y4S2, including special terms)
@@ -76,7 +76,6 @@ The script expects the columns `Code, Subject, Title, Grading, Requisites_YN, IS
 
 ### Known gaps in the data
 
-- **Business Analytics track**: rules were not captured in the screenshots. The course pool comes from catalogue track tags and the 4-course count is assumed.
 - **IS Project Experience**: the block contents were cut off. The five candidate modules (IS 480, 481, 483, 484, 485) are all offered.
 - **Attribute-based SMU Core slots** (Technology, Science & Society; Cultures of the Modern World; Community Service; Internship): open picks, since the catalogue export has no attribute column.
 - **Global Exposure**: listed with no CU in the curriculum, so it is not counted.

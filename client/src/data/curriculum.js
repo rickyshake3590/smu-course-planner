@@ -9,8 +9,7 @@
 // Total: 36 CU = SMU Core 12 + IS Major Core 12 + Track Electives 4
 //                + IS Major Electives 2 + Free Electives 6
 //
-// Known gaps (see README): Business Analytics track rules were not captured in the
-// screenshots; IS Project Experience block contents were cut off; attribute-based
+// Known gaps (see README): IS Project Experience block contents were cut off; attribute-based
 // SMU Core slots (Cultures of the Modern World, Community Service, Internship,
 // Global Exposure) are open picks. Verify against OASIS before planning enrolment.
 // ============================================================
@@ -231,7 +230,7 @@ export const SLOTS = [
 // --------------- TRACKS ---------------
 // compulsory: courses from which compulsoryCount must be chosen.
 // electives:  pool from which electivesCount must be chosen.
-// Pools come from the screenshots, except Business Analytics (see note).
+// Pools and counts come from the track screenshots.
 export const TRACKS = [
   {
     id: 'PD',
@@ -270,18 +269,16 @@ export const TRACKS = [
   },
   {
     id: 'BA',
-    label: 'Business Analytics (unverified)',
-    compulsory: [],
-    compulsoryCount: 0,
-    // Not in the screenshots. This pool is every course tagged "TRCK - IS/T4BS: Business Analytics Track"
-    // in the catalogue export. The number of required courses (4) is an assumption.
+    label: 'Business Analytics',
+    compulsory: ['IS217'],
+    compulsoryCount: 1,
     electives: [
-      'CS420', 'CS421', 'CS427', 'CS448', 'IS428', 'IS446', 'IS217', 'IS415', 'IS417', 'IS424',
-      'IS434', 'IS450', 'IS451', 'IS453', 'IS454', 'IS455', 'IS459', 'IS460', 'IS461', 'IS466',
-      'IS469', 'IS490', 'IS491', 'IS4001', 'SE201', 'SMT481',
+      'IS461', 'SE201', 'IS491', 'IS454', 'CS420', 'IS459', 'IS424', 'IS466', 'CS448', 'IS453',
+      'IS469', 'IS415', 'IS460', 'IS446', 'IS455', 'CS421', 'IS4001', 'SMT481', 'IS434', 'IS450',
+      'IS428',
     ],
-    electivesCount: 4,
-    note: 'Track rules were not captured in the curriculum screenshots. The course pool is taken from catalogue track tags and the 4-course count is assumed. Confirm on OASIS.',
+    electivesCount: 3,
+    note: null,
   },
 ];
 
