@@ -91,7 +91,7 @@ export default function Header() {
           >
             {theme === 'dark' ? '☀ Light' : '🌙 Dark'}
           </button>
-          <button className="btn-secondary text-xs" onClick={exportPlan} title="Export plan as JSON">
+          <button className="btn-secondary text-xs" onClick={exportPlan} title="Export plan as CSV (opens in Excel)">
             Export
           </button>
           <button className="btn-secondary text-xs" onClick={handleImportClick} title="Import plan from JSON">
