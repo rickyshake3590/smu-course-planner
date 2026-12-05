@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import {
-  FIXED_MODULES, TRACK_OPTIONS, TRACK_BY_ID, GRADES, SEMS, TEXT_SLOTS, textSlotId, cuOf,
+  FIXED_MODULES, TRACK_OPTIONS, TRACK_BY_ID, GRADES, SEMS, TEXT_SLOTS, textSlotId, cuOf, customCu,
 } from '../data/curriculum';
 import { CATALOGUE_BY_ID } from '../data/catalogue';
 import { usePlannerContext } from '../App';
@@ -77,7 +77,7 @@ function CustomModuleCard({ module, onDelete }) {
         <div className="min-w-0">
           <div className="flex items-center gap-1.5 flex-wrap">
             <span className="font-bold text-sm text-smu-blue">{module.code}</span>
-            <span className="badge-gray">{module.cu} CU</span>
+            <span className="badge-gray">{customCu(module)} CU</span>
           </div>
           <p className="text-xs text-gray-600 mt-0.5 line-clamp-2" title={module.name}>
             {module.name}

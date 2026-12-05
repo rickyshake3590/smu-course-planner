@@ -160,6 +160,15 @@ export function cuOf(course) {
   return /Work-Study Elective/i.test(course.title) ? 2 : DEFAULT_CU;
 }
 
+/**
+ * CU for a saved (custom) entry. Catalogue courses take the catalogue CU, so entries saved before
+ * a CU rule change are corrected. Other entries keep their stored CU.
+ */
+export function customCu(cm) {
+  const course = CATALOGUE_BY_ID[cm.id] || CATALOGUE_BY_ID[String(cm.code || '').replace(/\s+/g, '').toUpperCase()];
+  return course ? cuOf(course) : cm.cu;
+}
+
 /** Option shape used by SlotCard: { id, code, name, cu } */
 export function optionOf(id) {
   const c = courseOf(id);
