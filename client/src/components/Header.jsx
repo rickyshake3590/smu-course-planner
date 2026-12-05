@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { usePlannerContext } from '../App';
 
@@ -11,9 +11,20 @@ function StatPill({ label, value, highlight }) {
   );
 }
 
+const THEME_KEY = 'smu-planner-theme';
+
 export default function Header() {
   const { totalStats, overallGPA, exportPlan, importPlan, resetAll, loading } = usePlannerContext();
   const fileRef = useRef(null);
+  // Dark is the default. The class is already set by the inline script in index.html.
+  const [theme, setTheme] = useState(() =>
+    document.documentElement.classList.contains('dark') ? 'dark' : 'light'
+  );
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) { /* storage unavailable */ }
+  }, [theme]);
 
   const stats   = totalStats();
   const gpa     = overallGPA();
@@ -73,6 +84,13 @@ export default function Header() {
 
         {/* Actions */}
         <div className="flex gap-1">
+          <button
+            className="btn-secondary text-xs"
+            onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+            title={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+          >
+            {theme === 'dark' ? '☀ Light' : '🌙 Dark'}
+          </button>
           <button className="btn-secondary text-xs" onClick={exportPlan} title="Export plan as JSON">
             Export
           </button>

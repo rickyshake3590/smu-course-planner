@@ -61,3 +61,155 @@
     @apply h-2 rounded-full transition-all duration-300;
   }
 }
+
+/* ---------- Dark theme (default). Applied when <html> has class "dark". ---------- */
+html.dark {
+  color-scheme: dark;
+}
+html.dark body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+html.dark .card,
+html.dark .bg-white {
+  background-color: #1e293b;
+}
+html.dark .card,
+html.dark .border-gray-200,
+html.dark .border-gray-100,
+html.dark .border-gray-50 {
+  border-color: #334155;
+}
+html.dark .border-gray-300 {
+  border-color: #475569;
+}
+html.dark .border-b,
+html.dark .border-t,
+html.dark .border-r {
+  border-color: #334155;
+}
+html.dark .bg-gray-50 {
+  background-color: #0f172a;
+}
+html.dark .bg-gray-100,
+html.dark .bg-gray-200 {
+  background-color: #334155;
+}
+html.dark .bg-gray-400 {
+  background-color: #64748b;
+}
+html.dark .text-gray-800,
+html.dark .text-gray-700 {
+  color: #e2e8f0;
+}
+html.dark .text-gray-600 {
+  color: #cbd5e1;
+}
+html.dark .text-gray-500 {
+  color: #94a3b8;
+}
+html.dark .text-gray-400 {
+  color: #7c8aa0;
+}
+html.dark .text-gray-300 {
+  color: #475569;
+}
+html.dark .text-smu-blue {
+  color: #93c5fd;
+}
+html.dark .text-blue-200,
+html.dark .text-blue-100 {
+  color: #bfdbfe;
+}
+html.dark .bg-blue-50 {
+  background-color: #1e3a5f;
+}
+html.dark .bg-blue-100 {
+  background-color: rgba(30, 64, 175, 0.35);
+}
+html.dark .bg-blue-200 {
+  background-color: #1e40af;
+}
+html.dark .text-blue-800 {
+  color: #bfdbfe;
+}
+html.dark .bg-green-100 {
+  background-color: rgba(22, 101, 52, 0.4);
+}
+html.dark .text-green-800 {
+  color: #bbf7d0;
+}
+html.dark .bg-yellow-100 {
+  background-color: rgba(161, 98, 7, 0.4);
+}
+html.dark .text-yellow-800 {
+  color: #fef08a;
+}
+html.dark .bg-purple-100 {
+  background-color: rgba(107, 33, 168, 0.4);
+}
+html.dark .text-purple-800 {
+  color: #e9d5ff;
+}
+html.dark .bg-indigo-100 {
+  background-color: rgba(55, 48, 163, 0.4);
+}
+html.dark .text-indigo-800 {
+  color: #c7d2fe;
+}
+html.dark .bg-red-50,
+html.dark .bg-red-100 {
+  background-color: rgba(127, 29, 29, 0.4);
+}
+html.dark .text-red-700,
+html.dark .text-red-600 {
+  color: #fca5a5;
+}
+html.dark .text-red-400 {
+  color: #f87171;
+}
+html.dark .bg-amber-50 {
+  background-color: rgba(120, 53, 15, 0.4);
+}
+html.dark .text-amber-700 {
+  color: #fcd34d;
+}
+html.dark .bg-smu-blue\/10 {
+  background-color: rgba(147, 197, 253, 0.15);
+}
+html.dark .hover\:bg-gray-50:hover {
+  background-color: #334155;
+}
+html.dark .hover\:bg-blue-50:hover {
+  background-color: #1e3a5f;
+}
+html.dark .btn-secondary {
+  background-color: #1e293b;
+  color: #93c5fd;
+  border-color: #3b82f6;
+}
+html.dark .btn-secondary:hover {
+  background-color: #1e3a5f;
+}
+html.dark .form-select,
+html.dark .form-input {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+html.dark .form-select option {
+  background-color: #1e293b;
+}
+html.dark .progress-bar-track {
+  background-color: #334155;
+}
+html.dark .badge-gray {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+html.dark .divide-gray-100 > * + * {
+  border-color: #334155;
+}
+html.dark .bg-smu-blue2 {
+  background-color: #2e5baa;
+}
