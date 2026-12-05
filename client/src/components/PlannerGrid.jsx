@@ -128,8 +128,8 @@ export default function PlannerGrid() {
 
       {years.map((year) => {
         const yearSems = REGULAR_SEMS.filter((s) => s.year === year);
-        // Also include special term if present
-        const specialTerm = SEMS.find((s) => s.year === year && s.sem === 3);
+        // Winter and Summer terms for this year
+        const specialTerms = SEMS.filter((s) => s.year === year && s.sem === 3);
 
         return (
           <div key={year}>
@@ -143,19 +143,19 @@ export default function PlannerGrid() {
             </div>
             <CumGPARow semIds={yearSems.map((s) => s.id)} />
 
-            {/* Special term (collapsed by default) */}
-            {specialTerm && (
-              <div className="mt-2">
+            {/* Winter and Summer terms (collapsed by default) */}
+            {specialTerms.map((term) => (
+              <div key={term.id} className="mt-2">
                 <details>
                   <summary className="text-xs text-gray-400 cursor-pointer select-none hover:text-gray-600">
-                    {specialTerm.label} (special term)
+                    {term.label} (internship period)
                   </summary>
                   <div className="mt-2 max-w-sm">
-                    <SemCard sem={specialTerm} />
+                    <SemCard sem={term} />
                   </div>
                 </details>
               </div>
-            )}
+            ))}
           </div>
         );
       })}

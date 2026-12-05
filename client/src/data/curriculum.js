@@ -43,21 +43,26 @@ export function gradeGPA(value) {
 }
 
 // --------------- SEMESTERS ---------------
+// Winter and Summer are the internship periods (they replace the old Special Term).
+// Order follows the academic calendar: Sem 1, Winter, Sem 2, Summer.
 export const SEMS = [
   { id: 'Y1S1', label: 'Y1 Sem 1', year: 1, sem: 1 },
+  { id: 'Y1WI', label: 'Y1 Winter', year: 1, sem: 3 },
   { id: 'Y1S2', label: 'Y1 Sem 2', year: 1, sem: 2 },
-  { id: 'Y1ST', label: 'Y1 Special Term', year: 1, sem: 3 },
+  { id: 'Y1SU', label: 'Y1 Summer', year: 1, sem: 3 },
   { id: 'Y2S1', label: 'Y2 Sem 1', year: 2, sem: 1 },
+  { id: 'Y2WI', label: 'Y2 Winter', year: 2, sem: 3 },
   { id: 'Y2S2', label: 'Y2 Sem 2', year: 2, sem: 2 },
-  { id: 'Y2ST', label: 'Y2 Special Term', year: 2, sem: 3 },
+  { id: 'Y2SU', label: 'Y2 Summer', year: 2, sem: 3 },
   { id: 'Y3S1', label: 'Y3 Sem 1', year: 3, sem: 1 },
+  { id: 'Y3WI', label: 'Y3 Winter', year: 3, sem: 3 },
   { id: 'Y3S2', label: 'Y3 Sem 2', year: 3, sem: 2 },
-  { id: 'Y3ST', label: 'Y3 Special Term', year: 3, sem: 3 },
+  { id: 'Y3SU', label: 'Y3 Summer', year: 3, sem: 3 },
   { id: 'Y4S1', label: 'Y4 Sem 1', year: 4, sem: 1 },
   { id: 'Y4S2', label: 'Y4 Sem 2', year: 4, sem: 2 },
 ];
 
-// Regular semesters (for grid view — excludes special terms)
+// Regular semesters (for grid view — excludes Winter and Summer terms)
 export const REGULAR_SEMS = SEMS.filter((s) => s.sem !== 3);
 
 // --------------- BASKETS ---------------
