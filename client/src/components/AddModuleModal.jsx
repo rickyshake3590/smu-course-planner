@@ -10,16 +10,20 @@ function matches(course, words) {
   return words.every((w) => haystack.includes(w));
 }
 
+/**
+ * Props:
+ *   onSave(entries)  receives an array of entries to add (one per checked course, or one manual entry).
+ */
 export default function AddModuleModal({ basketId, placedIds, onClose, onSave }) {
   const basket  = BASKET_BY_ID[basketId];
   const picker  = basket?.openPicker || 'all';
 
-  const [query, setQuery]     = useState('');
-  const [selected, setSelected] = useState(null);  // catalogue entry
-  const [manual, setManual]   = useState(false);
+  const [query, setQuery]       = useState('');
+  const [checked, setChecked]   = useState([]);     // catalogue entries ticked in the results
+  const [manual, setManual]     = useState(false);
   const [manualForm, setManualForm] = useState({ code: '', name: '' });
-  const [cu, setCu]           = useState(1);
-  const [error, setError]     = useState('');
+  const [cu, setCu]             = useState(1);       // manual entry only; catalogue courses use their own CU
+  const [error, setError]       = useState('');
 
   // IS Major Electives accept IS-subject or IS-related courses. Other baskets accept any course.
   const pool = useMemo(
@@ -35,33 +39,46 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
       .slice(0, MAX_RESULTS);
   }, [pool, placedIds, query]);
 
-  const cuNumber = parseFloat(cu);
+  const checkedIds = new Set(checked.map((c) => c.id));
+
+  function toggle(course) {
+    setError('');
+    setChecked((list) =>
+      list.some((c) => c.id === course.id)
+        ? list.filter((c) => c.id !== course.id)
+        : [...list, course]
+    );
+  }
+
+  function catalogueEntry(course) {
+    return {
+      id: course.id,
+      code: course.code,
+      name: course.title,
+      cu: cuOf(course),
+      basket: basketId,
+      track: null,
+      note: course.grading === 'PNP' ? 'Pass/Fail course (not counted in GPA)' : null,
+      created_at: new Date().toISOString(),
+    };
+  }
 
   function handleSave() {
-    if (isNaN(cuNumber) || cuNumber <= 0) {
-      setError('CUs must be a positive number.');
-      return;
-    }
-
     if (!manual) {
-      if (!selected) {
-        setError('Search for a course and select it, or enter one manually.');
+      if (checked.length === 0) {
+        setError('Tick at least one course, or enter one manually.');
         return;
       }
-      onSave({
-        id: selected.id,
-        code: selected.code,
-        name: selected.title,
-        cu: cuNumber,
-        basket: basketId,
-        track: null,
-        note: selected.grading === 'PNP' ? 'Pass/Fail course (not counted in GPA)' : null,
-        created_at: new Date().toISOString(),
-      });
+      onSave(checked.map(catalogueEntry));
       onClose();
       return;
     }
 
+    const cuNumber = parseFloat(cu);
+    if (isNaN(cuNumber) || cuNumber <= 0) {
+      setError('CUs must be a positive number.');
+      return;
+    }
     const code = manualForm.code.trim().toUpperCase();
     const name = manualForm.name.trim();
     if (!code) { setError('Course code is required.'); return; }
@@ -75,7 +92,7 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
       return;
     }
 
-    onSave({
+    onSave([{
       id,
       code,
       name,
@@ -84,13 +101,15 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
       track: null,
       note: 'Entered manually, not in catalogue',
       created_at: new Date().toISOString(),
-    });
+    }]);
     onClose();
   }
 
   function handleKeyDown(e) {
     if (e.key === 'Escape') onClose();
   }
+
+  const addLabel = !manual && checked.length > 1 ? `Add ${checked.length} Courses` : 'Add Course';
 
   return (
     <div
@@ -111,7 +130,7 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
               className="form-input w-full"
               placeholder="Search by code or title, e.g. IS 453 or financial analytics"
               value={query}
-              onChange={(e) => { setQuery(e.target.value); setSelected(null); setError(''); }}
+              onChange={(e) => { setQuery(e.target.value); setError(''); }}
               autoFocus
             />
 
@@ -123,25 +142,27 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
                 <p className="text-xs text-gray-400 text-center py-6">No matching courses.</p>
               )}
               {results.map((c) => (
-                <button
+                <label
                   key={c.id}
-                  onClick={() => { setSelected(c); setCu(cuOf(c)); setError(''); }}
-                  className={`w-full text-left px-3 py-2 text-xs hover:bg-gray-50 ${
-                    selected?.id === c.id ? 'bg-smu-blue/10' : ''
+                  className={`flex items-start gap-2 w-full px-3 py-2 text-xs cursor-pointer hover:bg-gray-50 ${
+                    checkedIds.has(c.id) ? 'bg-smu-blue/10' : ''
                   }`}
                 >
-                  <span className="font-mono font-semibold text-smu-blue">{c.code}</span>{' '}
-                  <span className="text-gray-700">{c.title}</span>
-                  {c.grading === 'PNP' && <span className="ml-1 text-[10px] text-gray-400">(P/NP)</span>}
-                </button>
+                  <input
+                    type="checkbox"
+                    checked={checkedIds.has(c.id)}
+                    onChange={() => toggle(c)}
+                    className="mt-0.5 w-4 h-4 rounded border-gray-300 text-smu-blue2 focus:ring-smu-blue2 shrink-0"
+                  />
+                  <span>
+                    <span className="font-mono font-semibold text-smu-blue">{c.code}</span>{' '}
+                    <span className="text-gray-700">{c.title}</span>
+                    {c.grading === 'PNP' && <span className="ml-1 text-[10px] text-gray-400">(P/NP)</span>}
+                    <span className="ml-1 text-[10px] text-gray-400">{cuOf(c)} CU</span>
+                  </span>
+                </label>
               ))}
             </div>
-
-            {selected && (
-              <p className="text-xs text-gray-600 bg-blue-50 rounded px-3 py-1.5">
-                Selected: <span className="font-semibold">{selected.code}</span> {selected.title}
-              </p>
-            )}
 
             <button className="text-xs text-gray-500 underline" onClick={() => { setManual(true); setError(''); }}>
               Course not listed? Enter it manually
@@ -171,24 +192,23 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
                 onChange={(e) => { setManualForm((f) => ({ ...f, name: e.target.value })); setError(''); }}
               />
             </div>
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-0.5">Credit Units (CU)</label>
+              <input
+                className="form-input w-24"
+                type="number"
+                min="0.5"
+                max="4"
+                step="0.5"
+                value={cu}
+                onChange={(e) => setCu(e.target.value)}
+              />
+            </div>
             <button className="text-xs text-gray-500 underline" onClick={() => { setManual(false); setError(''); }}>
               Back to catalogue search
             </button>
           </div>
         )}
-
-        <div className="mt-4">
-          <label className="block text-sm font-medium text-gray-700 mb-0.5">Credit Units (CU)</label>
-          <input
-            className="form-input w-24"
-            type="number"
-            min="0.5"
-            max="4"
-            step="0.5"
-            value={cu}
-            onChange={(e) => setCu(e.target.value)}
-          />
-        </div>
 
         {error && (
           <p className="mt-3 text-sm text-red-600 bg-red-50 rounded px-3 py-1.5">{error}</p>
@@ -196,7 +216,7 @@ export default function AddModuleModal({ basketId, placedIds, onClose, onSave })
 
         <div className="flex justify-end gap-2 mt-6">
           <button className="btn-secondary" onClick={onClose}>Cancel</button>
-          <button className="btn-primary" onClick={handleSave}>Add Course</button>
+          <button className="btn-primary" onClick={handleSave}>{addLabel}</button>
         </div>
       </div>
     </div>

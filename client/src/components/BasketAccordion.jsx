@@ -158,8 +158,11 @@ export default function BasketAccordion({ basket }) {
   const isTrackBasket = basket.id === 'track-elective';
   const trackNote     = TRACK_BY_ID[currentTrack]?.note;
 
-  function handleSaveCustom(data) {
-    addCustomModule(data);
+  // The dialog passes an array (one entry per ticked course). Add them one after another.
+  async function handleSaveCustom(entries) {
+    for (const entry of entries) {
+      await addCustomModule(entry);
+    }
   }
 
   return (
