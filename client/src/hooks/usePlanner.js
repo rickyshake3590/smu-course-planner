@@ -130,58 +130,6 @@ export function usePlanner() {
 
   // --- Export / Import ---
 
-  /** Downloads the plan as a CSV table: one row per course position, including unchosen slots. */
-  const exportPlan = useCallback(() => {
-    const semLabel = (id) => (SEMS.find((x) => x.id === id) || {}).label || '';
-    const basketLabel = (id) => (BASKET_BY_ID[id] || {}).label || id;
-    const typeLabel = (p) => {
-      if (p.type === 'module') return 'Required';
-      if (p.type === 'slot') return 'Choice';
-      if (p.id.startsWith('EXEMPT-')) return 'Exemption';
-      if (p.id.startsWith('TEXT-')) return 'Entry';
-      return 'Added';
-    };
-    const statusOf = (p) => (p.completed ? 'Done' : p.semester ? 'Planned' : 'Not planned');
-
-    const rows = placements.map((p) => ({
-      basket: basketLabel(p.basket),
-      position: p.slotId || '',
-      type: typeLabel(p),
-      code: p.code,
-      name: p.name,
-      cu: p.cu,
-      semester: semLabel(p.semester),
-      status: statusOf(p),
-      grade: p.grade,
-      gpa: gradeGPA(p.grade) === null ? '' : gradeGPA(p.grade),
-    }));
-
-    // Choice slots with nothing selected, so the table shows every requirement position.
-    for (const slot of activeSlots) {
-      if (slotSelections[slot.id]) continue;
-      rows.push({
-        basket: basketLabel(slot.basket),
-        position: slot.id,
-        type: 'Choice (not chosen)',
-        code: '',
-        name: slot.name,
-        cu: slot.cu,
-        semester: '',
-        status: 'Not chosen',
-        grade: '',
-        gpa: '',
-      });
-    }
-
-    const blob = new Blob([buildPlanCsv(rows)], { type: 'text/csv;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'smu-is-plan.csv';
-    a.click();
-    URL.revokeObjectURL(url);
-  }, [placements, activeSlots, slotSelections]);
-
   const importPlan = useCallback(async (jsonString) => {
     try {
       const data = JSON.parse(jsonString);
@@ -246,6 +194,58 @@ export function usePlanner() {
 
     return out;
   }, [planState, slotSelections, slotState, customModules, activeSlots]);
+
+  /** Downloads the plan as a CSV table: one row per course position, including unchosen slots. */
+  const exportPlan = useCallback(() => {
+    const semLabel = (id) => (SEMS.find((x) => x.id === id) || {}).label || '';
+    const basketLabel = (id) => (BASKET_BY_ID[id] || {}).label || id;
+    const typeLabel = (p) => {
+      if (p.type === 'module') return 'Required';
+      if (p.type === 'slot') return 'Choice';
+      if (p.id.startsWith('EXEMPT-')) return 'Exemption';
+      if (p.id.startsWith('TEXT-')) return 'Entry';
+      return 'Added';
+    };
+    const statusOf = (p) => (p.completed ? 'Done' : p.semester ? 'Planned' : 'Not planned');
+
+    const rows = placements.map((p) => ({
+      basket: basketLabel(p.basket),
+      position: p.slotId || '',
+      type: typeLabel(p),
+      code: p.code,
+      name: p.name,
+      cu: p.cu,
+      semester: semLabel(p.semester),
+      status: statusOf(p),
+      grade: p.grade,
+      gpa: gradeGPA(p.grade) === null ? '' : gradeGPA(p.grade),
+    }));
+
+    // Choice slots with nothing selected, so the table shows every requirement position.
+    for (const slot of activeSlots) {
+      if (slotSelections[slot.id]) continue;
+      rows.push({
+        basket: basketLabel(slot.basket),
+        position: slot.id,
+        type: 'Choice (not chosen)',
+        code: '',
+        name: slot.name,
+        cu: slot.cu,
+        semester: '',
+        status: 'Not chosen',
+        grade: '',
+        gpa: '',
+      });
+    }
+
+    const blob = new Blob([buildPlanCsv(rows)], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'smu-is-plan.csv';
+    a.click();
+    URL.revokeObjectURL(url);
+  }, [placements, activeSlots, slotSelections]);
 
   /**
    * Courses already placed anywhere, as ids and as normalised codes (e.g. "COR-IS1704").
