@@ -5,6 +5,9 @@ import ModuleCard from './ModuleCard';
 import SlotCard from './SlotCard';
 import AddModuleModal from './AddModuleModal';
 
+// Sort by course code, numbers compared as numbers (IS 112 before IS 1000, COR-IS 1704 after COR 2100).
+const byCode = (a, b) => a.code.localeCompare(b.code, undefined, { numeric: true, sensitivity: 'base' });
+
 // ---- Open pick card (catalogue course added to a basket) ----
 function CustomModuleCard({ module, onDelete }) {
   const { planState, updateModule } = usePlannerContext();
@@ -92,10 +95,10 @@ export default function BasketAccordion({ basket }) {
   const stats = basketStats(basket.id);
   const pct   = basket.requiredCU > 0 ? Math.min((stats.done / basket.requiredCU) * 100, 100) : 0;
 
-  const fixed   = FIXED_MODULES.filter((m) => m.basket === basket.id);
+  const fixed   = FIXED_MODULES.filter((m) => m.basket === basket.id).sort(byCode);
   const groups  = [...new Set(fixed.map((m) => m.group))];
   const slots   = activeSlots.filter((s) => s.basket === basket.id);
-  const customs = customModules.filter((cm) => cm.basket === basket.id);
+  const customs = customModules.filter((cm) => cm.basket === basket.id).sort(byCode);
   const isTrackBasket = basket.id === 'track-elective';
   const trackNote     = TRACK_BY_ID[currentTrack]?.note;
 
