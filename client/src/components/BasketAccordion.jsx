@@ -59,6 +59,63 @@ function TextSlotForm({ slot, placedIds, onSave }) {
   );
 }
 
+// ---- Exemptions (Free Electives): courses the student is exempt from. They carry 0 CU. ----
+const EXEMPTION_BASKET = 'exemption';
+
+function ExemptionForm({ onSave }) {
+  const [value, setValue] = useState('');
+  const [error, setError] = useState('');
+
+  function handleConfirm() {
+    const raw = value.trim();
+    if (!raw) { setError('Enter a course code or title.'); return; }
+    const match = CATALOGUE_BY_ID[raw.replace(/\s+/g, '').toUpperCase()];
+    onSave({
+      id: `EXEMPT-${Math.random().toString(36).slice(2, 10)}`,
+      code: match ? match.code : raw,
+      name: match ? match.title : raw,
+      cu: 0,
+      basket: EXEMPTION_BASKET,
+      track: null,
+      note: 'Exempted',
+      created_at: new Date().toISOString(),
+    });
+    setValue('');
+    setError('');
+  }
+
+  return (
+    <div className="flex flex-col gap-1.5">
+      <div className="flex gap-2">
+        <input
+          className="form-input flex-1"
+          placeholder="Course code or title to exempt, e.g. COR 1100"
+          value={value}
+          onChange={(e) => { setValue(e.target.value); setError(''); }}
+          onKeyDown={(e) => { if (e.key === 'Enter') handleConfirm(); }}
+        />
+        <button className="btn-secondary text-xs" onClick={handleConfirm}>Confirm</button>
+      </div>
+      {error && <p className="text-xs text-red-600 bg-red-50 rounded px-2 py-1">{error}</p>}
+    </div>
+  );
+}
+
+function ExemptionCard({ entry, onDelete }) {
+  return (
+    <div className="card p-3 flex items-start justify-between gap-2">
+      <div className="min-w-0">
+        <span className="font-bold text-sm text-smu-blue">{entry.code}</span>
+        <p className="text-xs text-gray-600 mt-0.5 line-clamp-2" title={entry.name}>{entry.name}</p>
+        <p className="text-[10px] text-gray-400 italic mt-0.5">Exempt: not counted toward CU</p>
+      </div>
+      <button onClick={() => onDelete(entry.id)} className="text-[10px] text-red-400 hover:text-red-600 shrink-0">
+        Remove
+      </button>
+    </div>
+  );
+}
+
 // ---- Open pick card (catalogue course added to a basket) ----
 function CustomModuleCard({ module, onDelete }) {
   const { planState, updateModule } = usePlannerContext();
@@ -149,6 +206,7 @@ export default function BasketAccordion({ basket }) {
   const fixed   = FIXED_MODULES.filter((m) => m.basket === basket.id).sort(byCode);
   const groups  = [...new Set(fixed.map((m) => m.group))];
   const slots   = activeSlots.filter((s) => s.basket === basket.id);
+  const exemptions = customModules.filter((cm) => cm.basket === EXEMPTION_BASKET).sort(byCode);
   const textSlots = TEXT_SLOTS.filter((t) => t.basket === basket.id);
   const textIds   = new Set(textSlots.map(textSlotId));
   // Text-slot entries are shown in their own slot, so they are left out of the open-pick list.
@@ -259,6 +317,24 @@ export default function BasketAccordion({ basket }) {
             <button className="btn-secondary text-xs" onClick={() => setShowModal(true)}>
               {basket.id === 'is-elective' ? '+ Add IS Elective' : '+ Add Course'}
             </button>
+          )}
+
+          {/* Exemptions: listed only, no CU */}
+          {basket.id === 'free-elective' && (
+            <div className="mt-5 pt-4 border-t border-gray-100">
+              <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Exemptions</h4>
+              <p className="text-[10px] text-gray-400 italic mb-2">
+                Courses you are exempt from. They are listed here and do not count toward CU.
+              </p>
+              {exemptions.length > 0 && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-3">
+                  {exemptions.map((entry) => (
+                    <ExemptionCard key={entry.id} entry={entry} onDelete={deleteCustomModule} />
+                  ))}
+                </div>
+              )}
+              <ExemptionForm onSave={addCustomModule} />
+            </div>
           )}
         </div>
       )}
